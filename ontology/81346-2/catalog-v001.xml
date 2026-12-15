@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog" prefer="public">
+    <uri name="http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology/1.1" uri="../RDS-Top-Ontology/RDS-Top-Ontology.owl"/>
+    <uri name="http://infohub.siemens-energy.com/rds-ontology/Rds81346-2ObjectOntology/1.1" uri="RDS-81346-2ObjectOntology.ttl"/>
+	<uri name="http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObjectOntology/1.1" uri="RDS-81346-2InfrastructureObjectOntology.ttl"/>
+    <uri name="http://infohub.siemens-energy.com/rds-ontology/Rds81346-2LocationOntology/1.1" uri="RDS-81346-2LocationOntology.ttl"/>
+	<uri name="http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Ontology/1.1" uri="RDS-81346-2Ontology.owl"/>
+</catalog>

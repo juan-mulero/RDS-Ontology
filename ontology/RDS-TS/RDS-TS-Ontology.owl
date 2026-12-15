@@ -1,0 +1,321 @@
+@prefix : <http://infohub.siemens-energy.com/rds-ontology/> .
+@prefix ido: <http://rds.posccaesar.org/ontology/lis14/rdl/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix btl2: <http://purl.org/biotop/btl2.owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix cdm-id: <http://infohub.siemens-energy.com/identifiers#> .
+@prefix rds-onto: <http://infohub.siemens-energy.com/rds-ontology/> .
+@prefix rds-ontology: <http://infohub.siemens-energy.com/rds-ontology/> .
+@base <http://infohub.siemens-energy.com/rds-ontology/> .
+
+<http://infohub.siemens-energy.com/rds-ontology/RdsTsOntology> rdf:type owl:Ontology ;
+                                                                owl:versionIRI <http://infohub.siemens-energy.com/rds-ontology/RdsTsOntology/1.1> ;
+                                                                owl:imports <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology/1.1> ,
+                                                                            <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology/1.1> ,
+                                                                            <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2Ontology/1.1> ,
+                                                                            <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart3Ontology/1.1> ;
+                                                                <http://purl.org/dc/terms/contributor> "Alexander García Castro" ,
+                                                                                                       "Jesualdo Tomás Fernández-Breis" ;
+                                                                <http://purl.org/dc/terms/created> "2026-05-27"^^xsd:date ;
+                                                                <http://purl.org/dc/terms/creator> "Juan Mulero-Hernández" ;
+                                                                <http://purl.org/dc/terms/description> "Ontology defining the codes associated with the RDS-TS specification, being RDS-TS the acronim of Reference Designation System for Power Transmission Systems."@en ;
+                                                                <http://purl.org/dc/terms/license> "Siemens Energy" ;
+                                                                <http://purl.org/dc/terms/modified> "2026-11-27"^^xsd:date ;
+                                                                <http://purl.org/dc/terms/publisher> "Siemens Energy" ;
+                                                                <http://purl.org/dc/terms/title> "RDS-TS Ontology"@en ;
+                                                                rdfs:label "RDS-TS Ontology"@en ;
+                                                                owl:versionInfo 1.1 ;
+                                                                <http://www.w3.org/2004/02/skos/core#definition> "Reference Designation System for Power Transmission Systems Ontology"@en .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasRdsTsCode
+rds-ontology:hasRdsTsCode rdf:type owl:ObjectProperty ;
+                          rdfs:subPropertyOf rds-ontology:hasRdsCode ;
+                          rdfs:domain ido:Object ;
+                          rdfs:range rds-ontology:RdsTsCode ;
+                          rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsOntology> ;
+                          rdfs:label "has RDS-TS code"@en ;
+                          <http://www.w3.org/2004/02/skos/core#altLabel> "hasRdsTsCode"@en ;
+                          <http://www.w3.org/2004/02/skos/core#definition> "Relates an object, or its RDS identifier, with its RDS-TS code."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasRdsTsIdentifier
+rds-ontology:hasRdsTsIdentifier rdf:type owl:ObjectProperty ;
+                                rdfs:subPropertyOf rds-ontology:hasRdsIdentifier ;
+                                rdfs:domain ido:Object ;
+                                rdfs:range rds-ontology:RdsTsIdentifier ;
+                                rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsOntology> ;
+                                rdfs:label "has RDS-TS identifier"@en ;
+                                <http://www.w3.org/2004/02/skos/core#definition> "Relates an object with its RDS-TS identifier."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasRdsTsPart1Code
+rds-ontology:hasRdsTsPart1Code rdf:type owl:ObjectProperty ;
+                               rdfs:subPropertyOf rds-ontology:hasRdsTsCode ;
+                               rdfs:domain [ rdf:type owl:Class ;
+                                             owl:unionOf ( rds-ontology:InfrastructureObject
+                                                           rds-ontology:RdsTsPart1Identifier
+                                                         )
+                                           ] .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasRdsTsPart1Identifier
+rds-ontology:hasRdsTsPart1Identifier rdf:type owl:ObjectProperty ;
+                                     rdfs:subPropertyOf rds-ontology:hasRdsTsIdentifier ;
+                                     rdfs:domain rds-ontology:InfrastructureObject .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasRdsTsPart2Code
+rds-ontology:hasRdsTsPart2Code rdf:type owl:ObjectProperty ;
+                               rdfs:subPropertyOf rds-ontology:hasRdsTsCode ;
+                               rdfs:domain [ rdf:type owl:Class ;
+                                             owl:unionOf ( rds-ontology:RdsTsPart2Identifier
+                                                           ido:Object
+                                                         )
+                                           ] .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasRdsTsPart2Identifier
+rds-ontology:hasRdsTsPart2Identifier rdf:type owl:ObjectProperty ;
+                                     rdfs:subPropertyOf rds-ontology:hasRdsTsIdentifier ;
+                                     rdfs:domain ido:Object .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasRdsTsPart3Code
+rds-ontology:hasRdsTsPart3Code rdf:type owl:ObjectProperty ;
+                               rdfs:subPropertyOf rds-ontology:hasRdsTsCode ;
+                               rdfs:domain [ rdf:type owl:Class ;
+                                             owl:unionOf ( rds-ontology:RdsTsPart3Identifier
+                                                           ido:Location
+                                                         )
+                                           ] .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasRdsTsPart3Identifier
+rds-ontology:hasRdsTsPart3Identifier rdf:type owl:ObjectProperty ;
+                                     rdfs:subPropertyOf rds-ontology:hasRdsTsIdentifier ;
+                                     rdfs:domain ido:Location .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://infohub.siemens-energy.com/rds-ontology/InfrastructureObjectRdsTsPart1Mapping
+rds-ontology:InfrastructureObjectRdsTsPart1Mapping rdf:type owl:Class ;
+                                                   rdfs:subClassOf rds-ontology:RdsTsMapping ,
+                                                                   [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+                                                                                            owl:onProperty rdf:object ;
+                                                                                            owl:allValuesFrom rds-ontology:RdsTsPart1
+                                                                                          ]
+                                                                                          [ rdf:type owl:Restriction ;
+                                                                                            owl:onProperty rdf:subject ;
+                                                                                            owl:allValuesFrom rds-ontology:InfrastructureObject
+                                                                                          ]
+                                                                                        ) ;
+                                                                     rdf:type owl:Class
+                                                                   ] .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/LocationRdsTsPart3Mapping
+rds-ontology:LocationRdsTsPart3Mapping rdf:type owl:Class ;
+                                       rdfs:subClassOf rds-ontology:RdsTsMapping ,
+                                                       [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+                                                                                owl:onProperty rdf:object ;
+                                                                                owl:allValuesFrom rds-ontology:RdsTsPart3
+                                                                              ]
+                                                                              [ rdf:type owl:Restriction ;
+                                                                                owl:onProperty rdf:subject ;
+                                                                                owl:allValuesFrom ido:Location
+                                                                              ]
+                                                                            ) ;
+                                                         rdf:type owl:Class
+                                                       ] .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/ObjectRdsTsPart2Mapping
+rds-ontology:ObjectRdsTsPart2Mapping rdf:type owl:Class ;
+                                     rdfs:subClassOf rds-ontology:RdsTsMapping ,
+                                                     [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+                                                                              owl:onProperty rdf:object ;
+                                                                              owl:allValuesFrom rds-ontology:RdsTsPart2
+                                                                            ]
+                                                                            [ rdf:type owl:Restriction ;
+                                                                              owl:onProperty rdf:subject ;
+                                                                              owl:allValuesFrom ido:Object
+                                                                            ]
+                                                                          ) ;
+                                                       rdf:type owl:Class
+                                                     ] .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsCode
+rds-ontology:RdsTsCode rdf:type owl:Class ;
+                       rdfs:subClassOf rds-ontology:RdsCode ;
+                       <http://purl.org/dc/terms/source> "E50105-W0252-U995 V.1.10" ;
+                       rdfs:comment """Documentation system is based on IEC 61355 and defines the designation of documentation and its application for power transmission systems (substations, FACTS, HVDC and grid access). It provides:
+
+·     guideline for document designation of these systems
+
+·     document kind classification codes"""@en ,
+                                    """RDS-TS is based on IEC 81346 and defines the design criteria and its application for power transmission systems (substations, FACTS, HVDC and grid access). It provides:
+
+·     design guideline for designation of technical objects of these systems
+
+·     template documents (object type catalogue, structure tables) for projects
+
+·     template single line diagrams and block diagrams regarding reference designation"""@en ;
+                       rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsOntology> ;
+                       rdfs:label "RDS-TS code"@en ;
+                       owl:versionInfo "V.1.10" ;
+                       <http://www.w3.org/2004/02/skos/core#altLabel> "RDS Power Transmission Systems Code"@en ;
+                       <http://www.w3.org/2004/02/skos/core#definition> "Letter code for Reference Designation System for Power Transmission Systems."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsIdentifier
+rds-ontology:RdsTsIdentifier rdf:type owl:Class ;
+                             rdfs:subClassOf rds-ontology:RdsIdentifier ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty rds-ontology:hasRdsCode ;
+                                               owl:allValuesFrom rds-ontology:RdsTsCode
+                                             ] ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty ido:hasPart ;
+                                               owl:allValuesFrom rds-ontology:RdsTsIdentifier
+                                             ] ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty ido:partOf ;
+                                               owl:allValuesFrom rds-ontology:RdsTsIdentifier
+                                             ] ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty [ owl:inverseOf rds-ontology:hasRdsTsIdentifier
+                                                              ] ;
+                                               owl:allValuesFrom ido:Object
+                                             ] ;
+                             rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsOntology> ;
+                             rdfs:label "RDS-TS Identifier"@en ;
+                             <http://www.w3.org/2004/02/skos/core#altLabel> "RdsTsIdentifier"@en ;
+                             <http://www.w3.org/2004/02/skos/core#definition> "A complex identifier that refers to an RDS-TS code used within a specific classification and reference system context."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsMapping
+rds-ontology:RdsTsMapping rdf:type owl:Class ;
+                          rdfs:subClassOf rds-ontology:RdsMapping ,
+                                          [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+                                                                   owl:onProperty rdf:object ;
+                                                                   owl:allValuesFrom rds-ontology:RdsTsCode
+                                                                 ]
+                                                                 [ rdf:type owl:Restriction ;
+                                                                   owl:onProperty rdf:subject ;
+                                                                   owl:allValuesFrom ido:Object
+                                                                 ]
+                                                               ) ;
+                                            rdf:type owl:Class
+                                          ] ;
+                          rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsOntology> ;
+                          rdfs:label "RDS-TS code mapping"@en ;
+                          <http://www.w3.org/2004/02/skos/core#altLabel> "RDS-TS mapping"@en ;
+                          <http://www.w3.org/2004/02/skos/core#definition> "Entity mapping concept that relates an object to the expected RDS-TS code."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1
+rds-ontology:RdsTsPart1 rdf:type owl:Class ;
+                        rdfs:subClassOf rds-ontology:RdsTsCode .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Identifier
+rds-ontology:RdsTsPart1Identifier rdf:type owl:Class ;
+                                  rdfs:subClassOf rds-ontology:RdsTsIdentifier ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty rds-ontology:hasRdsCode ;
+                                                    owl:allValuesFrom rds-ontology:RdsTsPart1
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty ido:hasPart ;
+                                                    owl:allValuesFrom rds-ontology:RdsTsPart1Identifier
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty ido:partOf ;
+                                                    owl:allValuesFrom rds-ontology:RdsTsPart1Identifier
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty [ owl:inverseOf rds-ontology:hasRdsTsPart1Identifier
+                                                                   ] ;
+                                                    owl:allValuesFrom rds-ontology:InfrastructureObject
+                                                  ] .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2
+rds-ontology:RdsTsPart2 rdf:type owl:Class ;
+                        rdfs:subClassOf rds-ontology:RdsTsCode .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2Identifier
+rds-ontology:RdsTsPart2Identifier rdf:type owl:Class ;
+                                  rdfs:subClassOf rds-ontology:RdsTsIdentifier ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty rds-ontology:hasRdsCode ;
+                                                    owl:allValuesFrom rds-ontology:RdsTsPart2
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty ido:hasPart ;
+                                                    owl:allValuesFrom rds-ontology:RdsTsPart2Identifier
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty ido:partOf ;
+                                                    owl:allValuesFrom rds-ontology:RdsTsPart2Identifier
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty [ owl:inverseOf rds-ontology:hasRdsTsPart2Identifier
+                                                                   ] ;
+                                                    owl:allValuesFrom ido:Object
+                                                  ] .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart3
+rds-ontology:RdsTsPart3 rdf:type owl:Class ;
+                        rdfs:subClassOf rds-ontology:RdsTsCode .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart3Identifier
+rds-ontology:RdsTsPart3Identifier rdf:type owl:Class ;
+                                  rdfs:subClassOf rds-ontology:RdsTsIdentifier ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty rds-ontology:hasRdsCode ;
+                                                    owl:allValuesFrom rds-ontology:RdsTsPart3
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty ido:hasPart ;
+                                                    owl:allValuesFrom rds-ontology:RdsTsPart3Identifier
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty ido:partOf ;
+                                                    owl:allValuesFrom rds-ontology:RdsTsPart3Identifier
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty [ owl:inverseOf rds-ontology:hasRdsTsPart3Identifier
+                                                                   ] ;
+                                                    owl:allValuesFrom ido:Location
+                                                  ] .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTs
+rds-ontology:RdsTs rdf:type owl:NamedIndividual ,
+                            rds-ontology:RdsClassification ;
+                   rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsOntology> ;
+                   rdfs:label "RDS-TS"@en ;
+                   <http://www.w3.org/2004/02/skos/core#altLabel> "RDS Power Transmission Systems"@en ;
+                   <http://www.w3.org/2004/02/skos/core#definition> "Standard for defining the design criteria and its application for power transmission systems"@en .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
