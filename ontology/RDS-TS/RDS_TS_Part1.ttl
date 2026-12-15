@@ -1,0 +1,404 @@
+@prefix : <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rds-onto: <http://infohub.siemens-energy.com/rds-ontology/> .
+@base <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology#> .
+
+<http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> rdf:type owl:Ontology ;
+                                                                     owl:versionIRI <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology/1.1> ;
+                                                                     <http://purl.org/dc/terms/contributor> "Alexander García Castro" ,
+                                                                                                            "Jesualdo Tomás Fernández-Breis" ;
+                                                                     <http://purl.org/dc/terms/created> "2026-05-15"^^xsd:date ;
+                                                                     <http://purl.org/dc/terms/creator> "Juan Mulero-Hernández" ;
+                                                                     <http://purl.org/dc/terms/description> "Ontology defining the codes associated with the RDS-TS Classes of Infrastructure Objects specification, being RDS-TS the acronim of Reference Designation System for Power Transmission Systems."@en ;
+                                                                     <http://purl.org/dc/terms/license> "Siemens Energy" ;
+                                                                     <http://purl.org/dc/terms/modified> "2026-11-27"^^xsd:date ;
+                                                                     <http://purl.org/dc/terms/publisher> "Siemens Energy" ;
+                                                                     rdfs:label "RDS-TS Classes of Infrastructure Objects Ontology"@en ;
+                                                                     owl:versionInfo 1.1 ;
+                                                                     <http://www.w3.org/2004/02/skos/core#altLabel> "RDS-TS Part1 Ontology"@en ;
+                                                                     <http://www.w3.org/2004/02/skos/core#definition> "Ontology defining the codes associated with the RDS-TS Classes of Infrastructure Objects specification, being RDS-TS the acronim of Reference Designation System for Power Transmission Systems."@en .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/dcam/rangeIncludes
+<http://purl.org/dc/dcam/rangeIncludes> rdf:type owl:AnnotationProperty ;
+                                        <http://purl.org/dc/terms/issued> "2020-01-20"^^xsd:date ;
+                                        rdfs:comment "A suggested class for values of this property."@en ;
+                                        rdfs:isDefinedBy <http://purl.org/dc/dcam/> ;
+                                        rdfs:label "Range Includes"@en .
+
+
+###  http://purl.org/dc/terms/contributor
+<http://purl.org/dc/terms/contributor> rdf:type owl:AnnotationProperty ;
+                                       <http://purl.org/dc/dcam/rangeIncludes> <http://purl.org/dc/terms/Agent> ;
+                                       <http://purl.org/dc/terms/description> "The guidelines for using names of persons or organizations as creators apply to contributors."@en ;
+                                       <http://purl.org/dc/terms/issued> "2008-01-14"^^xsd:date ;
+                                       rdfs:comment "An entity responsible for making contributions to the resource."@en ;
+                                       rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+                                       rdfs:label "Contributor"@en .
+
+
+###  http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> rdf:type owl:AnnotationProperty ;
+                                   <http://purl.org/dc/terms/description> "Recommended practice is to describe the date, date/time, or period of time as recommended for the property Date, of which this is a subproperty."@en ;
+                                   <http://purl.org/dc/terms/issued> "2000-07-11"^^xsd:date ;
+                                   rdfs:comment "Date of creation of the resource."@en ;
+                                   rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+                                   rdfs:label "Date Created"@en ;
+                                   rdfs:subPropertyOf <http://purl.org/dc/terms/date> .
+
+
+###  http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> rdf:type owl:AnnotationProperty ;
+                                   <http://purl.org/dc/dcam/rangeIncludes> <http://purl.org/dc/terms/Agent> ;
+                                   <http://purl.org/dc/terms/description> "Recommended practice is to identify the creator with a URI.  If this is not possible or feasible, a literal value that identifies the creator may be provided."@en ;
+                                   <http://purl.org/dc/terms/issued> "2008-01-14"^^xsd:date ;
+                                   rdfs:comment "An entity responsible for making the resource."@en ;
+                                   rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+                                   rdfs:label "Creator"@en ;
+                                   rdfs:subPropertyOf <http://purl.org/dc/terms/contributor> .
+
+
+###  http://purl.org/dc/terms/date
+<http://purl.org/dc/terms/date> rdf:type owl:AnnotationProperty ;
+                                <http://purl.org/dc/terms/description> "Date may be used to express temporal information at any level of granularity.  Recommended practice is to express the date, date/time, or period of time according to ISO 8601-1 [[ISO 8601-1](https://www.iso.org/iso-8601-date-and-time-format.html)] or a published profile of the ISO standard, such as the W3C Note on Date and Time Formats [[W3CDTF](https://www.w3.org/TR/NOTE-datetime)] or the Extended Date/Time Format Specification [[EDTF](http://www.loc.gov/standards/datetime/)].  If the full date is unknown, month and year (YYYY-MM) or just year (YYYY) may be used. Date ranges may be specified using ISO 8601 period of time specification in which start and end dates are separated by a '/' (slash) character.  Either the start or end date may be missing."@en ;
+                                <http://purl.org/dc/terms/issued> "2008-01-14"^^xsd:date ;
+                                rdfs:comment "A point or period of time associated with an event in the lifecycle of the resource."@en ;
+                                rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+                                rdfs:label "Date"@en .
+
+
+###  http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> rdf:type owl:AnnotationProperty ;
+                                       <http://purl.org/dc/terms/description> "Description may include but is not limited to: an abstract, a table of contents, a graphical representation, or a free-text account of the resource."@en ;
+                                       <http://purl.org/dc/terms/issued> "2008-01-14"^^xsd:date ;
+                                       rdfs:comment "An account of the resource."@en ;
+                                       rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+                                       rdfs:label "Description"@en .
+
+
+###  http://purl.org/dc/terms/issued
+<http://purl.org/dc/terms/issued> rdf:type owl:AnnotationProperty ;
+                                  <http://purl.org/dc/terms/description> "Recommended practice is to describe the date, date/time, or period of time as recommended for the property Date, of which this is a subproperty."@en ;
+                                  <http://purl.org/dc/terms/issued> "2000-07-11"^^xsd:date ;
+                                  rdfs:comment "Date of formal issuance of the resource."@en ;
+                                  rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+                                  rdfs:label "Date Issued"@en ;
+                                  rdfs:subPropertyOf <http://purl.org/dc/terms/date> .
+
+
+###  http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> rdf:type owl:AnnotationProperty ;
+                                   <http://purl.org/dc/dcam/rangeIncludes> <http://purl.org/dc/terms/LicenseDocument> ;
+                                   <http://purl.org/dc/terms/description> "Recommended practice is to identify the license document with a URI. If this is not possible or feasible, a literal value that identifies the license may be provided."@en ;
+                                   <http://purl.org/dc/terms/issued> "2004-06-14"^^xsd:date ;
+                                   rdfs:comment "A legal document giving official permission to do something with the resource."@en ;
+                                   rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+                                   rdfs:label "License"@en .
+
+
+###  http://purl.org/dc/terms/modified
+<http://purl.org/dc/terms/modified> rdf:type owl:AnnotationProperty ;
+                                    <http://purl.org/dc/terms/description> "Recommended practice is to describe the date, date/time, or period of time as recommended for the property Date, of which this is a subproperty."@en ;
+                                    <http://purl.org/dc/terms/issued> "2000-07-11"^^xsd:date ;
+                                    rdfs:comment "Date on which the resource was changed."@en ;
+                                    rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+                                    rdfs:label "Date Modified"@en ;
+                                    rdfs:subPropertyOf <http://purl.org/dc/terms/date> .
+
+
+###  http://purl.org/dc/terms/publisher
+<http://purl.org/dc/terms/publisher> rdf:type owl:AnnotationProperty ;
+                                     <http://purl.org/dc/dcam/rangeIncludes> <http://purl.org/dc/terms/Agent> ;
+                                     <http://purl.org/dc/terms/description> "An entity responsible for making the resource available."@en ;
+                                     <http://purl.org/dc/terms/issued> "2008-01-14"^^xsd:date ;
+                                     rdfs:comment "An entity responsible for making the resource available."@en ;
+                                     rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+                                     rdfs:label "Publisher"@en .
+
+
+###  http://purl.org/dc/terms/source
+<http://purl.org/dc/terms/source> rdf:type owl:AnnotationProperty ;
+                                  <http://purl.org/dc/terms/description> "This property is intended to be used with non-literal values. The described resource may be derived from the related resource in whole or in part. Best practice is to identify the related resource by means of a URI or a string conforming to a formal identification system."@en ;
+                                  <http://purl.org/dc/terms/issued> "2008-01-14"^^xsd:date ;
+                                  rdfs:comment "A related resource from which the described resource is derived."@en ;
+                                  rdfs:isDefinedBy "http://purl.org/dc/terms/" ;
+                                  rdfs:label "Source"@en .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#comment
+rdfs:comment rdfs:comment "A description of the subject resource." ;
+             rdfs:isDefinedBy rdfs: ;
+             rdfs:label "comment" .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+rdfs:isDefinedBy rdfs:comment "The definition of the subject resource." ;
+                 rdfs:isDefinedBy rdfs: ;
+                 rdfs:label "isDefinedBy" ;
+                 rdfs:subPropertyOf rdfs:seeAlso .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#label
+rdfs:label rdfs:comment "A human-readable name for the subject." ;
+           rdfs:isDefinedBy rdfs: ;
+           rdfs:label "label" .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#seeAlso
+rdfs:seeAlso rdfs:comment "Further information about the subject resource." ;
+             rdfs:isDefinedBy rdfs: ;
+             rdfs:label "seeAlso" .
+
+
+###  http://www.w3.org/2002/07/owl#versionInfo
+owl:versionInfo rdfs:comment "The annotation property that provides version information for an ontology or another OWL construct." ;
+                rdfs:isDefinedBy owl: ;
+                rdfs:label "versionInfo" .
+
+
+###  http://www.w3.org/2004/02/skos/core#altLabel
+<http://www.w3.org/2004/02/skos/core#altLabel> rdf:type owl:AnnotationProperty ;
+                                               rdfs:comment "The range of skos:altLabel is the class of RDF plain literals."@en ,
+                                                            "skos:prefLabel, skos:altLabel and skos:hiddenLabel are pairwise disjoint properties."@en ;
+                                               rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+                                               rdfs:label "alternative label"@en ;
+                                               <http://www.w3.org/2004/02/skos/core#definition> "An alternative lexical label for a resource."@en ;
+                                               <http://www.w3.org/2004/02/skos/core#example> "Acronyms, abbreviations, spelling variants, and irregular plural/singular forms may be included among the alternative labels for a concept. Mis-spelled terms are normally included as hidden labels (see skos:hiddenLabel)."@en ;
+                                               rdfs:subPropertyOf rdfs:label .
+
+
+###  http://www.w3.org/2004/02/skos/core#definition
+<http://www.w3.org/2004/02/skos/core#definition> rdf:type owl:AnnotationProperty ;
+                                                 rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+                                                 rdfs:label "definition"@en ;
+                                                 <http://www.w3.org/2004/02/skos/core#definition> "A statement or formal explanation of the meaning of a concept."@en ;
+                                                 rdfs:subPropertyOf <http://www.w3.org/2004/02/skos/core#note> .
+
+
+###  http://www.w3.org/2004/02/skos/core#example
+<http://www.w3.org/2004/02/skos/core#example> rdf:type owl:AnnotationProperty ;
+                                              rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+                                              rdfs:label "example"@en ;
+                                              <http://www.w3.org/2004/02/skos/core#definition> "An example of the use of a concept."@en ;
+                                              rdfs:subPropertyOf <http://www.w3.org/2004/02/skos/core#note> .
+
+
+###  http://www.w3.org/2004/02/skos/core#note
+<http://www.w3.org/2004/02/skos/core#note> rdf:type owl:AnnotationProperty ;
+                                           rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+                                           rdfs:label "note"@en ;
+                                           <http://www.w3.org/2004/02/skos/core#definition> "A general note, for any purpose."@en ;
+                                           <http://www.w3.org/2004/02/skos/core#scopeNote> "This property may be used directly, or as a super-property for more specific note types."@en .
+
+
+###  http://www.w3.org/2004/02/skos/core#scopeNote
+<http://www.w3.org/2004/02/skos/core#scopeNote> rdf:type owl:AnnotationProperty ;
+                                                rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+                                                rdfs:label "scope note"@en ;
+                                                <http://www.w3.org/2004/02/skos/core#definition> "A note that helps to clarify the meaning and/or the use of a concept."@en ;
+                                                rdfs:subPropertyOf <http://www.w3.org/2004/02/skos/core#note> .
+
+
+#################################################################
+#    Datatypes
+#################################################################
+
+###  http://www.w3.org/2001/XMLSchema#date
+xsd:date rdf:type rdfs:Datatype .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasRdsTsPart1Code
+rds-onto:hasRdsTsPart1Code rdf:type owl:ObjectProperty ;
+                           rdfs:range rds-onto:RdsTsPart1 ;
+                           rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                           rdfs:label "has RDS-TS Classes of Infrastructure Objects code"@en ;
+                           <http://www.w3.org/2004/02/skos/core#altLabel> "has RDS-TS Part1 code"@en ;
+                           <http://www.w3.org/2004/02/skos/core#definition> "Relates an infrastructure object, or its RDS identifier, with its RDS-TS Part1 code (Classes of Infrastructure Objects)."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasRdsTsPart1Identifier
+rds-onto:hasRdsTsPart1Identifier rdf:type owl:ObjectProperty ;
+                                 rdfs:range rds-onto:RdsTsPart1Identifier ;
+                                 rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                                 rdfs:label "has RDS-TS Classes of Infrastructure Objects identifier"@en ;
+                                 <http://www.w3.org/2004/02/skos/core#altLabel> "has RDS-TS Part1 identifier"@en ;
+                                 <http://www.w3.org/2004/02/skos/core#definition> "Relates an infrastructure object with its RDS-TS Part1 identifier (Classes of Infrastructure Objects)."@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://infohub.siemens-energy.com/rds-ontology/InfrastructureObjectRdsTsPart1Mapping
+rds-onto:InfrastructureObjectRdsTsPart1Mapping rdf:type owl:Class ;
+                                               rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                                               rdfs:label "Infrastructure Object to RDS-TS Part1 code mapping"@en ;
+                                               <http://www.w3.org/2004/02/skos/core#altLabel> "InfrastructureObject-RDS-TS Part1 code mapping"@en ;
+                                               <http://www.w3.org/2004/02/skos/core#definition> "Entity mapping concept that relates an infrastructure object to the expected RDS-TS Classes of Infrastructure Objects code."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1
+rds-onto:RdsTsPart1 rdf:type owl:Class ;
+                    <http://purl.org/dc/terms/source> "E50105-W0252-U995 V.1.10" ;
+                    rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                    rdfs:label "RDS-TS Classes of Infrastructure Objects code"@en ;
+                    rdfs:seeAlso "TFR_TC_29111_BDB020_001_E4A000001083061_12.xlsx" ;
+                    owl:versionInfo "V.1.10"@en ;
+                    <http://www.w3.org/2004/02/skos/core#altLabel> "RDS-TS Part1 code"@en ;
+                    <http://www.w3.org/2004/02/skos/core#definition> "Letter code for RDS-TS designation about Classes of Infrastructure Objects."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Identifier
+rds-onto:RdsTsPart1Identifier rdf:type owl:Class ;
+                              <http://purl.org/dc/terms/description> "RDS-TS Identifier for Classes of Infrastructure Objects"@en ;
+                              rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                              rdfs:label "RDS-TS Classes of Infrastructure Objects identifier"@en ;
+                              <http://www.w3.org/2004/02/skos/core#altLabel> "RDS-TS Part1 identifier"@en ;
+                              <http://www.w3.org/2004/02/skos/core#definition> "A complex identifier that references an infrastructure object according to RDS-TS Part 1 classification (Classes of Infrastructure Objects) and a specific aspect."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1_A
+rds-onto:RdsTsPart1_A rdf:type owl:Class ;
+                      rdfs:subClassOf rds-onto:RdsTsPart1 ;
+                      rdfs:comment "Systeme zum übergeordneten Management anderer Infrastrukturobjekte"@de ,
+                                   "Systems for overall management of other infrastructure objects"@en ;
+                      rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                      rdfs:label "A" .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1_AT
+rds-onto:RdsTsPart1_AT rdf:type owl:Class ;
+                       rdfs:subClassOf rds-onto:RdsTsPart1_A ;
+                       rdfs:comment "Converter area"@en ,
+                                    "Umrichterbereich"@de ;
+                       rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                       rdfs:label "AT" .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1_AU
+rds-onto:RdsTsPart1_AU rdf:type owl:Class ;
+                       rdfs:subClassOf rds-onto:RdsTsPart1_A ;
+                       rdfs:comment "Auxiliary power area"@en ,
+                                    "Eigenbedarfsbereich"@de ;
+                       rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                       rdfs:label "AU" .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1_G
+rds-onto:RdsTsPart1_G rdf:type owl:Class ;
+                      rdfs:subClassOf rds-onto:RdsTsPart1 ;
+                      rdfs:comment "Systeme für 36 kV < Um ≤ 52 kV"@de ,
+                                   "Systems for 36 kV < Um ≤ 52 kV"@en ;
+                      rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                      rdfs:label "G" .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1_GA
+rds-onto:RdsTsPart1_GA rdf:type owl:Class ;
+                       rdfs:subClassOf rds-onto:RdsTsPart1_G ;
+                       rdfs:comment "AC Distribution for 36 kV < Um ≤ 52 kV"@en ,
+                                    "AC Verteilung für 36 kV < Um ≤ 52 kV"@de ;
+                       rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                       rdfs:label "GA" .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1_GB
+rds-onto:RdsTsPart1_GB rdf:type owl:Class ;
+                       rdfs:subClassOf rds-onto:RdsTsPart1_G ;
+                       rdfs:comment "DC Distribution for 36 kV < Um ≤ 52 kV"@en ,
+                                    "DC Verteilung für 36 kV < Um ≤ 52 kV"@de ;
+                       rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                       rdfs:label "GB" .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1_H
+rds-onto:RdsTsPart1_H rdf:type owl:Class ;
+                      rdfs:subClassOf rds-onto:RdsTsPart1 ;
+                      rdfs:comment "Systeme für 24 kV < Um ≤ 36 kV"@de ,
+                                   "Systems for 24 kV < Um ≤ 36 kV"@en ;
+                      rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                      rdfs:label "H" .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1_HA
+rds-onto:RdsTsPart1_HA rdf:type owl:Class ;
+                       rdfs:subClassOf rds-onto:RdsTsPart1_H ;
+                       rdfs:comment "AC Distribution for 24 kV < Um ≤ 36 kV"@en ,
+                                    "AC Verteilung für 24 kV < Um ≤ 36 kV"@de ;
+                       rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                       rdfs:label "HA" .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1_HB
+rds-onto:RdsTsPart1_HB rdf:type owl:Class ;
+                       rdfs:subClassOf rds-onto:RdsTsPart1_H ;
+                       rdfs:comment "DC Distribution for 24 kV < Um ≤ 36 kV"@en ,
+                                    "DC Verteilung für 24 kV < Um ≤ 36 kV"@de ;
+                       rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                       rdfs:label "HB" .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1_Z
+rds-onto:RdsTsPart1_Z rdf:type owl:Class ;
+                      rdfs:subClassOf rds-onto:RdsTsPart1 ;
+                      rdfs:comment "Objects for housing technical systems or installations of power distribution incl. ancillary systems"@en ,
+                                   "Objekte zur Beherbergung von technischen Systemen oder Installationen der Netzverteilung einschl. Nebensysteme"@de ;
+                      rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                      rdfs:label "Z" .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1_ZG
+rds-onto:RdsTsPart1_ZG rdf:type owl:Class ;
+                       rdfs:subClassOf rds-onto:RdsTsPart1_Z ;
+                       rdfs:comment "Area for rail system (tracks, points, turntables, barriers, signals etc.)"@en ,
+                                    "Fläche für Bahnsystem (Gleise, Weichen, Drehscheiben, Schranken, Signale usw.)"@de ;
+                       rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology> ;
+                       rdfs:label "ZG" .
+
+
+#################################################################
+#    Annotations
+#################################################################
+
+owl:Thing rdfs:comment "The class of OWL individuals." ;
+          rdfs:isDefinedBy owl: ;
+          rdfs:label "Thing" .
+
+
+owl:backwardCompatibleWith rdfs:comment "The annotation property that indicates that a given ontology is backward compatible with another ontology." ;
+                           rdfs:isDefinedBy owl: ;
+                           rdfs:label "backwardCompatibleWith" .
+
+
+owl:deprecated rdfs:comment "The annotation property that indicates that a given entity has been deprecated." ;
+               rdfs:isDefinedBy owl: ;
+               rdfs:label "deprecated" .
+
+
+owl:incompatibleWith rdfs:comment "The annotation property that indicates that a given ontology is incompatible with another ontology." ;
+                     rdfs:isDefinedBy owl: ;
+                     rdfs:label "incompatibleWith" .
+
+
+owl:priorVersion rdfs:comment "The annotation property that indicates the predecessor ontology of a given ontology." ;
+                 rdfs:isDefinedBy owl: ;
+                 rdfs:label "priorVersion" .
+
+
+owl:topObjectProperty rdfs:comment "The object property that relates every two individuals." ;
+                      rdfs:isDefinedBy owl: ;
+                      rdfs:label "topObjectProperty" .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

@@ -1,0 +1,1345 @@
+@prefix : <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology#> .
+@prefix ido: <http://rds.posccaesar.org/ontology/lis14/rdl/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix btl2: <http://purl.org/biotop/btl2.owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix terms: <http://purl.org/dc/terms/> .
+@prefix cdm-id: <http://infohub.siemens-energy.com/identifiers#> .
+@prefix schema: <http://schema.org/> .
+@prefix rds-onto: <http://infohub.siemens-energy.com/rds-ontology/> .
+@prefix rds-ontology: <http://infohub.siemens-energy.com/rds-ontology/> .
+@prefix AnnotationVocabulary: <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/> .
+@base <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology#> .
+
+<http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> rdf:type owl:Ontology ;
+                                                                 owl:versionIRI <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology/1.1> ;
+                                                                 terms:contributor "Alexander García Castro" ,
+                                                                                   "Jesualdo Tomás Fernández-Breis" ;
+                                                                 terms:created "2026-04-29"^^xsd:date ;
+                                                                 terms:creator "Juan Mulero-Hernández" ;
+                                                                 terms:description "Ontology for ISO/IEC 81346 Standard Series - Reference Designation System (RDS)."@en ;
+                                                                 terms:license "Siemens Energy" ;
+                                                                 terms:modified "2026-12-01"^^xsd:date ;
+                                                                 terms:publisher "Siemens Energy" ;
+                                                                 terms:title "RDS Top Ontology"@en ;
+                                                                 rdfs:label "RDS Top Ontology"@en ;
+                                                                 owl:versionInfo 1.1 ;
+                                                                 skos:altLabel "RDS High Level Ontology"@en ,
+                                                                               "Reference Designation System Top Ontology"@en ;
+                                                                 skos:definition "Ontology defining the essential concepts and relationships of the ISO/IEC 81346 Standard Series—Reference Designation System (RDS)."@en .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/dcam/rangeIncludes
+<http://purl.org/dc/dcam/rangeIncludes> rdf:type owl:AnnotationProperty ;
+                                        terms:issued "2020-01-20"^^xsd:date ;
+                                        rdfs:comment "A suggested class for values of this property."@en ;
+                                        rdfs:isDefinedBy <http://purl.org/dc/dcam/> ;
+                                        rdfs:label "Range Includes"@en .
+
+
+###  http://purl.org/dc/terms/contributor
+terms:contributor rdf:type owl:AnnotationProperty ;
+                  <http://purl.org/dc/dcam/rangeIncludes> terms:Agent ;
+                  terms:description "The guidelines for using names of persons or organizations as creators apply to contributors."@en ;
+                  terms:issued "2008-01-14"^^xsd:date ;
+                  rdfs:comment "An entity responsible for making contributions to the resource."@en ;
+                  rdfs:isDefinedBy terms: ;
+                  rdfs:label "Contributor"@en .
+
+
+###  http://purl.org/dc/terms/created
+terms:created rdf:type owl:AnnotationProperty ;
+              terms:description "Recommended practice is to describe the date, date/time, or period of time as recommended for the property Date, of which this is a subproperty."@en ;
+              terms:issued "2000-07-11"^^xsd:date ;
+              rdfs:comment "Date of creation of the resource."@en ;
+              rdfs:isDefinedBy "http://purl.org/dc/terms/" ;
+              rdfs:label "Date Created"@en ;
+              rdfs:subPropertyOf terms:date .
+
+
+###  http://purl.org/dc/terms/creator
+terms:creator rdf:type owl:AnnotationProperty ;
+              terms:description "Recommended practice is to identify the creator with a URI.  If this is not possible or feasible, a literal value that identifies the creator may be provided."@en ;
+              terms:issued "2008-01-14"^^xsd:date ;
+              rdfs:comment "An entity responsible for making the resource."@en ;
+              rdfs:isDefinedBy terms: ;
+              rdfs:label "Creator"@en ;
+              rdfs:subPropertyOf terms:contributor .
+
+
+###  http://purl.org/dc/terms/date
+terms:date rdf:type owl:AnnotationProperty ;
+           terms:description "Date may be used to express temporal information at any level of granularity.  Recommended practice is to express the date, date/time, or period of time according to ISO 8601-1 [[ISO 8601-1](https://www.iso.org/iso-8601-date-and-time-format.html)] or a published profile of the ISO standard, such as the W3C Note on Date and Time Formats [[W3CDTF](https://www.w3.org/TR/NOTE-datetime)] or the Extended Date/Time Format Specification [[EDTF](http://www.loc.gov/standards/datetime/)].  If the full date is unknown, month and year (YYYY-MM) or just year (YYYY) may be used. Date ranges may be specified using ISO 8601 period of time specification in which start and end dates are separated by a '/' (slash) character.  Either the start or end date may be missing."@en ;
+           terms:issued "2008-01-14"^^xsd:date ;
+           rdfs:comment "A point or period of time associated with an event in the lifecycle of the resource."@en ;
+           rdfs:isDefinedBy "http://purl.org/dc/terms/" ;
+           rdfs:label "Date"@en .
+
+
+###  http://purl.org/dc/terms/description
+terms:description rdf:type owl:AnnotationProperty ;
+                  terms:description "Description may include but is not limited to: an abstract, a table of contents, a graphical representation, or a free-text account of the resource."@en ;
+                  terms:issued "2008-01-14"^^xsd:date ;
+                  rdfs:comment "An account of the resource."@en ;
+                  rdfs:isDefinedBy terms: ;
+                  rdfs:label "Description"@en .
+
+
+###  http://purl.org/dc/terms/issued
+terms:issued rdf:type owl:AnnotationProperty ;
+             terms:description "Recommended practice is to describe the date, date/time, or period of time as recommended for the property Date, of which this is a subproperty."@en ;
+             terms:issued "2000-07-11"^^xsd:date ;
+             rdfs:comment "Date of formal issuance of the resource."@en ;
+             rdfs:isDefinedBy terms: ;
+             rdfs:label "Date Issued"@en ;
+             rdfs:subPropertyOf terms:date .
+
+
+###  http://purl.org/dc/terms/license
+terms:license rdf:type owl:AnnotationProperty ;
+              <http://purl.org/dc/dcam/rangeIncludes> terms:LicenseDocument ;
+              terms:description "Recommended practice is to identify the license document with a URI. If this is not possible or feasible, a literal value that identifies the license may be provided."@en ;
+              terms:issued "2004-06-14"^^xsd:date ;
+              rdfs:comment "A legal document giving official permission to do something with the resource."@en ;
+              rdfs:isDefinedBy terms: ;
+              rdfs:label "License"@en .
+
+
+###  http://purl.org/dc/terms/modified
+terms:modified rdf:type owl:AnnotationProperty ;
+               terms:description "Recommended practice is to describe the date, date/time, or period of time as recommended for the property Date, of which this is a subproperty."@en ;
+               terms:issued "2000-07-11"^^xsd:date ;
+               rdfs:comment "Date on which the resource was changed."@en ;
+               rdfs:isDefinedBy terms: ;
+               rdfs:label "Date Modified"@en ;
+               rdfs:subPropertyOf terms:date .
+
+
+###  http://purl.org/dc/terms/publisher
+terms:publisher rdf:type owl:AnnotationProperty ;
+                <http://purl.org/dc/dcam/rangeIncludes> terms:Agent ;
+                terms:issued "2008-01-14"^^xsd:date ;
+                rdfs:comment "An entity responsible for making the resource available."@en ;
+                rdfs:isDefinedBy terms: ;
+                rdfs:label "Publisher"@en .
+
+
+###  http://purl.org/dc/terms/source
+terms:source rdf:type owl:AnnotationProperty ;
+             terms:description "This property is intended to be used with non-literal values. The described resource may be derived from the related resource in whole or in part. Best practice is to identify the related resource by means of a URI or a string conforming to a formal identification system."@en ;
+             terms:issued "2008-01-14"^^xsd:date ;
+             rdfs:comment "A related resource from which the described resource is derived."@en ;
+             rdfs:isDefinedBy "http://purl.org/dc/terms/" ;
+             rdfs:label "Source"@en .
+
+
+###  http://purl.org/dc/terms/title
+terms:title rdf:type owl:AnnotationProperty ;
+            terms:issued "2008-01-14"^^xsd:date ;
+            rdfs:comment "A name given to the resource."@en ;
+            rdfs:isDefinedBy "http://purl.org/dc/terms/" ;
+            rdfs:label "Title"@en .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#comment
+rdfs:comment rdfs:comment "A description of the subject resource." ;
+             rdfs:isDefinedBy rdfs: ;
+             rdfs:label "comment" ;
+             AnnotationVocabulary:usageNote "IDO includes a number of rdfs:comment annotations. Clarify how to reconcile this with the IOF Annotation Property Guide V2.2, which states that \"comment MUST NOT be used\"." .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+rdfs:isDefinedBy rdfs:comment "The definition of the subject resource." ;
+                 rdfs:isDefinedBy rdfs: ;
+                 rdfs:label "isDefinedBy" ;
+                 rdfs:subPropertyOf rdfs:seeAlso .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#label
+rdfs:label rdfs:comment "A human-readable name for the subject." ;
+           rdfs:isDefinedBy rdfs: ;
+           rdfs:label "label" .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#seeAlso
+rdfs:seeAlso rdfs:comment "Further information about the subject resource." ;
+             rdfs:isDefinedBy rdfs: ;
+             rdfs:label "seeAlso" .
+
+
+###  http://www.w3.org/2002/07/owl#versionInfo
+owl:versionInfo rdf:type owl:AnnotationProperty ;
+                rdfs:comment "The annotation property that provides version information for an ontology or another OWL construct." ;
+                rdfs:isDefinedBy owl: ;
+                rdfs:label "versionInfo" .
+
+
+###  http://www.w3.org/2004/02/skos/core#altLabel
+skos:altLabel rdf:type owl:AnnotationProperty ;
+              rdfs:comment "The range of skos:altLabel is the class of RDF plain literals."@en ,
+                           "skos:prefLabel, skos:altLabel and skos:hiddenLabel are pairwise disjoint properties."@en ;
+              rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+              rdfs:label "alternative label"@en ;
+              skos:definition "An alternative lexical label for a resource."@en ;
+              skos:example "Acronyms, abbreviations, spelling variants, and irregular plural/singular forms may be included among the alternative labels for a concept. Mis-spelled terms are normally included as hidden labels (see skos:hiddenLabel)."@en ;
+              rdfs:subPropertyOf rdfs:label .
+
+
+###  http://www.w3.org/2004/02/skos/core#definition
+skos:definition rdf:type owl:AnnotationProperty ;
+                rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+                rdfs:label "definition"@en ;
+                skos:definition "A statement or formal explanation of the meaning of a concept."@en ;
+                rdfs:subPropertyOf skos:note .
+
+
+###  http://www.w3.org/2004/02/skos/core#example
+skos:example rdf:type owl:AnnotationProperty ;
+             rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+             rdfs:label "example"@en ;
+             skos:definition "An example of the use of a concept."@en ;
+             rdfs:subPropertyOf skos:note .
+
+
+###  http://www.w3.org/2004/02/skos/core#note
+skos:note rdf:type owl:AnnotationProperty ;
+          rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+          rdfs:label "note"@en ;
+          skos:definition "A general note, for any purpose."@en ;
+          skos:scopeNote "This property may be used directly, or as a super-property for more specific note types."@en .
+
+
+###  http://www.w3.org/2004/02/skos/core#prefLabel
+skos:prefLabel rdf:type owl:AnnotationProperty ;
+               rdfs:comment "A resource has no more than one value of skos:prefLabel per language tag, and no more than one value of skos:prefLabel without language tag."@en ,
+                            "The range of skos:prefLabel is the class of RDF plain literals."@en ,
+                            """skos:prefLabel, skos:altLabel and skos:hiddenLabel are pairwise
+      disjoint properties."""@en ;
+               rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+               rdfs:label "preferred label"@en ;
+               skos:definition "The preferred lexical label for a resource, in a given language."@en ;
+               rdfs:subPropertyOf rdfs:label .
+
+
+###  http://www.w3.org/2004/02/skos/core#scopeNote
+skos:scopeNote rdf:type owl:AnnotationProperty ;
+               rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+               rdfs:label "scope note"@en ;
+               skos:definition "A note that helps to clarify the meaning and/or the use of a concept."@en ;
+               rdfs:subPropertyOf skos:note .
+
+
+###  https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+AnnotationVocabulary:adaptedFrom rdf:type owl:AnnotationProperty ;
+                                 rdfs:isDefinedBy "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/"^^xsd:anyURI ;
+                                 rdfs:label "adapted from"@en ;
+                                 skos:definition "source for the resource that was modified to create the subject resource"@en ;
+                                 rdfs:subPropertyOf terms:source .
+
+
+###  https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+AnnotationVocabulary:isPrimitive rdf:type owl:AnnotationProperty ;
+                                 rdfs:isDefinedBy "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/"^^xsd:anyURI ;
+                                 rdfs:label "is primitive"@en ;
+                                 skos:definition "boolean flag indicating that necessary and sufficient conditions are not provided"@en ;
+                                 AnnotationVocabulary:usageNote "&apos;is primitive&apos; must be present if the term does not have necessary and sufficient conditions and the value of the annotation must be set to true. When &apos;is primitive&apos; is set to true, a value for a &apos;primitive rationale&apos; annotation must also be provided."@en .
+
+
+###  https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+AnnotationVocabulary:naturalLanguageDefinition rdf:type owl:AnnotationProperty ;
+                                               rdfs:isDefinedBy "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/"^^xsd:anyURI ;
+                                               rdfs:label "natural language definition"@en ;
+                                               skos:definition "definition written in plain text for human understanding"@en ;
+                                               AnnotationVocabulary:usageNote """This annotation is Required for each non-primitive or non-axiomatic class of an IOF (OWL or Common Logic) ontology. 
+ - It is optional for primitive (aka axiomatic) classes since such the Elucidation annotation is required and will satisfy the role of a natural language definition.
+ - It is optional, but recommended, for relations when the intent of a relation may be misunderstood.
+ - There should be at most one.
+ - This natural language definition should be subject matter expert friendly and consistent with any formal definition or elucidation.
+ - Natural language definitions should use class and relation names with following caveats:
+ a) Relations – For those relations whose label (i.e. local identifier) consist of multiple terms hyphenate the terms of the label: e.g. &apos;hasPlan&apos; would be written as &apos;has-plan&apos;
+ b) Classes – For classes whose label has multiple distinct terms, e.g, ManufacturingOperationSpecification, separate the terms but bound them with apostrophe marks: &apos;Manufacturing Operation Specification&apos;."""@en ;
+                                               rdfs:subPropertyOf skos:definition .
+
+
+###  https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+AnnotationVocabulary:primitiveRationale rdf:type owl:AnnotationProperty ;
+                                        rdfs:isDefinedBy "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/"^^xsd:anyURI ;
+                                        rdfs:label "primitive rationale"@en ;
+                                        skos:definition "reason why necessary and sufficient conditions could not be provided"@en ;
+                                        AnnotationVocabulary:usageNote "When &apos;is primitive&apos; is set to true, a value for &apos;primitive rationale&apos; must be provided. The rationale should indicate what is missing if additional work is required to define necessary and sufficient conditions."@en ;
+                                        rdfs:subPropertyOf skos:note .
+
+
+###  https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+AnnotationVocabulary:semiFormalNaturalLanguageAxiom rdf:type owl:AnnotationProperty ;
+                                                    rdfs:isDefinedBy "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/"^^xsd:anyURI ;
+                                                    rdfs:label "semi-formal natural language axiom"@en ;
+                                                    skos:definition "logic axiom expressed in natural language"@en ;
+                                                    AnnotationVocabulary:usageNote "Semi-formal natural language axioms MAY be provided if the term is primitive (is primitive is true). A construct MAY include more than one semi-formal natural language axiom annotation."@en ;
+                                                    rdfs:subPropertyOf skos:note .
+
+
+###  https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+AnnotationVocabulary:usageNote rdf:type owl:AnnotationProperty ;
+                               rdfs:isDefinedBy "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/"^^xsd:anyURI ;
+                               rdfs:label "usage note"@en ;
+                               skos:definition "note that provides information about how a given notion or resource is used in the ontology&apos;s context"@en ;
+                               AnnotationVocabulary:usageNote "note that provides information about how a given notion or resource is used in the ontology&apos;s context"@en ;
+                               rdfs:subPropertyOf skos:note .
+
+
+#################################################################
+#    Datatypes
+#################################################################
+
+###  http://www.w3.org/2001/XMLSchema#date
+xsd:date rdf:type rdfs:Datatype .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://infohub.siemens-energy.com/identifiers#hasComplexIdentifier
+cdm-id:hasComplexIdentifier rdf:type owl:ObjectProperty ;
+                            rdfs:subPropertyOf ido:representedIn ;
+                            rdfs:domain owl:Thing ;
+                            rdfs:range cdm-id:ComplexIdentifier ;
+                            rdfs:isDefinedBy <http://infohub.siemens-energy.com/identifiers> ;
+                            rdfs:label "has complex identifier"@en ;
+                            skos:definition "A relation that links an entity to its complex (multi-part) identifier."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect
+rds-ontology:hasRdsAspect rdf:type owl:ObjectProperty ;
+                          rdfs:subPropertyOf rds-ontology:hasRdsInformationObject ;
+                          rdfs:domain [ rdf:type owl:Class ;
+                                        owl:unionOf ( rds-ontology:RdsCode
+                                                      rds-ontology:RdsIdentifier
+                                                    )
+                                      ] ;
+                          rdfs:range rds-ontology:Aspect ;
+                          rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                          rdfs:label "has RDS aspect"@en ;
+                          skos:altLabel "hasAspect"@en ;
+                          skos:definition "Relates the RDS identifier or RDS code with its aspect."@en ;
+                          AnnotationVocabulary:adaptedFrom <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/hasAspect> .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasRdsClassification
+rds-ontology:hasRdsClassification rdf:type owl:ObjectProperty ;
+                                  rdfs:subPropertyOf rds-ontology:hasRdsInformationObject ;
+                                  rdfs:domain [ rdf:type owl:Class ;
+                                                owl:unionOf ( rds-ontology:RdsCode
+                                                              rds-ontology:RdsIdentifier
+                                                            )
+                                              ] ;
+                                  rdfs:range rds-ontology:RdsClassification ;
+                                  rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                                  rdfs:label "has RDS classification"@en ;
+                                  skos:altLabel "has RDS context"@en ,
+                                                "has RDS specification"@en ;
+                                  skos:definition "Relates the RDS identifier or RDS code with its RDS classification."@en ;
+                                  AnnotationVocabulary:adaptedFrom <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/hasRdsClassification> .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasRdsCode
+rds-ontology:hasRdsCode rdf:type owl:ObjectProperty ;
+                        rdfs:subPropertyOf rds-ontology:hasRdsInformationObject ;
+                        rdfs:domain owl:Thing ;
+                        rdfs:range rds-ontology:RdsCode ;
+                        rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                        rdfs:label "has RDS code"@en ;
+                        skos:altLabel "hasRdsCode"@en ;
+                        skos:definition "Relates an entity with its RDS code."@en ;
+                        AnnotationVocabulary:adaptedFrom <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/hasCode> .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasRdsIdentifier
+rds-ontology:hasRdsIdentifier rdf:type owl:ObjectProperty ;
+                              rdfs:subPropertyOf cdm-id:hasComplexIdentifier ,
+                                                 rds-ontology:hasRdsInformationObject ;
+                              rdfs:domain owl:Thing ;
+                              rdfs:range rds-ontology:RdsIdentifier ;
+                              rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                              rdfs:label "has RDS identifier"@en ;
+                              skos:altLabel "hasRdsIdentifier"@en ;
+                              skos:definition "Relates an entity with its RDS identifier."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasRdsInformationObject
+rds-ontology:hasRdsInformationObject rdf:type owl:ObjectProperty ;
+                                     rdfs:subPropertyOf ido:representedIn ;
+                                     rdfs:domain owl:Thing ;
+                                     rdfs:range rds-ontology:RdsInformationObject ;
+                                     rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                                     rdfs:label "has RDS Information Object"@en ;
+                                     skos:altLabel "hasRdsInformationObject"@en ;
+                                     skos:definition "Relates an entity with an RDS Information Object entity."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/isAssociatedTo
+rds-ontology:isAssociatedTo rdf:type owl:ObjectProperty ,
+                                     owl:SymmetricProperty ;
+                            rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                            rdfs:label "isAssociatedTo"@en ;
+                            skos:definition "A symmetric relation between distinct identifiers that refer to the same real-world entity."@en ;
+                            AnnotationVocabulary:adaptedFrom <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/isAssociatedTo> .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+ido:functionOf rdf:type owl:ObjectProperty ;
+               owl:inverseOf ido:hasFunction ;
+               rdfs:domain ido:Function ;
+               rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+               rdfs:label "functionOf" ;
+               rdfs:seeAlso ido:hasFunction ;
+               AnnotationVocabulary:isPrimitive "false"^^xsd:boolean ;
+               AnnotationVocabulary:usageNote "For annotations, see the inverse relation 'has function'." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+ido:functionalPartOf rdf:type owl:ObjectProperty ;
+                     rdfs:subPropertyOf ido:partOf ;
+                     owl:inverseOf ido:hasFunctionalPart ;
+                     rdfs:domain ido:FunctionalObject ;
+                     rdfs:range ido:System ;
+                     rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+                     rdfs:label "functionalPartOf" ;
+                     rdfs:seeAlso ido:hasFunctionalPart ;
+                     AnnotationVocabulary:isPrimitive "false"^^xsd:boolean ;
+                     AnnotationVocabulary:usageNote "For annotations, see the inverse relation 'has functional part'." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+ido:hasFunction rdf:type owl:ObjectProperty ;
+                rdfs:range ido:Function ;
+                rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+                rdfs:label "hasFunction" ;
+                rdfs:seeAlso <http://purl.obolibrary.org/obo/BFO_0000197> ,
+                             <http://purl.obolibrary.org/obo/RO_0000085> ,
+                             ido:functionOf ,
+                             "ISO 15926-2:2003 'functional_physical_object'" ;
+                skos:example "A pump has the function of moving fluids, a door has the function of an explosion barrier." ;
+                AnnotationVocabulary:isPrimitive "false"^^xsd:boolean ;
+                AnnotationVocabulary:naturalLanguageDefinition "x 'has function' y if and only if x 'has potential' y, and y is a 'function'." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+ido:hasFunctionalPart rdf:type owl:ObjectProperty ;
+                      rdfs:subPropertyOf ido:hasPart ;
+                      rdfs:domain ido:System ;
+                      rdfs:range ido:FunctionalObject ;
+                      rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+                      rdfs:label "hasFunctionalPart" ;
+                      rdfs:seeAlso ido:partOf ;
+                      skos:example "A separation system has a cooling system as functional part." ;
+                      AnnotationVocabulary:isPrimitive "true"^^xsd:boolean ;
+                      AnnotationVocabulary:naturalLanguageDefinition "If x 'has functional part' y, then x is a 'system' of which y is a part, and y has one or more functions that contribute to the function of x." ;
+                      AnnotationVocabulary:primitiveRationale "The notion of \"contributing function\" is not fully accounted for in IDO." ;
+                      AnnotationVocabulary:usageNote "'has functional part' is used to represent the functional break-down of a system. Where x is a functional part of a system y, the realisation of one or more functions of x contributes to the performance of y." ,
+                                                     "'has functional part' provides a compact way of modeling that is not expressive enough to model multiple functional breakdowns. Note that modeling 'has part' directly between Function/Disposition instances gives a higher flexibility and precision, in particular when objects have multiple functions or dispositions." ,
+                                                     "If 'has part' relationship is modeled between Function/Disposition instances, 'has functional part' can be inferred between the objects that are bearers of the respective functions/dispositions if the corresponding rules are implemented." ,
+                                                     "Note that, for physical objects, 'has functional part' is a specialization of 'has arranged part'." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+ido:hasPart rdf:type owl:ObjectProperty ;
+            owl:inverseOf ido:partOf ;
+            rdfs:domain owl:Thing ;
+            rdfs:range owl:Thing ;
+            rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+            rdfs:label "hasPart" ;
+            rdfs:seeAlso <http://purl.obolibrary.org/obo/BFO_0000051> ,
+                         <http://purl.obolibrary.org/obo/BFO_0000117> ,
+                         <http://purl.obolibrary.org/obo/BFO_0000178> ,
+                         ido:partOf ,
+                         <http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#part> ,
+                         <http://www.w3.org/ns/ssn/hasSubSystem> ,
+                         "ISO 15926-2:2003 'composition_of_individual'" ;
+            skos:example "A system has functional parts, a process has stages, a plant is partitioned into areas." ;
+            AnnotationVocabulary:isPrimitive "true"^^xsd:boolean ;
+            AnnotationVocabulary:naturalLanguageDefinition "If x 'has part' y, then y is a part of x." ;
+            AnnotationVocabulary:primitiveRationale "Parthood is a primitive for ontologies." ;
+            AnnotationVocabulary:usageNote "The relationship x 'has part' y implies that y  is physically or conceptually associated with x, contributing to its  structure, functionality, or characteristics." ,
+                                           "Where possible, the sub-properties should be used. This property can be used for arbitrary aggregates." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+ido:hasQuality rdf:type owl:ObjectProperty ;
+               owl:inverseOf ido:qualityOf ;
+               rdfs:domain ido:Object ;
+               rdfs:range ido:Quality ;
+               rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+               rdfs:label "hasQuality" ;
+               rdfs:seeAlso <http://purl.obolibrary.org/obo/BFO_0000196> ,
+                            <http://purl.obolibrary.org/obo/RO_0000086> ,
+                            ido:qualityOf ;
+               skos:example "A motor has rated output power, a lightbulb has luminance, an amount of liquid has mass, a bar of metal has chemical composition, a document has readability." ;
+               AnnotationVocabulary:isPrimitive "true"^^xsd:boolean ;
+               AnnotationVocabulary:naturalLanguageDefinition "If x 'has quality' y, then x is an 'object', and y is a 'quality' that is dependent on x." ;
+               AnnotationVocabulary:primitiveRationale "The relation of dependence is not defined in IDO." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+ido:hasQualityQuantifiedAs rdf:type owl:ObjectProperty ;
+                           rdfs:subPropertyOf ido:representedIn ;
+                           owl:inverseOf ido:quantifiesQualityOf ;
+                           rdfs:domain ido:Object ;
+                           rdfs:range ido:QualityDatum ;
+                           rdfs:label "hasQualityQuantifiedAs" ;
+                           rdfs:seeAlso ido:quantifiesQualityOf ;
+                           skos:example "The GeoSPARQL object property geo:hasLength relates (spatial) objects to datums that provide length with number and unit of measure. lis:hasQualityQuantifiedAs is suitable as a superproperty in an alignment with GeoSPARQL data that includes geo:hasLength relationships." ;
+                           AnnotationVocabulary:isPrimitive "false"^^xsd:boolean ;
+                           AnnotationVocabulary:naturalLanguageDefinition "If x 'has quality quantified as' y, then x is an 'object', and y is a 'quality datum' that 'quantifies quality' a 'quality' of x." ;
+                           AnnotationVocabulary:usageNote "This relation is suitable as the top node in a taxonomy of \"shortcut\" relations that relate objects directly to quality datums, leaving the quality implicit." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+ido:hasResident rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf ido:locatedRelativeTo ;
+                owl:inverseOf ido:residesIn ;
+                rdfs:domain ido:Location ;
+                rdfs:range ido:PhysicalObject ;
+                rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+                rdfs:label "hasResident" ;
+                rdfs:seeAlso ido:residesIn ,
+                             "ISO 15926-2:2003 'relative_location'" ;
+                AnnotationVocabulary:isPrimitive "false"^^xsd:boolean ;
+                AnnotationVocabulary:usageNote "For annotations, see the inverse relation 'resides in'." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+ido:isAbout rdf:type owl:ObjectProperty ;
+            owl:inverseOf ido:representedIn ;
+            rdfs:domain ido:InformationObject ;
+            rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+            rdfs:label "isAbout" ;
+            rdfs:seeAlso <http://purl.obolibrary.org/obo/IAO_0000136> ,
+                         ido:representedIn ,
+                         "ISO 15926-2:2003 'representation_of_thing'" ;
+            skos:example "A regulation describes a procedure, a datum quantifies a quality, a nameplate provides basic information about a pressure vessel, a log file traces quantity values during an activity." ;
+            skos:scopeNote "This relation is suitable as the top node in a taxonomy of relations between information objects and entities, including describing, naming, characterisation, and evaluation." ;
+            AnnotationVocabulary:isPrimitive "true"^^xsd:boolean ;
+            AnnotationVocabulary:naturalLanguageDefinition "If x 'is about' y, then x is an 'information object' of relevance to y." ;
+            AnnotationVocabulary:primitiveRationale "A comprehensive account of aboutness is beyond the scope of IDO." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+ido:locatedRelativeTo rdf:type owl:ObjectProperty ,
+                               owl:SymmetricProperty ;
+                      rdfs:domain ido:Object ;
+                      rdfs:range ido:Object ;
+                      rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+                      rdfs:label "locatedRelativeTo" ;
+                      rdfs:seeAlso <http://purl.obolibrary.org/obo/BFO_0000171> ,
+                                   <http://purl.obolibrary.org/obo/BFO_0000210> ,
+                                   <http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#generic-location> ,
+                                   "ISO 15926-2:2003 'relative_location'" ;
+                      skos:example "An outlet is below an inlet, a door is inside an opening, a motor is inside an enclosure." ;
+                      AnnotationVocabulary:isPrimitive "true"^^xsd:boolean ;
+                      AnnotationVocabulary:naturalLanguageDefinition "If x is 'located relative to' y, then x and y are 'object's with location in space." ;
+                      AnnotationVocabulary:primitiveRationale "The notion of relative location in space is introduced with this relation." ;
+                      AnnotationVocabulary:usageNote "This relation is \"abstract\" (in the object-orientation sense of the word) in that it serves only as a parent relation to specialized relations of relative location." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+ido:partOf rdf:type owl:ObjectProperty ;
+           rdfs:domain owl:Thing ;
+           rdfs:range owl:Thing ;
+           rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+           rdfs:label "partOf" ;
+           rdfs:seeAlso ido:hasPart ;
+           AnnotationVocabulary:isPrimitive "false"^^xsd:boolean ;
+           AnnotationVocabulary:usageNote "For annotations, see the inverse relation 'has part'." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+ido:qualityOf rdf:type owl:ObjectProperty ;
+              rdfs:domain ido:Quality ;
+              rdfs:range ido:Object ;
+              rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+              rdfs:label "qualityOf" ;
+              rdfs:seeAlso ido:hasQuality ;
+              AnnotationVocabulary:isPrimitive "false"^^xsd:boolean ;
+              AnnotationVocabulary:usageNote "For annotations, see the inverse relation 'has quality'." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+ido:qualityQuantifiedAs rdf:type owl:ObjectProperty ;
+                        rdfs:subPropertyOf ido:representedIn ;
+                        owl:inverseOf ido:quantifiesQuality ;
+                        rdfs:domain ido:Quality ;
+                        rdfs:range ido:QualityDatum ;
+                        rdfs:label "qualityQuantifiedAs" ;
+                        rdfs:seeAlso <http://purl.obolibrary.org/obo/IAO_0000417> ,
+                                     ido:quantifiesQuality ,
+                                     <http://www.w3.org/ns/ssn/observedProperty> ,
+                                     "ISO 15926-2:2003 'property_quantification'" ;
+                        skos:example "The nominal outer diameter of a pipe is 324 mm, the measured temperature of a boiler is 150 degrees Celsius, the colour of a surface is 'red'." ;
+                        AnnotationVocabulary:isPrimitive "false"^^xsd:boolean ;
+                        AnnotationVocabulary:naturalLanguageDefinition "If x is a 'quality quantified as' y, then x is an 'quality' that is 'represented in' the 'quality datum' y." ;
+                        AnnotationVocabulary:usageNote "The range of 'quality quantified as' is 'quality datum', which includes data that do not follow the \"unit of measure with value\" pattern. Examples are colours and chemical composition categories." .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource ido:qualityQuantifiedAs ;
+   owl:annotatedProperty rdfs:seeAlso ;
+   owl:annotatedTarget <http://purl.obolibrary.org/obo/IAO_0000417> ;
+   rdfs:comment "IAO_0000417 is 'is quality measured as' of the Information Artifact Ontology. In IDO, the term \"quantified\" replaces \"measured\" to support cases where measurement is not involved, as in, e.g., estimates."
+ ] .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+ido:quantifiesQuality rdf:type owl:ObjectProperty ;
+                      rdfs:subPropertyOf ido:isAbout ;
+                      rdfs:domain ido:QualityDatum ;
+                      rdfs:range ido:Quality ;
+                      rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+                      rdfs:label "quantifiesQuality" ;
+                      rdfs:seeAlso ido:qualityQuantifiedAs ;
+                      AnnotationVocabulary:isPrimitive "false"^^xsd:boolean ;
+                      AnnotationVocabulary:usageNote "For annotations, see the inverse relation 'quality quantified as'." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+ido:quantifiesQualityOf rdf:type owl:ObjectProperty ;
+                        rdfs:subPropertyOf ido:isAbout ;
+                        rdfs:domain ido:QualityDatum ;
+                        rdfs:range ido:Object ;
+                        rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+                        rdfs:label "quantifiesQualityOf" ;
+                        rdfs:seeAlso ido:hasQualityQuantifiedAs ;
+                        AnnotationVocabulary:isPrimitive "false"^^xsd:boolean ;
+                        AnnotationVocabulary:usageNote "For annotations, see the inverse relation 'has quality quantified as'." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+ido:representedIn rdf:type owl:ObjectProperty ;
+                  rdfs:range ido:InformationObject ;
+                  rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+                  rdfs:label "representedIn" ;
+                  rdfs:seeAlso ido:isAbout ;
+                  AnnotationVocabulary:isPrimitive "false"^^xsd:boolean ;
+                  AnnotationVocabulary:usageNote "For annotations, see the inverse relation 'is about'." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+ido:residesIn rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf ido:locatedRelativeTo ;
+              rdfs:domain ido:PhysicalObject ;
+              rdfs:range ido:Location ;
+              rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+              rdfs:label "residesIn" ;
+              rdfs:seeAlso ido:hasResident ,
+                           "ISO 15926-2:2003 'relative_location'" ;
+              skos:example "An engine is located in a machine room, a pressure vessel is located in an outdoors plant area." ;
+              AnnotationVocabulary:isPrimitive "true"^^xsd:boolean ;
+              AnnotationVocabulary:naturalLanguageDefinition "If x 'resides in' y, then x is a 'physical object', y is a 'location', and x is located entirely within y." ;
+              AnnotationVocabulary:primitiveRationale "The notion of being \"located within\" is not fully defined here, leaving open whether this is understood in terms of boundaries of physical objects or a fixed frame of reference." ;
+              AnnotationVocabulary:usageNote "This relation may be used where an object x is located in a site y, defined in terms of boundaries of a physical object, that may change its location over time." .
+
+
+###  http://www.ontology-of-units-of-measure.org/resource/om-2/hasUnit
+<http://www.ontology-of-units-of-measure.org/resource/om-2/hasUnit> rdf:type owl:ObjectProperty ;
+                                                                    rdfs:domain <http://www.ontology-of-units-of-measure.org/resource/om-2/Measure> ;
+                                                                    rdfs:range <http://www.ontology-of-units-of-measure.org/resource/om-2/Unit> ;
+                                                                    rdfs:isDefinedBy <http://www.ontology-of-units-of-measure.org/resource/om-2/> ;
+                                                                    rdfs:label "has unit"@en ;
+                                                                    skos:definition "Relates a measure to its unit of measurement."@en .
+
+
+###  http://www.w3.org/1999/02/22-rdf-syntax-ns#object
+rdf:object rdf:type owl:ObjectProperty ;
+           rdfs:comment "The object of the subject RDF statement." ;
+           rdfs:isDefinedBy rdf: ;
+           rdfs:label "object" .
+
+
+###  http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate
+rdf:predicate rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf owl:topObjectProperty ;
+              rdfs:comment "The predicate of the subject RDF statement." ;
+              rdfs:isDefinedBy rdf: ;
+              rdfs:label "predicate" .
+
+
+###  http://www.w3.org/1999/02/22-rdf-syntax-ns#subject
+rdf:subject rdf:type owl:ObjectProperty ;
+            rdfs:subPropertyOf owl:topObjectProperty ;
+            rdfs:comment "The subject of the subject RDF statement." ;
+            rdfs:isDefinedBy rdf: ;
+            rdfs:label "subject" .
+
+
+###  http://www.w3.org/2002/07/owl#topObjectProperty
+owl:topObjectProperty rdfs:comment "The object property that relates every two individuals." ;
+                      rdfs:isDefinedBy owl: ;
+                      rdfs:label "topObjectProperty" .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://infohub.siemens-energy.com/rds-ontology/hasNumberID
+rds-ontology:hasNumberID rdf:type owl:DatatypeProperty ;
+                         rdfs:domain rds-ontology:RdsCode ;
+                         rdfs:range xsd:integer ;
+                         rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                         rdfs:label "has number ID"@en ;
+                         skos:altLabel "hasNumberID"@en ;
+                         skos:definition "Relates the RDS code with its property ID number."@en ;
+                         AnnotationVocabulary:adaptedFrom <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/hasNumberID> .
+
+
+###  http://purl.org/biotop/btl2.owl#hasValue
+btl2:hasValue rdf:type owl:DatatypeProperty ;
+              rdfs:domain owl:Thing ;
+              rdfs:range rdfs:Literal ;
+              rdfs:isDefinedBy <http://purl.org/biotop/btl2.owl> ;
+              rdfs:label "has value"@en ;
+              skos:definition "Relates an entity to its associated numerical or literal value."@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://infohub.siemens-energy.com/identifiers#ComplexIdentifier
+cdm-id:ComplexIdentifier rdf:type owl:Class ;
+                         rdfs:subClassOf ido:InformationObject ;
+                         rdfs:isDefinedBy <http://infohub.siemens-energy.com/identifiers> ;
+                         rdfs:label "complex identifier"@en ;
+                         skos:definition "An identifier composed of multiple structured parts, each contributing to a globally unique identification."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/Aspect
+rds-ontology:Aspect rdf:type owl:Class ;
+                    rdfs:subClassOf rds-ontology:RdsInformationObject ;
+                    rdfs:comment "The different viewpoints according to ISO/IEC 81346-1, e.g. \"Functional\", \"Product\", \"Location\", \"Process\"  and \"Type\". More Aspects can be added, according to the needs of the project."@en ;
+                    rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                    rdfs:label "RDS Aspect"@en ;
+                    skos:altLabel "Aspect"@en ;
+                    skos:definition "Specified way of viewing an object [SOURCE: ISO 81346-1:2022, 3.3]"@en ;
+                    AnnotationVocabulary:adaptedFrom <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/Aspect> .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject
+rds-ontology:InfrastructureObject rdf:type owl:Class ;
+                                  rdfs:subClassOf ido:Object ;
+                                  rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                                  rdfs:label "Infrastructure Object"@en ;
+                                  skos:altLabel "InfrastructureObject"@en ;
+                                  skos:definition "An object that forms part of the basic structure of an industrial installation."@en ;
+                                  skos:scopeNote "Infrastructure objects are heterogeneous in nature. They include physical objects (e.g. buildings, converter poles) and sites (e.g. converter areas)."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/OneLetterCode
+rds-ontology:OneLetterCode rdf:type owl:Class ;
+                           rdfs:subClassOf rds-ontology:RdsCode ,
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty ido:isAbout ;
+                                             owl:hasValue rds-ontology:PrimeSystem
+                                           ] ;
+                           rdfs:comment "A single letter code representing the entry class"@en ;
+                           rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                           rdfs:label "One Letter Code"@en ;
+                           skos:altLabel "OneLetterCode"@en ;
+                           skos:definition "One letter identification of the RDS classes"@en ;
+                           AnnotationVocabulary:adaptedFrom <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/OneLetterIdentifier> .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsClassification
+rds-ontology:RdsClassification rdf:type owl:Class ;
+                               rdfs:subClassOf rds-ontology:RdsInformationObject ;
+                               rdfs:comment """ISO/IEC 81346 series has different parts depending on the technical domain it refers to.
+These different classifications are 81346 -2, -10, -12, -14, -20, and also -8, -50."""@en ;
+                               rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                               rdfs:label "RDS Classification"@en ;
+                               skos:altLabel "RDS Context"@en ,
+                                             "RDS Serialization"@en ;
+                               skos:definition "Identification of the 81346 series parts"@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsCode
+rds-ontology:RdsCode rdf:type owl:Class ;
+                     rdfs:subClassOf rds-ontology:RdsInformationObject ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty rds-ontology:hasRdsAspect ;
+                                       owl:someValuesFrom rds-ontology:Aspect
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty rds-ontology:hasRdsClassification ;
+                                       owl:someValuesFrom rds-ontology:RdsClassification
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty rds-ontology:hasNumberID ;
+                                       owl:someValuesFrom xsd:integer
+                                     ] ;
+                     rdfs:comment "The classification tables of the different parts of ISO/IEC 81346 series are represented as the “RdsCode” class in the ontology."@en ;
+                     rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                     rdfs:label "RDS Code"@en ;
+                     skos:altLabel "RdsCode"@en ;
+                     skos:definition "Identification of the RDS classes"@en ;
+                     AnnotationVocabulary:adaptedFrom <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/RdsIdentifier> .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier
+rds-ontology:RdsIdentifier rdf:type owl:Class ;
+                           rdfs:subClassOf cdm-id:ComplexIdentifier ,
+                                           rds-ontology:RdsInformationObject ,
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty rds-ontology:hasRdsAspect ;
+                                             owl:someValuesFrom rds-ontology:Aspect
+                                           ] ,
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty rds-ontology:hasRdsClassification ;
+                                             owl:someValuesFrom rds-ontology:RdsClassification
+                                           ] ,
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty rds-ontology:hasRdsCode ;
+                                             owl:someValuesFrom rds-ontology:RdsCode
+                                           ] ,
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty rds-ontology:isAssociatedTo ;
+                                             owl:someValuesFrom rds-ontology:RdsIdentifier
+                                           ] ,
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty ido:hasPart ;
+                                             owl:someValuesFrom rds-ontology:RdsIdentifier
+                                           ] ,
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty ido:partOf ;
+                                             owl:someValuesFrom rds-ontology:RdsIdentifier
+                                           ] ,
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty [ owl:inverseOf rds-ontology:hasRdsIdentifier
+                                                            ] ;
+                                             owl:someValuesFrom owl:Thing
+                                           ] ;
+                           rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                           rdfs:label "RDS Identifier"@en ;
+                           skos:altLabel "RdsIdentifier"@en ;
+                           skos:definition "A complex identifier that references an entity using RDS codes within a specific classification and a specific aspect."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject
+rds-ontology:RdsInformationObject rdf:type owl:Class ;
+                                  rdfs:subClassOf ido:InformationObject ;
+                                  rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                                  rdfs:label "RDS Information Object"@en ;
+                                  skos:altLabel "RdsInformationObject"@en ;
+                                  skos:definition "An RdsInformationObject is an information object that captures information related to RDS standard."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/RdsMapping
+rds-ontology:RdsMapping rdf:type owl:Class ;
+                        rdfs:subClassOf rds-ontology:RdsInformationObject ,
+                                        [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+                                                                 owl:onProperty rdf:object ;
+                                                                 owl:allValuesFrom rds-ontology:RdsCode
+                                                               ]
+                                                               [ rdf:type owl:Restriction ;
+                                                                 owl:onProperty rdf:subject ;
+                                                                 owl:allValuesFrom owl:Thing
+                                                               ]
+                                                             ) ;
+                                          rdf:type owl:Class
+                                        ] ;
+                        rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                        rdfs:label "RDS code mapping"@en ;
+                        skos:altLabel "RDS mapping"@en ;
+                        skos:definition "Entity mapping concept that relates an entity to the expected RDS code."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/ThreeLetterCode
+rds-ontology:ThreeLetterCode rdf:type owl:Class ;
+                             rdfs:subClassOf rds-ontology:RdsCode ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty ido:isAbout ;
+                                               owl:hasValue rds-ontology:ComponentSystem
+                                             ] ;
+                             rdfs:comment "Three letter code representing a sub-sub-class in the scheme"@en ;
+                             rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                             rdfs:label "Three Letter Code"@en ;
+                             skos:altLabel "ThreeLetterCode"@en ;
+                             skos:definition "Three letter identification of the RDS classes"@en ;
+                             AnnotationVocabulary:adaptedFrom <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/ThreeLetterIdentifier> .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/TwoLetterCode
+rds-ontology:TwoLetterCode rdf:type owl:Class ;
+                           rdfs:subClassOf rds-ontology:RdsCode ,
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty ido:isAbout ;
+                                             owl:hasValue rds-ontology:TechnicalSystem
+                                           ] ;
+                           rdfs:comment "Two letter code representing a sub-class in the scheme"@en ;
+                           rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                           rdfs:label "Two Letter Code"@en ;
+                           skos:altLabel "TwoLetterCode"@en ;
+                           skos:definition "Two letter identification of the RDS classes"@en ;
+                           AnnotationVocabulary:adaptedFrom <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/TwoLetterIdentifier> .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/Function
+ido:Function rdf:type owl:Class ;
+             rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+             rdfs:label "Function" ;
+             rdfs:seeAlso ido:hasFunction ,
+                          "ISO 15926-2:2003 'functional_physical_object'" ;
+             skos:example "The function of a motor to apply a specified torque to a shaft." ;
+             AnnotationVocabulary:adaptedFrom <http://purl.obolibrary.org/obo/BFO_0000034> ;
+             AnnotationVocabulary:isPrimitive "true"^^xsd:boolean ;
+             AnnotationVocabulary:naturalLanguageDefinition "A capability that meets a design requirement." ;
+             AnnotationVocabulary:primitiveRationale "Making the notion of meeting a requirement fully precise is beyond the scope of IDO." ;
+             AnnotationVocabulary:usageNote "The typical 'function' of a hammer is realized when the hammer participates as the tool in a successful nail-driving activity. If the hammer has multiple functions, such as extracting nails using a claw or shaping objects with a ball, each function should be represented with a distinct individual." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject
+ido:FunctionalObject rdf:type owl:Class ;
+                     rdfs:subClassOf ido:Object ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty ido:hasFunction ;
+                                       owl:someValuesFrom ido:Function
+                                     ] ;
+                     rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+                     rdfs:label "FunctionalObject" ;
+                     rdfs:seeAlso "ISO 15926-2:2003 'functional_physical_object'" ;
+                     skos:example "A pump, a hammer, a password." ;
+                     AnnotationVocabulary:isPrimitive "false"^^xsd:boolean ;
+                     AnnotationVocabulary:naturalLanguageDefinition "An 'Object' that provides a required 'Function'." ;
+                     AnnotationVocabulary:semiFormalNaturalLanguageAxiom "If x is a 'functional object', then x is an 'object' that 'has function' some 'Function'." ;
+                     AnnotationVocabulary:usageNote "A \"tag\", when included in an IDO asset model, should in general have a type that is subclass of both 'functional object' and 'physical artefact'." ,
+                                                    "A password must be concretized, this is done when it is entered, the password performs the function of unlocking the computer. The password participates in the unlocking process through its concretization." ,
+                                                    "Artefact types tend to be described primarily in terms of 'function'; for example, the \"minimal\" definition of a pump would be, \"a physical artefact, the function of which is to pump (to be the active participant in a pumping activity)\". This kind of definition places no restriction on physical make-up and is suitable for a subclass of 'functional object'. Note that the activity type of 'pumping' is here a precursor to the definition of the physical object type 'pump'. A taxonomy of pump classes should extend from a class 'pump' defined solely in terms of function, as above." ,
+                                                    "Most artefacts are both physical and functional objects as a functional object is any object that has a function." ,
+                                                    "Note that it is possible to model without explicitly using this class, as any object that has a function can be inferred to be a functional object." ,
+                                                    "This class can be used as a root class for functional classification of objects, including physical objects." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject
+ido:InformationObject rdf:type owl:Class ;
+                      rdfs:subClassOf ido:Object ;
+                      rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+                      rdfs:label "InformationObject" ;
+                      rdfs:seeAlso <http://purl.obolibrary.org/obo/BFO_0000031> ,
+                                   <http://purl.obolibrary.org/obo/IAO_0000030> ,
+                                   "ISO 15926-2:2003 'class_of_information_object'" ;
+                      skos:example "A report, a drawing, a P&ID diagram, a purchase order, a certificate, a database, a database record, a measurement datum, a unit of measure, an identifier, an algorithm, a programming language." ;
+                      skos:scopeNote "The BFO class 'generically dependent continuant' represents the notion of a pattern that exists in at least one copy, e.g., \"the sequence of this protein molecule\". This is more general than 'information object', and not at present included in IDO.  'information object' is a subclass, with the added condition that the pattern 'is about' something." ;
+                      AnnotationVocabulary:isPrimitive "true"^^xsd:boolean ;
+                      AnnotationVocabulary:naturalLanguageDefinition "An object that captures information about something." ;
+                      AnnotationVocabulary:primitiveRationale "The notion of aboutness is not defined." ;
+                      AnnotationVocabulary:usageNote "A common application of 'information object' is in representing facts about the vocabulary of the ontology itself. The OWL facility of \"punning\" treats OWL classes and properties as OWL individuals, enabling OWL object properties to be applied to them. In use cases that involve punning, the SKOS vocabulary is recommended to be used, with the SKOS classes 'concept', 'concept scheme', and 'collection'  as subclasses of 'information object'." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/Location
+ido:Location rdf:type owl:Class ;
+             rdfs:subClassOf ido:Object ;
+             rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+             rdfs:label "Location" ;
+             rdfs:seeAlso <http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#space-region> ,
+                          "ISO 15926-2:2003 'spatial_location'" ;
+             skos:example "An outdoor plant area, an opening in a wall, the space inside an enclosure" ;
+             AnnotationVocabulary:isPrimitive "true"^^xsd:boolean ;
+             AnnotationVocabulary:naturalLanguageDefinition "An object that is a region in space." ;
+             AnnotationVocabulary:primitiveRationale "A comprehensive definition of the notion of location is beyond the scope of IDO." ;
+             AnnotationVocabulary:usageNote "IDO is an anthropocentric ontology in the sense that it is disregards complexities of the deep theories of the physical sciences that have only negligible impact at the standard industrial scale. For example, this means ignoring cosmological effects on the average industry and adopting a geocentric model of the universe where there exists a commonly agreed upon stationary earthly “spatial reference system”." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/Object
+ido:Object rdf:type owl:Class ;
+           rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+           rdfs:label "Object" ;
+           rdfs:seeAlso <http://purl.obolibrary.org/obo/BFO_0000004> ,
+                        <http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#endurant> ,
+                        "ISO 15926-2:2003 'possible_individual'" ;
+           skos:example "A process plant, a compressor, a wire, a person, an operator, a database record, an industry standard, a manual document, a site." ;
+           AnnotationVocabulary:isPrimitive "true"^^xsd:boolean ;
+           AnnotationVocabulary:naturalLanguageDefinition "An entity that is not dependent on other entities for existence, and which persists through time." ;
+           AnnotationVocabulary:primitiveRationale "A precise account of what counts as an 'object' is beyond the scope of IDO." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject
+ido:PhysicalObject rdf:type owl:Class ;
+                   rdfs:subClassOf ido:Object ;
+                   rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+                   rdfs:label "PhysicalObject" ;
+                   rdfs:seeAlso <http://purl.obolibrary.org/obo/BFO_0000040> ,
+                                <http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#physical-object> ,
+                                "ISO 15926-2:2003 'physical_object'" ;
+                   skos:example "A wall, a fluid stream, a welder, a printed manual, a seafloor." ;
+                   AnnotationVocabulary:isPrimitive "true"^^xsd:boolean ;
+                   AnnotationVocabulary:naturalLanguageDefinition "An object that occupies space and possesses mass." ;
+                   AnnotationVocabulary:primitiveRationale "A precise account of what it means to be a physical object is beyond the scope of IDO. There is no obvious consensus on the notion of \"material\"." ;
+                   AnnotationVocabulary:usageNote "Installed software is considered a physical object." .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/Quality
+ido:Quality rdf:type owl:Class ;
+            rdfs:comment "The class Quality and its subclass PhysicalQuantity are inspired by corresponding classes included in the DOLCE and BFO upper ontologies." ;
+            rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+            rdfs:label "Quality" ;
+            rdfs:seeAlso <http://purl.obolibrary.org/obo/BFO_0000019> ,
+                         <http://purl.obolibrary.org/obo/PATO_0000001> ,
+                         <http://purl.obolibrary.org/obo/PATO_0001241> ,
+                         <http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quality> ,
+                         <http://www.w3.org/ns/ssn/ActuatableProperty> ,
+                         <http://www.w3.org/ns/ssn/Property> ,
+                         "ISO 15926-2:2003 'property'" ;
+            skos:example "The temperature of a fluid stream, the tensile strength of a bolt, the length of a pipeline, the colour of a surface coating, the familiarity of a specialist with a modification procedure, the quality of a window of being open or closed." ;
+            AnnotationVocabulary:isPrimitive "true"^^xsd:boolean ;
+            AnnotationVocabulary:naturalLanguageDefinition "A dependent entity that is present any time its bearer exists." ;
+            AnnotationVocabulary:primitiveRationale "Qualities cover a broad range of what is commonly referred to as \"properties\". It is beyond the scope of IDO to precisely determine what should be included." ;
+            AnnotationVocabulary:usageNote "Qualities are in general subject to change over the lifetime of the bearer. The main IDO device for representing quality changes is through 'datum' individuals: see lis:qualityQuantifiedAs." ,
+                                           "Qualities should only be used for root properties such as voltage, pressure, etc. Where there are variants such as nominal, rated, actual voltage, modellers should use lis:Quality for voltage and use a subclass of lis:QualityDatum for the moderator (\"nominal\", etc.)" .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum
+ido:QualityDatum rdf:type owl:Class ;
+                 rdfs:subClassOf ido:InformationObject ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty ido:quantifiesQuality ;
+                                   owl:someValuesFrom ido:Quality
+                                 ] ;
+                 rdfs:comment "This class is inspired by the class \"measurement datum\" of the Information Artifact Ontology (IAO). The change of wording from \"measurement\" to \"quality\" is intended to support cases where measurement is not involved, such as with nominal values." ;
+                 rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+                 rdfs:label "QualityDatum" ;
+                 rdfs:seeAlso <http://purl.obolibrary.org/obo/IAO_0000109> ;
+                 skos:example "10 volts, high (of pressure), low (of temperature), category 3 (as used to rate the strength 'quality' of a storm), 3 MB (a file size), qualifications, grades." ;
+                 skos:scopeNote "Introduce subclasses of 'quality datum' in RDL to distinguish categories of data, such as nominal versus measured values." ;
+                 AnnotationVocabulary:isPrimitive "true"^^xsd:boolean ;
+                 AnnotationVocabulary:naturalLanguageDefinition "An information object that quantifies a quality." ;
+                 AnnotationVocabulary:primitiveRationale "A precise account of the  representation of magnitudes is beyond the scope of IDO." ;
+                 AnnotationVocabulary:usageNote "Quantification may be on nominal, ordinal, and other scales." ,
+                                                "This class may be used for data that don't fit the restriction to \"single unit, single number\" of 'scalar quantity datum', including data employing vectors instead of numbers, and conventional categories like \"high\" and \"medium\"." .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource ido:QualityDatum ;
+   owl:annotatedProperty rdfs:seeAlso ;
+   owl:annotatedTarget <http://purl.obolibrary.org/obo/IAO_0000109> ;
+   rdfs:comment "IAO_0000109 is 'measurement datum', a class in the Information Artifact Ontology."
+ ] .
+
+
+###  http://rds.posccaesar.org/ontology/lis14/rdl/System
+ido:System rdf:type owl:Class ;
+           rdfs:subClassOf ido:FunctionalObject ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty ido:hasFunctionalPart ;
+                             owl:someValuesFrom ido:FunctionalObject
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty ido:hasPart ;
+                             owl:someValuesFrom ido:System
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty ido:partOf ;
+                             owl:someValuesFrom ido:System
+                           ] ;
+           rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/lis14/ont/core> ;
+           rdfs:label "System" ;
+           rdfs:seeAlso ido:functionalPartOf ,
+                        <http://www.w3.org/ns/ssn/System> ;
+           skos:example "An electrical network, an HVAC system, a pumping system, a compressor." ;
+           AnnotationVocabulary:isPrimitive "true"^^xsd:boolean ;
+           AnnotationVocabulary:naturalLanguageDefinition "A 'functional object' with one or more functional parts whose functions contribute to its function." ;
+           AnnotationVocabulary:primitiveRationale "A precise account of the nature of dependency between the function of a system, as a whole, and the functions of its parts is beyond the scope of IDO." ;
+           AnnotationVocabulary:usageNote "Most industrial assets are both 'system' and 'inanimate physical object'. When modelling, e.g., a pump system, that system will be an 'inanimate physical object', with the pump part related to the pump system by 'has functional part'. The domain and range restrictions on 'has functional part' then imply that the pump system has type 'system', and the pump has type 'functional object'." .
+
+
+###  http://www.ontology-of-units-of-measure.org/resource/om-2/Measure
+<http://www.ontology-of-units-of-measure.org/resource/om-2/Measure> rdf:type owl:Class ;
+                                                                    rdfs:subClassOf ido:QualityDatum ,
+                                                                                    [ rdf:type owl:Restriction ;
+                                                                                      owl:onProperty <http://www.ontology-of-units-of-measure.org/resource/om-2/hasUnit> ;
+                                                                                      owl:someValuesFrom <http://www.ontology-of-units-of-measure.org/resource/om-2/Unit>
+                                                                                    ] ,
+                                                                                    [ rdf:type owl:Restriction ;
+                                                                                      owl:onProperty btl2:hasValue ;
+                                                                                      owl:someValuesFrom rdfs:Literal
+                                                                                    ] ;
+                                                                    rdfs:comment "A measure combines a number to a unit of measure. For example, \"3 m\" is a measure."@en ;
+                                                                    rdfs:isDefinedBy <http://www.ontology-of-units-of-measure.org/resource/om-2/> ;
+                                                                    rdfs:label "measure"@en .
+
+
+###  http://www.ontology-of-units-of-measure.org/resource/om-2/Unit
+<http://www.ontology-of-units-of-measure.org/resource/om-2/Unit> rdf:type owl:Class ;
+                                                                 rdfs:subClassOf ido:InformationObject ;
+                                                                 rdfs:comment "A unit of measure is a definite magnitude of a quantity, defined and adopted by convention or by law. It is used as a standard for measurement of the same quantity, where any other value of the quantity can be expressed as a simple multiple of the unit. For example, length is a quantity; the metre is a unit of length that represents a definite predetermined length. When we say 10 metre (or 10 m), we actually mean 10 times the definite predetermined length called \"metre\"."@en ;
+                                                                 rdfs:isDefinedBy <http://www.ontology-of-units-of-measure.org/resource/om-2/> ;
+                                                                 rdfs:label "unit"@en ;
+                                                                 skos:altLabel "unit of measure"@en .
+
+
+###  http://www.w3.org/2002/07/owl#Thing
+owl:Thing rdfs:comment "The class of OWL individuals." ;
+          rdfs:isDefinedBy owl: ;
+          rdfs:label "Thing" .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://infohub.siemens-energy.com/rds-ontology/ComponentSystem
+rds-ontology:ComponentSystem rdf:type owl:NamedIndividual ,
+                                      ido:System ;
+                             rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                             rdfs:label "Component System"@en ;
+                             skos:altLabel "ComponentSystem"@en ;
+                             skos:definition "System of one or more components providing a fundamental self-contained function  [SOURCE: ISO 81346-10:2022, 3.4]"@en ;
+                             AnnotationVocabulary:adaptedFrom <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/ComponentSystem> .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/FunctionalAspect
+rds-ontology:FunctionalAspect rdf:type owl:NamedIndividual ,
+                                       rds-ontology:Aspect ;
+                              rdfs:comment "This functional aspect is closely related to process diagrams which usually do not take the physical world into account."@en ,
+                                           "Use the prefix ="@en ;
+                              rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                              rdfs:label "Functional RDS Aspect"@en ;
+                              skos:definition "The perspective focusing on the task, purpose, or operational objective that an object is intended to fulfill."@en ;
+                              AnnotationVocabulary:usageNote "what an object is designed to do."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/LocationAspect
+rds-ontology:LocationAspect rdf:type owl:NamedIndividual ,
+                                     rds-ontology:Aspect ;
+                            rdfs:comment "Use the prefix +"@en ;
+                            rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                            rdfs:label "Location RDS Aspect"@en ;
+                            skos:definition "The perspective that defines the physical position, geographical space, or topographical environment assigned to an object for its installation or operation."@en ;
+                            AnnotationVocabulary:usageNote "where something is."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/PrimeSystem
+rds-ontology:PrimeSystem rdf:type owl:NamedIndividual ,
+                                  ido:System ;
+                         rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                         rdfs:label "Prime System"@en ;
+                         skos:altLabel "PrimeSystem"@en ;
+                         skos:definition "Object with characteristics which predominantly represents an overall inherent function [SOURCE: ISO 81346-12::2018, 3.11]"@en ;
+                         AnnotationVocabulary:adaptedFrom <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/PrimeSystem> .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/ProcessAspect
+rds-ontology:ProcessAspect rdf:type owl:NamedIndividual ,
+                                    rds-ontology:Aspect ;
+                           rdfs:comment "Use the prefix $"@en ;
+                           rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                           rdfs:label "Process RDS Aspect"@en ;
+                           skos:definition "The perspective that describes the sequence of events, state transformations, or flows of energy, matter, and information over time within an operational lifecycle."@en ;
+                           AnnotationVocabulary:usageNote "how does the system transform or flow over time."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/ProductAspect
+rds-ontology:ProductAspect rdf:type owl:NamedIndividual ,
+                                    rds-ontology:Aspect ;
+                           terms:description "The designation of a system and how the system is constructed physically."@en ;
+                           rdfs:comment "The product aspect often have similarities with a bill of material."@en ,
+                                        "Use the prefix -"@en ;
+                           rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                           rdfs:label "Product RDS Aspect"@en ;
+                           skos:definition "The perspective oriented toward the physical composition and construction of an object."@en ;
+                           AnnotationVocabulary:usageNote "what something is."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/TechnicalSystem
+rds-ontology:TechnicalSystem rdf:type owl:NamedIndividual ,
+                                      ido:System ;
+                             rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                             rdfs:label "Technical System"@en ;
+                             skos:altLabel "TechnicalSystem"@en ;
+                             skos:definition "Object with characteristics which predominantly represents a coherent technical solution with an inherent function  [SOURCE: ISO 81346-12:2018, 3.21]"@en ;
+                             AnnotationVocabulary:adaptedFrom <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/TechnicalSystem> .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/TypeAspect
+rds-ontology:TypeAspect rdf:type owl:NamedIndividual ,
+                                 rds-ontology:Aspect ;
+                        rdfs:comment "Use the prefix %"@en ;
+                        rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                        rdfs:label "Type RDS Aspect"@en ;
+                        skos:definition "The perspective that classifies an object based on a common model, technical specification, catalog class, or standardized design."@en ;
+                        AnnotationVocabulary:usageNote "what kind or class of object it is."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/UserDefinedAspect
+rds-ontology:UserDefinedAspect rdf:type owl:NamedIndividual ,
+                                        rds-ontology:Aspect ;
+                               rdfs:comment "Use the prefix #"@en ;
+                               rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                               rdfs:label "User defined RDS Aspect"@en ;
+                               skos:definition "A customized, non-standardized categorization framework created by an organization to capture business-specific data or internal parameters that do not fit into the standard technical aspects."@en ;
+                               AnnotationVocabulary:usageNote "other aspects of the object."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/81346-1
+<http://infohub.siemens-energy.com/rds-ontology/81346-1> rdf:type owl:NamedIndividual ,
+                                                                  rds-ontology:RdsClassification ;
+                                                         rdfs:comment """Standardized method for organizing system decompositions, and identifying technical systems across engineering disciplines.
+
+The standard defines aspects, which are different viewpoints used to describe systems. These include the functional aspect (what something does), the product aspect (what something is), the location aspect (where something is), and the type aspect (what kind or class of object it is).
+
+It also explains how to structure these systems, meaning how to organize technical systems into smaller, more manageable parts in a logical and hierarchical way."""@en ;
+                                                         rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                                                         rdfs:label "81346-1"@en ;
+                                                         skos:altLabel "IEC 81346-1"@en ,
+                                                                       "RDS Basic Rules"@en ;
+                                                         skos:definition "Basic rules and principles used across the entire 81346 standard series."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/81346-10
+<http://infohub.siemens-energy.com/rds-ontology/81346-10> rdf:type owl:NamedIndividual ,
+                                                                   rds-ontology:RdsClassification ;
+                                                          rdfs:comment "It provides industry specific classification libraries that can be applied within the PtX, nuclear, oil, energy storage, wind, hydro, natural gas, solar, and coal industries to structure industrial systems."@en ;
+                                                          rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                                                          rdfs:label "81346-10"@en ;
+                                                          skos:altLabel "IEC 81346-10"@en ,
+                                                                        "RDS Power Supply Systems"@en ,
+                                                                        "RDS-PS"@en ;
+                                                          skos:definition "Standard developed for the energy power supply sector."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/81346-12
+<http://infohub.siemens-energy.com/rds-ontology/81346-12> rdf:type owl:NamedIndividual ,
+                                                                   rds-ontology:RdsClassification ;
+                                                          rdfs:comment "It provides industry specific classification libraries that can be applied within the construction, urban areas, utility, and HVAC industries."@en ;
+                                                          rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                                                          rdfs:label "81346-12"@en ;
+                                                          skos:altLabel "IEC 81346-12"@en ,
+                                                                        "RDS Construction Works"@en ,
+                                                                        "RDS-CW"@en ;
+                                                          skos:definition "Standard developed for the construction sector but can also be applied in other sectors."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/81346-14
+<http://infohub.siemens-energy.com/rds-ontology/81346-14> rdf:type owl:NamedIndividual ,
+                                                                   rds-ontology:RdsClassification ;
+                                                          rdfs:comment "It provides industry specific classification libraries that can be applied, e.g., within the consumer goods, machine building, industrial equipment, food & beverage, pharmaceuticals, packaging, and mining industries."@en ;
+                                                          rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                                                          rdfs:label "81346-14"@en ;
+                                                          skos:altLabel "IEC 81346-14"@en ,
+                                                                        "RDS Manufacturing Systems"@en ,
+                                                                        "RDS-MS"@en ;
+                                                          skos:definition "Standard developed for all industries within manufacturing systems and processing sector."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/81346-2
+<http://infohub.siemens-energy.com/rds-ontology/81346-2> rdf:type owl:NamedIndividual ,
+                                                                  rds-ontology:RdsClassification ;
+                                                         rdfs:comment "The framework is built on system classification methodologies in accordance with ISO 704 and ISO 22275. The standard include classification tables for all component systems, as well as construction complexes, construction entities and spaces. The classifications are realized by letter codes that help you instantly recognize what kind of system you’re working with to create a shared technical language."@en ;
+                                                         rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                                                         rdfs:label "81346-2"@en ;
+                                                         skos:altLabel "IEC 81346-2"@en ,
+                                                                       "RDS Classification"@en ;
+                                                         skos:definition "Standard that provides an overall classification scheme consisting of letter codes, definitions, preferred term and examples."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/81346-20
+<http://infohub.siemens-energy.com/rds-ontology/81346-20> rdf:type owl:NamedIndividual ,
+                                                                   rds-ontology:RdsClassification ;
+                                                          rdfs:comment "Currently in the Preparatory (20.00) stage, expected to be published in early 2027."@en ,
+                                                                       "The standard covers the design, planning, processing, and maintenance of aircrafts, vessels, motor vehicles, trains, and any other means of transportation vehicle."@en ;
+                                                          rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                                                          rdfs:label "81346-20"@en ;
+                                                          skos:altLabel "IEC 81346-20"@en ,
+                                                                        "RDS Vehicle Systems"@en ,
+                                                                        "RDS-VE"@en ;
+                                                          skos:definition "Standard that addresses systems within the broader term of \"vehicles\"."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/81346-50
+<http://infohub.siemens-energy.com/rds-ontology/81346-50> rdf:type owl:NamedIndividual ,
+                                                                   rds-ontology:RdsClassification ;
+                                                          rdfs:comment "Currently in the Committee Draft (30.60) stage, expected to be published in 2026."@en ,
+                                                                       "The framework creates new modeling techniques and standard approaches to create reference designations for things you do, both in labeling IT systems and designating technical documents."@en ;
+                                                          rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                                                          rdfs:label "81346-50"@en ;
+                                                          skos:altLabel "IEC 81346-50"@en ,
+                                                                        "RDS Processes"@en ;
+                                                          skos:definition "Standard providing a method for structuring and classifying processes and activities, not systems."@en .
+
+
+###  http://infohub.siemens-energy.com/rds-ontology/81346-8
+<http://infohub.siemens-energy.com/rds-ontology/81346-8> rdf:type owl:NamedIndividual ,
+                                                                  rds-ontology:RdsClassification ;
+                                                         rdfs:comment "Currently in the preparatory (20.00) stage, expected to be published in early 2027."@en ,
+                                                                      "The standard is designed to support the design phase of systems and make properties an important relation to object occurrences."@en ;
+                                                         rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                                                         rdfs:label "81346-8"@en ;
+                                                         skos:altLabel "IEC 81346-8"@en ,
+                                                                       "RDS Properties"@en ;
+                                                         skos:definition "Scheme for identifying characteristics of objects and systems, ensuring clear identification of properties in technical documentation."@en .
+
+
+#################################################################
+#    Annotations
+#################################################################
+
+owl:backwardCompatibleWith rdfs:comment "The annotation property that indicates that a given ontology is backward compatible with another ontology." ;
+                           rdfs:isDefinedBy owl: ;
+                           rdfs:label "backwardCompatibleWith" .
+
+
+owl:deprecated rdfs:comment "The annotation property that indicates that a given entity has been deprecated." ;
+               rdfs:isDefinedBy owl: ;
+               rdfs:label "deprecated" .
+
+
+owl:incompatibleWith rdfs:comment "The annotation property that indicates that a given ontology is incompatible with another ontology." ;
+                     rdfs:isDefinedBy owl: ;
+                     rdfs:label "incompatibleWith" .
+
+
+owl:priorVersion rdfs:comment "The annotation property that indicates the predecessor ontology of a given ontology." ;
+                 rdfs:isDefinedBy owl: ;
+                 rdfs:label "priorVersion" .
+
+
+owl:topDataProperty rdfs:comment "The data property that relates every individual to every data value." ;
+                    rdfs:isDefinedBy owl: ;
+                    rdfs:label "topDataProperty" .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( rds-ontology:Aspect
+                rds-ontology:RdsClassification
+                rds-ontology:RdsCode
+                rds-ontology:RdsIdentifier
+                rds-ontology:RdsMapping
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( rds-ontology:OneLetterCode
+                rds-ontology:ThreeLetterCode
+                rds-ontology:TwoLetterCode
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( ido:InformationObject
+                ido:Location
+                ido:PhysicalObject
+              )
+] .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
