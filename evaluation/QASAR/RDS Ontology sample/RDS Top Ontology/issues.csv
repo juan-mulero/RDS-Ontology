@@ -1,0 +1,109 @@
+HostAsset,HostAssetLabel,Title,Severity,Metric
+http://infohub.siemens-energy.com/identifiers#ComplexIdentifier,complex identifier,ClassWithNoSynonymsIssue,INFO,ClassWithNoSynonymsMetric
+http://infohub.siemens-energy.com/identifiers#hasComplexIdentifier,has complex identifier,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://infohub.siemens-energy.com/rds-ontology/RdsCode,RDS Code,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://infohub.siemens-energy.com/rds-ontology/RdsCode,RDS Code,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://infohub.siemens-energy.com/rds-ontology/RdsCode,RDS Code,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://infohub.siemens-energy.com/rds-ontology/isAssociatedTo,isAssociatedTo,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://purl.org/biotop/btl2.owl#hasValue,has value,DataPropertyWithNoSynonymsIssue,INFO,DataPropertyWithNoSynonymsMetric
+http://purl.org/dc/dcam/rangeIncludes,Range Includes,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://purl.org/dc/terms/contributor,Contributor,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://purl.org/dc/terms/created,Date Created,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://purl.org/dc/terms/creator,Creator,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://purl.org/dc/terms/date,Date,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://purl.org/dc/terms/description,Description,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://purl.org/dc/terms/issued,Date Issued,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://purl.org/dc/terms/license,License,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://purl.org/dc/terms/modified,Date Modified,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://purl.org/dc/terms/publisher,Publisher,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://purl.org/dc/terms/source,Source,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://purl.org/dc/terms/title,Title,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Function,Function,ClassWithNoSynonymsIssue,INFO,ClassWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Function,Function,ClassWithNoDescriptionIssue,MAJOR,ClassWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject,FunctionalObject,ClassWithNoSynonymsIssue,INFO,ClassWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject,FunctionalObject,ClassWithNoDescriptionIssue,MAJOR,ClassWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject,InformationObject,ClassWithNoDescriptionIssue,MAJOR,ClassWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject,InformationObject,ClassWithNoSynonymsIssue,INFO,ClassWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Location,Location,ClassWithNoSynonymsIssue,INFO,ClassWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Location,Location,ClassWithNoDescriptionIssue,MAJOR,ClassWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,ClassWithNoSynonymsIssue,INFO,ClassWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,ClassWithNoDescriptionIssue,MAJOR,ClassWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Object,Object,SystematicNamingIssue,INFO,SystematicNamingMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject,PhysicalObject,ClassWithNoDescriptionIssue,MAJOR,ClassWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject,PhysicalObject,ClassWithNoSynonymsIssue,INFO,ClassWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/Quality,Quality,ClassWithNoSynonymsIssue,INFO,ClassWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum,QualityDatum,ClassWithNoSynonymsIssue,INFO,ClassWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/System,System,ClassWithNoSynonymsIssue,INFO,ClassWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/System,System,ClassWithNoDescriptionIssue,MAJOR,ClassWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/functionOf,functionOf,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/functionOf,functionOf,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf,functionalPartOf,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf,functionalPartOf,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction,hasFunction,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction,hasFunction,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart,hasFunctionalPart,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart,hasFunctionalPart,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/hasPart,hasPart,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/hasPart,hasPart,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality,hasQuality,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality,hasQuality,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs,hasQualityQuantifiedAs,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs,hasQualityQuantifiedAs,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/hasResident,hasResident,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/hasResident,hasResident,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/isAbout,isAbout,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/isAbout,isAbout,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo,locatedRelativeTo,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo,locatedRelativeTo,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/partOf,partOf,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/partOf,partOf,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf,qualityOf,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf,qualityOf,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs,qualityQuantifiedAs,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs,qualityQuantifiedAs,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality,quantifiesQuality,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality,quantifiesQuality,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf,quantifiesQualityOf,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf,quantifiesQualityOf,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/representedIn,representedIn,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/representedIn,representedIn,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/residesIn,residesIn,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://rds.posccaesar.org/ontology/lis14/rdl/residesIn,residesIn,ObjectPropertyWithNoDescriptionIssue,MINOR,ObjectPropertyWithNoDescriptionMetric
+http://www.ontology-of-units-of-measure.org/resource/om-2/Measure,measure,ClassWithNoSynonymsIssue,INFO,ClassWithNoSynonymsMetric
+http://www.ontology-of-units-of-measure.org/resource/om-2/hasUnit,has unit,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://www.w3.org/1999/02/22-rdf-syntax-ns#object,object,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate,predicate,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://www.w3.org/1999/02/22-rdf-syntax-ns#subject,subject,ObjectPropertyWithNoSynonymsIssue,INFO,ObjectPropertyWithNoSynonymsMetric
+http://www.w3.org/2000/01/rdf-schema#comment,comment,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://www.w3.org/2000/01/rdf-schema#isDefinedBy,isDefinedBy,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://www.w3.org/2000/01/rdf-schema#label,label,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://www.w3.org/2000/01/rdf-schema#seeAlso,seeAlso,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://www.w3.org/2002/07/owl#versionInfo,versionInfo,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://www.w3.org/2004/02/skos/core#altLabel,alternative label,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://www.w3.org/2004/02/skos/core#definition,definition,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://www.w3.org/2004/02/skos/core#example,example,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://www.w3.org/2004/02/skos/core#note,note,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://www.w3.org/2004/02/skos/core#prefLabel,preferred label,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+http://www.w3.org/2004/02/skos/core#scopeNote,scope note,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom,adapted from,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive,is primitive,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition,natural language definition,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale,primitive rationale,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom,semi-formal natural language axiom,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
+https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote,usage note,AnnotationPropertyWithNoSynonymsIssue,INFO,AnnotationPropertyWithNoSynonymsMetric
