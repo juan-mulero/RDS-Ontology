@@ -1,0 +1,1571 @@
+Metric,IRI,Value,Scaled Value,Class
+Lexical regularities per class,LexicalRegularitiesPerClassMetric,0.0,0.0,
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.8333333333333334,2.0,
+Names per data property,NamesPerDataPropertyMetric,1.0,5.0,
+Coupling between objects,CouplingBetweenObjectsMetric,1.0888888888888888,5.0,
+Number of properties,NumberOfPropertiesMetric,8.46,5.0,
+Synonyms per data property,SynonymsPerDataPropertyMetric,0.0,1.0,
+Annotation richness,AnnotationRichnessMetric,2.2,5.0,
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.16666666666666666,2.0,
+Ancestors per class,AncestorsPerClassMetric,0.88,5.0,
+Lexically suggest logically define,LexicallySuggestLogicallyDefineMetric,NaN,0.0,
+Attribute richness,AttributeRichnessMetric,5.66,5.0,
+Lack of cohesion in methods,LackOfCohesionInMethodsMetric,3.206896551724138,4.0,
+Data properties with no description,DataPropertiesWithNoDescriptionMetric,1.0,1.0,
+Systematic naming,SystematicNamingMetric,NaN,0.0,
+Number of classes,NumberOfClassesMetric,49.0,0.0,
+Number of children classes,NumberOfChildrenClassesMetric,2.3333333333333335,4.0,
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,5.0,
+Properties richness,PropertiesRichnessMetric,0.8961864406779662,5.0,
+Relationships per class,RelationshipsPerClassMetric,0.98,5.0,
+Descriptions per class,DescriptionsPerClassMetric,0.22448979591836735,1.0,
+Descriptions per data property,DescriptionsPerDataPropertyMetric,0.0,1.0,
+Names per annotation property,NamesPerAnnotationPropertyMetric,0.9761904761904762,4.0,
+Number of ancestor classes,NumberOfAncestorClassesMetric,1.0,5.0,
+Data properties with no synonym,DataPropertiesWithNoSynonymMetric,1.0,1.0,
+Descriptions per property,DescriptionsPerPropertyMetric,0.125,1.0,
+Weight method per class 2,WeightMethodPerClass2Metric,1.0,5.0,
+Synonyms per property,SynonymsPerPropertyMetric,0.0,1.0,
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,1.0,
+Data properties with no name,DataPropertiesWithNoNameMetric,0.0,5.0,
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.023809523809523808,5.0,
+Names per object property,NamesPerObjectPropertyMetric,1.0,5.0,
+Classes with no description,ClassesWithNoDescriptionMetric,0.8367346938775511,1.0,
+Synonyms per class,SynonymsPerClassMetric,0.08163265306122448,1.0,
+Relationship richness,RelationshipRichnessMetric,0.1038135593220339,1.0,
+Response for a class,ResponseForAClassMetric,9.44,4.0,
+Number of lexical regularity classes,NumberOfLexicalRegularityClassesMetric,0.0,0.0,
+Weight method per class,WeightMethodPerClassMetric,3.206896551724138,4.0,
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.8913043478260869,1.0,
+Tangledness,TanglednessMetric,0.0,5.0,
+Classes with no synonym,ClassesWithNoSynonymMetric,0.9183673469387755,2.0,
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.10869565217391304,1.0,
+Depth of subsumption hierarchy,DepthOfSubsumptionHierarchyMetric,6.0,5.0,
+Classes with no name,ClassesWithNoNameMetric,0.0,5.0,
+Names per property,NamesPerPropertyMetric,0.9926470588235294,3.0,
+Names per class,NamesPerClassMetric,1.0,5.0,
+Class richness,ClassRichnessMetric,0.0,1.0,
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,1.0,
+Lexical regularity class percentage,LexicalRegularityClassPercentageMetric,0.0,0.0,
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,1.0,
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,1.0,
+Tangledness 2,Tangledness2Metric,0.0,5.0,
+Number of lexical regularities,NumberOfLexicalRegularitiesMetric,0.0,0.0,
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumUOM
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumUOM
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumUOM
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumUOM
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumUOM
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumUOM
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumUOM
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumUOM
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumUOM
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#note
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://www.w3.org/2004/02/skos/core#note
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#note
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#note
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#note
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#note
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2004/02/skos/core#note
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#note
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2004/02/skos/core#note
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/directSource
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/directSource
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/directSource
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/directSource
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/directSource
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/directSource
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/directSource
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/directSource
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/directSource
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/originatesFrom
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/originatesFrom
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/originatesFrom
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/originatesFrom
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/originatesFrom
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/originatesFrom
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/originatesFrom
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/originatesFrom
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/originatesFrom
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/participantIn
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/participantIn
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/participantIn
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/participantIn
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/participantIn
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/participantIn
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/participantIn
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/participantIn
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/participantIn
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/physicalQuantityOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/physicalQuantityOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/physicalQuantityOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/physicalQuantityOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/physicalQuantityOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/physicalQuantityOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/physicalQuantityOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/physicalQuantityOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/physicalQuantityOf
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InstantRegion
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InstantRegion
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InstantRegion
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InstantRegion
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InstantRegion
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InstantRegion
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/siteOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/siteOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/siteOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/siteOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/siteOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/siteOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/siteOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/siteOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/siteOf
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Potential
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Potential
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Potential
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Potential
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Potential
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Potential
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/materialPartOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/materialPartOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/materialPartOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/materialPartOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/materialPartOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/materialPartOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/materialPartOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/materialPartOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/materialPartOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contentPartOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contentPartOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contentPartOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contentPartOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contentPartOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contentPartOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contentPartOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contentPartOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contentPartOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/synonym
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/synonym
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/synonym
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/synonym
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/synonym
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/synonym
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/synonym
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/synonym
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/synonym
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursIn
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursIn
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursIn
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursIn
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursIn
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursIn
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursIn
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursIn
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursIn
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ShapeQuality
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ShapeQuality
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ShapeQuality
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ShapeQuality
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ShapeQuality
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ShapeQuality
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/TemporalRegion
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/TemporalRegion
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/TemporalRegion
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/TemporalRegion
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/TemporalRegion
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/TemporalRegion
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/interestOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/interestOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/interestOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/interestOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/interestOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/interestOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/interestOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/interestOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/interestOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#definition
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://www.w3.org/2004/02/skos/core#definition
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#definition
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#definition
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#definition
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#definition
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2004/02/skos/core#definition
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#definition
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2004/02/skos/core#definition
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatialExtent
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatialExtent
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatialExtent
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatialExtent
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatialExtent
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatialExtent
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatialExtent
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatialExtent
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatialExtent
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Specified
+Descriptions per class,DescriptionsPerClassMetric,2.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Specified
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Specified
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Specified
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Specified
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Specified
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursRelativeTo
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursRelativeTo
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursRelativeTo
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursRelativeTo
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursRelativeTo
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursRelativeTo
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursRelativeTo
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursRelativeTo
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/occursRelativeTo
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizedIn
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizedIn
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizedIn
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizedIn
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizedIn
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizedIn
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizedIn
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizedIn
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizedIn
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ActivityProfile
+Descriptions per class,DescriptionsPerClassMetric,2.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ActivityProfile
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ActivityProfile
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ActivityProfile
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ActivityProfile
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ActivityProfile
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Actual
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Actual
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Actual
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Actual
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Actual
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Actual
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasContentPart
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasContentPart
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasContentPart
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasContentPart
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasContentPart
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasContentPart
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasContentPart
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasContentPart
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasContentPart
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPotential
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPotential
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPotential
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPotential
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPotential
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPotential
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPotential
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPotential
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPotential
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/dc/elements/1.1/rights
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/dc/elements/1.1/rights
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/elements/1.1/rights
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/elements/1.1/rights
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/elements/1.1/rights
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/elements/1.1/rights
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/elements/1.1/rights
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/elements/1.1/rights
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/elements/1.1/rights
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityPartOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityPartOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityPartOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityPartOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityPartOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityPartOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityPartOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityPartOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityPartOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActiveParticipant
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActiveParticipant
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActiveParticipant
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActiveParticipant
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActiveParticipant
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActiveParticipant
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActiveParticipant
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActiveParticipant
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActiveParticipant
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Stream
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Stream
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Stream
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Stream
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Stream
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Stream
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/pav/derivedFrom
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/pav/derivedFrom
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/pav/derivedFrom
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/pav/derivedFrom
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/pav/derivedFrom
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/pav/derivedFrom
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/pav/derivedFrom
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/pav/derivedFrom
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/pav/derivedFrom
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizedBy
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizedBy
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizedBy
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizedBy
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizedBy
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizedBy
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizedBy
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizedBy
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizedBy
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/connectedTo
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/connectedTo
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/connectedTo
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/connectedTo
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/connectedTo
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/connectedTo
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/connectedTo
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/connectedTo
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/connectedTo
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Person
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Person
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Person
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Person
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Person
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Person
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/mergedFrom
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/mergedFrom
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/mergedFrom
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/mergedFrom
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/mergedFrom
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/mergedFrom
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/mergedFrom
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/mergedFrom
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/mergedFrom
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/dc/terms/creator
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/dc/terms/creator
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/creator
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/creator
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/creator
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/creator
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/creator
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/creator
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/creator
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Disposition
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Disposition
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Disposition
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Disposition
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Disposition
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Disposition
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasInterest
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasInterest
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasInterest
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasInterest
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasInterest
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasInterest
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasInterest
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasInterest
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasInterest
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Interest
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Interest
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Interest
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Interest
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Interest
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Interest
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizes
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizes
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizes
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizes
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizes
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizes
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizes
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizes
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/concretizes
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/roleOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/roleOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/roleOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/roleOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/roleOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/roleOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/roleOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/roleOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/roleOf
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/MaterialCompositionQuality
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/MaterialCompositionQuality
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/MaterialCompositionQuality
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/MaterialCompositionQuality
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/MaterialCompositionQuality
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/MaterialCompositionQuality
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/dispositionOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/dispositionOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/dispositionOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/dispositionOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/dispositionOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/dispositionOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/dispositionOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/dispositionOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/dispositionOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://www.w3.org/2002/07/owl#versionInfo
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://www.w3.org/2002/07/owl#versionInfo
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2002/07/owl#versionInfo
+Names per property,NamesPerPropertyMetric,0.0,,http://www.w3.org/2002/07/owl#versionInfo
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2002/07/owl#versionInfo
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2002/07/owl#versionInfo
+Names per annotation property,NamesPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2002/07/owl#versionInfo
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2002/07/owl#versionInfo
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,1.0,,http://www.w3.org/2002/07/owl#versionInfo
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/pav/lastUpdateOn
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/pav/lastUpdateOn
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/pav/lastUpdateOn
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/pav/lastUpdateOn
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/pav/lastUpdateOn
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/pav/lastUpdateOn
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/pav/lastUpdateOn
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/pav/lastUpdateOn
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/pav/lastUpdateOn
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasEnding
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasEnding
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasEnding
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasEnding
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasEnding
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasEnding
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasEnding
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasEnding
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasEnding
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Organism
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Organism
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Organism
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Organism
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Organism
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Organism
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Capability
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Capability
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Capability
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Capability
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Capability
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Capability
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Role
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Role
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Role
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Role
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Role
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Role
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatiotemporalExtent
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatiotemporalExtent
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatiotemporalExtent
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatiotemporalExtent
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatiotemporalExtent
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatiotemporalExtent
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatiotemporalExtent
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatiotemporalExtent
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatiotemporalExtent
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/splitFrom
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/splitFrom
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/splitFrom
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/splitFrom
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/splitFrom
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/splitFrom
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/splitFrom
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/splitFrom
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/splitFrom
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/subLocationOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/subLocationOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/subLocationOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/subLocationOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/subLocationOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/subLocationOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/subLocationOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/subLocationOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/subLocationOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOfParticipantIn
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOfParticipantIn
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOfParticipantIn
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOfParticipantIn
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOfParticipantIn
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOfParticipantIn
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOfParticipantIn
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOfParticipantIn
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOfParticipantIn
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Temporal
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Temporal
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Temporal
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Temporal
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Temporal
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Temporal
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/assembledPartOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/assembledPartOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/assembledPartOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/assembledPartOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/assembledPartOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/assembledPartOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/assembledPartOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/assembledPartOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/assembledPartOf
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Activity
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Activity
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Activity
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Activity
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Activity
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Activity
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/begins
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/begins
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/begins
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/begins
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/begins
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/begins
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/begins
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/begins
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/begins
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/dc/terms/modified
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/dc/terms/modified
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/modified
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/modified
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/modified
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/modified
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/modified
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/modified
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/modified
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/pav/createdBy
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/pav/createdBy
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/pav/createdBy
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/pav/createdBy
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/pav/createdBy
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/pav/createdBy
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/pav/createdBy
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/pav/createdBy
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/pav/createdBy
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Phase
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Phase
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Phase
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Phase
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Phase
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Phase
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityProfiledIn
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityProfiledIn
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityProfiledIn
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityProfiledIn
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityProfiledIn
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityProfiledIn
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityProfiledIn
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityProfiledIn
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityProfiledIn
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantityDatumOfProfile
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantityDatumOfProfile
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantityDatumOfProfile
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantityDatumOfProfile
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantityDatumOfProfile
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantityDatumOfProfile
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantityDatumOfProfile
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantityDatumOfProfile
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantityDatumOfProfile
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/SpatialLocation
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/SpatialLocation
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/SpatialLocation
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/SpatialLocation
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/SpatialLocation
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/SpatialLocation
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/transformedFrom
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/transformedFrom
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/transformedFrom
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/transformedFrom
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/transformedFrom
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/transformedFrom
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/transformedFrom
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/transformedFrom
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/transformedFrom
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/UnitOfMeasure
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/UnitOfMeasure
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/UnitOfMeasure
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/UnitOfMeasure
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/UnitOfMeasure
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/UnitOfMeasure
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/creates
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/creates
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/creates
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/creates
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/creates
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/creates
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/creates
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/creates
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/creates
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implementedBy
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implementedBy
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implementedBy
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implementedBy
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implementedBy
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implementedBy
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implementedBy
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implementedBy
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implementedBy
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalQuantity
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalQuantity
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalQuantity
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalQuantity
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalQuantity
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalQuantity
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/SpatiotemporalRegion
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/SpatiotemporalRegion
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/SpatiotemporalRegion
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/SpatiotemporalRegion
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/SpatiotemporalRegion
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/SpatiotemporalRegion
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PointInSpace
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PointInSpace
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PointInSpace
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PointInSpace
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PointInSpace
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PointInSpace
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#example
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://www.w3.org/2004/02/skos/core#example
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#example
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#example
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#example
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#example
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#example
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2004/02/skos/core#example
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2004/02/skos/core#example
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Site
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Site
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Site
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Site
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Site
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Site
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/dc/terms/issued
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/dc/terms/issued
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/issued
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/issued
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/issued
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/issued
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/issued
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/issued
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/issued
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ScalarQuantityDatum
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ScalarQuantityDatum
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ScalarQuantityDatum
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ScalarQuantityDatum
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ScalarQuantityDatum
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ScalarQuantityDatum
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageDefinition
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageDefinition
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageDefinition
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageDefinition
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageDefinition
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageDefinition
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageDefinition
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageDefinition
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageDefinition
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPassiveParticipant
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPassiveParticipant
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPassiveParticipant
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPassiveParticipant
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPassiveParticipant
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPassiveParticipant
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPassiveParticipant
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPassiveParticipant
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPassiveParticipant
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/uomOfDatum
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/uomOfDatum
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/uomOfDatum
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/uomOfDatum
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/uomOfDatum
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/uomOfDatum
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/uomOfDatum
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/uomOfDatum
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/uomOfDatum
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#label
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#label
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#label
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#label
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#label
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#label
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#label
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#label
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#label
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/dc/terms/title
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/dc/terms/title
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/title
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/title
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/title
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/title
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/title
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/title
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/title
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalExtentOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalExtentOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalExtentOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalExtentOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalExtentOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalExtentOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalExtentOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalExtentOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalExtentOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activeParticipantIn
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activeParticipantIn
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activeParticipantIn
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activeParticipantIn
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activeParticipantIn
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activeParticipantIn
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activeParticipantIn
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activeParticipantIn
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activeParticipantIn
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasBeginning
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasBeginning
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasBeginning
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasBeginning
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasBeginning
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasBeginning
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasBeginning
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasBeginning
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasBeginning
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Scale
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Scale
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Scale
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Scale
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Scale
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Scale
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalPart
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalPart
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalPart
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalPart
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalPart
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalPart
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalPart
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalPart
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalPart
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/dc/terms/source
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/dc/terms/source
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/source
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/source
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/source
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/source
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/source
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/source
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/source
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityBoundOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityBoundOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityBoundOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityBoundOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityBoundOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityBoundOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityBoundOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityBoundOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityBoundOf
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/potentialOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/potentialOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/potentialOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/potentialOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/potentialOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/potentialOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/potentialOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/potentialOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/potentialOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/dc/terms/description
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/dc/terms/description
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/description
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/description
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/description
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/description
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/description
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/description
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/description
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityProfileOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityProfileOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityProfileOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityProfileOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityProfileOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityProfileOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityProfileOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityProfileOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/activityProfileOf
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Dependent
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Dependent
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Dependent
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Dependent
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Dependent
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Dependent
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/explanatoryNote
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/explanatoryNote
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/explanatoryNote
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/explanatoryNote
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/explanatoryNote
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/explanatoryNote
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/explanatoryNote
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/explanatoryNote
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/explanatoryNote
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalExtent
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalExtent
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalExtent
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalExtent
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalExtent
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalExtent
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalExtent
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalExtent
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalExtent
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityPart
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityPart
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityPart
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityPart
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityPart
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityPart
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityPart
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityPart
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityPart
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Event
+Descriptions per class,DescriptionsPerClassMetric,2.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Event
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Event
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Event
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Event
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Event
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/pav/contributedBy
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/pav/contributedBy
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/pav/contributedBy
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/pav/contributedBy
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/pav/contributedBy
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/pav/contributedBy
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/pav/contributedBy
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/pav/contributedBy
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/pav/contributedBy
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPrimaryParticipant
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPrimaryParticipant
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPrimaryParticipant
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPrimaryParticipant
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPrimaryParticipant
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPrimaryParticipant
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPrimaryParticipant
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPrimaryParticipant
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPrimaryParticipant
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contains
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contains
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contains
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contains
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contains
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contains
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contains
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contains
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/contains
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumValue
+Names per data property,NamesPerDataPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumValue
+Synonyms per data property,SynonymsPerDataPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumValue
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumValue
+Data properties with no description,DataPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumValue
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumValue
+Descriptions per data property,DescriptionsPerDataPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumValue
+Data properties with no name,DataPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumValue
+Data properties with no synonym,DataPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/datumValue
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPhysicalQuantity
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPhysicalQuantity
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPhysicalQuantity
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPhysicalQuantity
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPhysicalQuantity
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPhysicalQuantity
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPhysicalQuantity
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPhysicalQuantity
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPhysicalQuantity
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFeature
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFeature
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFeature
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFeature
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFeature
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFeature
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFeature
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFeature
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFeature
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implements
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implements
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implements
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implements
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implements
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implements
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implements
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implements
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/implements
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityBound
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityBound
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityBound
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityBound
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityBound
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityBound
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityBound
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityBound
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityBound
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/createdBy
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/createdBy
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/createdBy
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/createdBy
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/createdBy
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/createdBy
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/createdBy
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/createdBy
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/createdBy
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/dc/terms/publisher
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/dc/terms/publisher
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/publisher
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/publisher
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/publisher
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/publisher
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/publisher
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/publisher
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/publisher
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/after
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/after
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/after
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/after
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/after
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/after
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/after
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/after
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/after
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/VolumeInSpace
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/VolumeInSpace
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/VolumeInSpace
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/VolumeInSpace
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/VolumeInSpace
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/VolumeInSpace
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipant
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipant
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipant
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipant
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipant
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipant
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipant
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipant
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipant
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/pav/hasEarlierVersion
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/pav/hasEarlierVersion
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/pav/hasEarlierVersion
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/pav/hasEarlierVersion
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/pav/hasEarlierVersion
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/pav/hasEarlierVersion
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/pav/hasEarlierVersion
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/pav/hasEarlierVersion
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/pav/hasEarlierVersion
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/System
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/System
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/System
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/System
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/System
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/System
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Function
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Function
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Function
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Function
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Function
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Function
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Quality
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Quality
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Quality
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Quality
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Quality
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Quality
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantityValue
+Names per data property,NamesPerDataPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantityValue
+Synonyms per data property,SynonymsPerDataPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantityValue
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantityValue
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantityValue
+Data properties with no description,DataPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantityValue
+Descriptions per data property,DescriptionsPerDataPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantityValue
+Data properties with no name,DataPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantityValue
+Data properties with no synonym,DataPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantityValue
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatialExtentOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatialExtentOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatialExtentOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatialExtentOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatialExtentOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatialExtentOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatialExtentOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatialExtentOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatialExtentOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InanimatePhysicalObject
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InanimatePhysicalObject
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InanimatePhysicalObject
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InanimatePhysicalObject
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InanimatePhysicalObject
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InanimatePhysicalObject
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/IntervalRegion
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/IntervalRegion
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/IntervalRegion
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/IntervalRegion
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/IntervalRegion
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/IntervalRegion
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhaseQuality
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhaseQuality
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhaseQuality
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhaseQuality
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhaseQuality
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhaseQuality
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasCapability
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasCapability
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasCapability
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasCapability
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasCapability
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasCapability
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasCapability
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasCapability
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasCapability
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Organization
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Organization
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Organization
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Organization
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Organization
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Organization
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Object
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Object
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Object
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Object
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Object
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Object
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/primaryParticipantIn
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/primaryParticipantIn
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/primaryParticipantIn
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/primaryParticipantIn
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/primaryParticipantIn
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/primaryParticipantIn
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/primaryParticipantIn
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/primaryParticipantIn
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/primaryParticipantIn
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/arrangedPartOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/arrangedPartOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/arrangedPartOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/arrangedPartOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/arrangedPartOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/arrangedPartOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/arrangedPartOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/arrangedPartOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/arrangedPartOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatiotemporalExtentOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatiotemporalExtentOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatiotemporalExtentOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatiotemporalExtentOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatiotemporalExtentOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatiotemporalExtentOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatiotemporalExtentOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatiotemporalExtentOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/spatiotemporalExtentOf
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/pav/previousVersion
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/pav/previousVersion
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/pav/previousVersion
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/pav/previousVersion
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/pav/previousVersion
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/pav/previousVersion
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/pav/previousVersion
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/pav/previousVersion
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/pav/previousVersion
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipantQualityQuantifiedAs
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipantQualityQuantifiedAs
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipantQualityQuantifiedAs
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipantQualityQuantifiedAs
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipantQualityQuantifiedAs
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipantQualityQuantifiedAs
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipantQualityQuantifiedAs
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipantQualityQuantifiedAs
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipantQualityQuantifiedAs
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/before
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/before
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/before
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/before
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/before
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/before
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/before
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/before
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/before
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/passiveParticipantIn
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/passiveParticipantIn
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/passiveParticipantIn
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/passiveParticipantIn
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/passiveParticipantIn
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/passiveParticipantIn
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/passiveParticipantIn
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/passiveParticipantIn
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/passiveParticipantIn
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Interval
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Interval
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Interval
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Interval
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Interval
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Interval
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Location
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Location
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Location
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Location
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Location
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Location
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/firstOrderLogicDefinition
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/firstOrderLogicDefinition
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/firstOrderLogicDefinition
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/firstOrderLogicDefinition
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/firstOrderLogicDefinition
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/firstOrderLogicDefinition
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/firstOrderLogicDefinition
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/firstOrderLogicDefinition
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/firstOrderLogicDefinition
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/LineInSpace
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/LineInSpace
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/LineInSpace
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/LineInSpace
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/LineInSpace
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/LineInSpace
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/directlyConnectedTo
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/directlyConnectedTo
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/directlyConnectedTo
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/directlyConnectedTo
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/directlyConnectedTo
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/directlyConnectedTo
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/directlyConnectedTo
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/directlyConnectedTo
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/directlyConnectedTo
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/capabilityOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/capabilityOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/capabilityOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/capabilityOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/capabilityOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/capabilityOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/capabilityOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/capabilityOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/capabilityOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasDisposition
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasDisposition
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasDisposition
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasDisposition
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasDisposition
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasDisposition
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasDisposition
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasDisposition
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasDisposition
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSubLocation
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSubLocation
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSubLocation
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSubLocation
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSubLocation
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSubLocation
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSubLocation
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSubLocation
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasSubLocation
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileOfQuality
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileOfQuality
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileOfQuality
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileOfQuality
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileOfQuality
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileOfQuality
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileOfQuality
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileOfQuality
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileOfQuality
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/dc/terms/license
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/dc/terms/license
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/license
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/license
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/license
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/license
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/license
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/license
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/license
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizes
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizes
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizes
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizes
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizes
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizes
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizes
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizes
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/realizes
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ends
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ends
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ends
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ends
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ends
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ends
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ends
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ends
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/ends
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasMaterialPart
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasMaterialPart
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasMaterialPart
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasMaterialPart
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasMaterialPart
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasMaterialPart
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasMaterialPart
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasMaterialPart
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasMaterialPart
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasRole
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasRole
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasRole
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasRole
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasRole
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasRole
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasRole
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasRole
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasRole
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasArrangedPart
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasArrangedPart
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasArrangedPart
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasArrangedPart
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasArrangedPart
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasArrangedPart
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasArrangedPart
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasArrangedPart
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasArrangedPart
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Compound
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Compound
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Compound
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Compound
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Compound
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Compound
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileQuantityDatum
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileQuantityDatum
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileQuantityDatum
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileQuantityDatum
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileQuantityDatum
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileQuantityDatum
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileQuantityDatum
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileQuantityDatum
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/profileQuantityDatum
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/containedBy
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/containedBy
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/containedBy
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/containedBy
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/containedBy
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/containedBy
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/containedBy
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/containedBy
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/containedBy
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Feature
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Feature
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Feature
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Feature
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Feature
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Feature
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Instant
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Instant
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Instant
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Instant
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Instant
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Instant
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalPartOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalPartOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalPartOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalPartOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalPartOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalPartOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalPartOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalPartOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/temporalPartOf
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PlaneInSpace
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PlaneInSpace
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PlaneInSpace
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PlaneInSpace
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PlaneInSpace
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PlaneInSpace
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://purl.org/dc/terms/contributor
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,1.0,,http://purl.org/dc/terms/contributor
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/contributor
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/contributor
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/contributor
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/contributor
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/contributor
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/contributor
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/contributor
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/featureOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/featureOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/featureOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/featureOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/featureOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/featureOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/featureOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/featureOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/featureOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasAssembledPart
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasAssembledPart
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasAssembledPart
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasAssembledPart
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasAssembledPart
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasAssembledPart
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasAssembledPart
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasAssembledPart
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasAssembledPart
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalArtefact
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalArtefact
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalArtefact
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalArtefact
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalArtefact
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalArtefact
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityProfile
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityProfile
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityProfile
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityProfile
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityProfile
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityProfile
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityProfile
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityProfile
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityProfile

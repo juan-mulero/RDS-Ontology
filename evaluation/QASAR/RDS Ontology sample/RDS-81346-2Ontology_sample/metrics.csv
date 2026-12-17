@@ -1,0 +1,938 @@
+Metric,IRI,Value,Scaled Value,Class
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,5.0,
+Lexical regularities per class,LexicalRegularitiesPerClassMetric,0.21739130434782608,0.0,
+Names per data property,NamesPerDataPropertyMetric,1.0,5.0,
+Coupling between objects,CouplingBetweenObjectsMetric,1.0681818181818181,5.0,
+Number of properties,NumberOfPropertiesMetric,4.595744680851064,3.0,
+Synonyms per data property,SynonymsPerDataPropertyMetric,0.5,3.0,
+Annotation richness,AnnotationRichnessMetric,1.553191489361702,5.0,
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.1724137931034482,5.0,
+Ancestors per class,AncestorsPerClassMetric,0.9361702127659575,5.0,
+Lexically suggest logically define,LexicallySuggestLogicallyDefineMetric,1.0,5.0,
+Attribute richness,AttributeRichnessMetric,16.25531914893617,5.0,
+Lack of cohesion in methods,LackOfCohesionInMethodsMetric,5.074074074074074,3.0,
+Data properties with no description,DataPropertiesWithNoDescriptionMetric,0.0,5.0,
+Systematic naming,SystematicNamingMetric,0.13793103448275862,1.0,
+Number of classes,NumberOfClassesMetric,47.0,0.0,
+Number of children classes,NumberOfChildrenClassesMetric,2.0434782608695654,4.0,
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,5.0,
+Properties richness,PropertiesRichnessMetric,0.8212927756653993,5.0,
+Relationships per class,RelationshipsPerClassMetric,1.0,5.0,
+Descriptions per class,DescriptionsPerClassMetric,1.0217391304347827,5.0,
+Descriptions per data property,DescriptionsPerDataPropertyMetric,1.0,5.0,
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,5.0,
+Number of ancestor classes,NumberOfAncestorClassesMetric,1.0,5.0,
+Data properties with no synonym,DataPropertiesWithNoSynonymMetric,0.5,3.0,
+Descriptions per property,DescriptionsPerPropertyMetric,0.8208955223880597,2.0,
+Weight method per class 2,WeightMethodPerClass2Metric,1.125,5.0,
+Synonyms per property,SynonymsPerPropertyMetric,0.208955223880597,2.0,
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,1.0,
+Data properties with no name,DataPropertiesWithNoNameMetric,0.0,5.0,
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,5.0,
+Names per object property,NamesPerObjectPropertyMetric,1.0,5.0,
+Classes with no description,ClassesWithNoDescriptionMetric,0.15217391304347827,2.0,
+Synonyms per class,SynonymsPerClassMetric,0.5217391304347826,2.0,
+Relationship richness,RelationshipRichnessMetric,0.17870722433460076,1.0,
+Response for a class,ResponseForAClassMetric,5.595744680851064,2.0,
+Number of lexical regularity classes,NumberOfLexicalRegularityClassesMetric,2.0,0.0,
+Weight method per class,WeightMethodPerClassMetric,5.708333333333333,3.0,
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.4722222222222222,2.0,
+Tangledness,TanglednessMetric,0.021739130434782608,5.0,
+Classes with no synonym,ClassesWithNoSynonymMetric,0.5,2.0,
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.5277777777777778,1.0,
+Depth of subsumption hierarchy,DepthOfSubsumptionHierarchyMetric,10.0,5.0,
+Classes with no name,ClassesWithNoNameMetric,0.0,5.0,
+Names per class,NamesPerClassMetric,1.2608695652173914,5.0,
+Names per property,NamesPerPropertyMetric,1.0,3.0,
+Class richness,ClassRichnessMetric,0.3617021276595745,3.0,
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,0.6666666666666666,2.0,
+Lexical regularity class percentage,LexicalRegularityClassPercentageMetric,0.043478260869565216,0.0,
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,1.0,
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.3611111111111111,2.0,
+Tangledness 2,Tangledness2Metric,2.0,5.0,
+Number of lexical regularities,NumberOfLexicalRegularitiesMetric,10.0,0.0,
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/TwoLetterCode
+Descriptions per class,DescriptionsPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/TwoLetterCode
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/TwoLetterCode
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/TwoLetterCode
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/TwoLetterCode
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/TwoLetterCode
+Descriptions per property,DescriptionsPerPropertyMetric,3.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,3.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2004/02/skos/core#altLabel
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationCode
+Synonyms per property,SynonymsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationCode
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationCode
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationCode
+Synonyms per object property,SynonymsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationCode
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationCode
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationCode
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationCode
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationCode
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#note
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/2004/02/skos/core#note
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#note
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#note
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#note
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#note
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2004/02/skos/core#note
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#note
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2004/02/skos/core#note
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/residesIn
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/semiFormalNaturalLanguageAxiom
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_AC
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_AC
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_AC
+Names per class,NamesPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_AC
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_AC
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_AC
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/Unit
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/Unit
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/Unit
+Names per class,NamesPerClassMetric,1.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/Unit
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/Unit
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/Unit
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#definition
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/2004/02/skos/core#definition
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#definition
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#definition
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#definition
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#definition
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#definition
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2004/02/skos/core#definition
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2004/02/skos/core#definition
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_UAC
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_UAC
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_UAC
+Names per class,NamesPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_UAC
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_UAC
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_UAC
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_UA
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_UA
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_UA
+Names per class,NamesPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_UA
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_UA
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_UA
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/isAssociatedTo
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/isAssociatedTo
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/isAssociatedTo
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/isAssociatedTo
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/isAssociatedTo
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/isAssociatedTo
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/isAssociatedTo
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/isAssociatedTo
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/isAssociatedTo
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/identifiers#hasComplexIdentifier
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/identifiers#hasComplexIdentifier
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://infohub.siemens-energy.com/identifiers#hasComplexIdentifier
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/identifiers#hasComplexIdentifier
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/identifiers#hasComplexIdentifier
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://infohub.siemens-energy.com/identifiers#hasComplexIdentifier
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/identifiers#hasComplexIdentifier
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/identifiers#hasComplexIdentifier
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/identifiers#hasComplexIdentifier
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_PB
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_PB
+Names per class,NamesPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_PB
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_PB
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_PB
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_PB
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/Measure
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/Measure
+Names per class,NamesPerClassMetric,1.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/Measure
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/Measure
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/Measure
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/Measure
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObjectIdentifier
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObjectIdentifier
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObjectIdentifier
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObjectIdentifier
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObjectIdentifier
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObjectIdentifier
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasResident
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_U
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_U
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_U
+Names per class,NamesPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_U
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_U
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_U
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://purl.org/dc/terms/creator
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://purl.org/dc/terms/creator
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/creator
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/creator
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/creator
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/creator
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/creator
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/creator
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/creator
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_P
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_P
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_P
+Names per class,NamesPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_P
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_P
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_P
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/identifiers#ComplexIdentifier
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/identifiers#ComplexIdentifier
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/identifiers#ComplexIdentifier
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/identifiers#ComplexIdentifier
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://infohub.siemens-energy.com/identifiers#ComplexIdentifier
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/identifiers#ComplexIdentifier
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/isAbout
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.w3.org/2002/07/owl#versionInfo
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/2002/07/owl#versionInfo
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2002/07/owl#versionInfo
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2002/07/owl#versionInfo
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2002/07/owl#versionInfo
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2002/07/owl#versionInfo
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2002/07/owl#versionInfo
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2002/07/owl#versionInfo
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2002/07/owl#versionInfo
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/partOf
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectIdentifier
+Synonyms per property,SynonymsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectIdentifier
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectIdentifier
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectIdentifier
+Synonyms per object property,SynonymsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectIdentifier
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectIdentifier
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectIdentifier
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectIdentifier
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectIdentifier
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://purl.org/dc/dcam/rangeIncludes
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://purl.org/dc/dcam/rangeIncludes
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/dcam/rangeIncludes
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/dcam/rangeIncludes
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/dcam/rangeIncludes
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/dcam/rangeIncludes
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/dcam/rangeIncludes
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/dcam/rangeIncludes
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/dcam/rangeIncludes
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://purl.org/dc/terms/modified
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://purl.org/dc/terms/modified
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/modified
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/modified
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/modified
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/modified
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/modified
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/modified
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/modified
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectCode
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectCode
+Synonyms per property,SynonymsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectCode
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectCode
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectCode
+Synonyms per object property,SynonymsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectCode
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectCode
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectCode
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectCode
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/primitiveRationale
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasPart
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect
+Synonyms per property,SynonymsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect
+Synonyms per object property,SynonymsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/RdsClassification
+Descriptions per class,DescriptionsPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/RdsClassification
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/RdsClassification
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/RdsClassification
+Synonyms per class,SynonymsPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/RdsClassification
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/RdsClassification
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsClassification
+Synonyms per property,SynonymsPerPropertyMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsClassification
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsClassification
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsClassification
+Synonyms per object property,SynonymsPerObjectPropertyMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsClassification
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsClassification
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsClassification
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsClassification
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsClassification
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#example
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/2004/02/skos/core#example
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#example
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#example
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#example
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#example
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2004/02/skos/core#example
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#example
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2004/02/skos/core#example
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://purl.org/dc/terms/issued
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://purl.org/dc/terms/issued
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/issued
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/issued
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/issued
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/issued
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/issued
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/issued
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/issued
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/ThreeLetterCode
+Descriptions per class,DescriptionsPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/ThreeLetterCode
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/ThreeLetterCode
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/ThreeLetterCode
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/ThreeLetterCode
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/ThreeLetterCode
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#label
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#label
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#label
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#label
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#label
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#label
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#label
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#label
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#label
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://purl.org/dc/terms/title
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://purl.org/dc/terms/title
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/title
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/title
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/title
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/title
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/title
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/title
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/title
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#object
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#object
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#object
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#object
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#object
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#object
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#object
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#object
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#object
+Descriptions per property,DescriptionsPerPropertyMetric,4.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,4.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2004/02/skos/core#prefLabel
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/RdsMapping
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/RdsMapping
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/RdsMapping
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/RdsMapping
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/RdsMapping
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/RdsMapping
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://purl.org/dc/terms/source
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://purl.org/dc/terms/source
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/source
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/source
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/source
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/source
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/source
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/source
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/source
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Identifier
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Identifier
+Synonyms per property,SynonymsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Identifier
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Identifier
+Synonyms per object property,SynonymsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Identifier
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Identifier
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Identifier
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Identifier
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Identifier
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/RdsCode
+Descriptions per class,DescriptionsPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/RdsCode
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/RdsCode
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/RdsCode
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/RdsCode
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/RdsCode
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/hasUnit
+Names per property,NamesPerPropertyMetric,1.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/hasUnit
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/hasUnit
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/hasUnit
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/hasUnit
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/hasUnit
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/hasUnit
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/hasUnit
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://www.ontology-of-units-of-measure.org/resource/om-2/hasUnit
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://purl.org/dc/terms/description
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://purl.org/dc/terms/description
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/description
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/description
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/description
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/description
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/description
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/description
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/description
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Names per property,NamesPerPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2004/02/skos/core#scopeNote
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasNumberID
+Names per data property,NamesPerDataPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasNumberID
+Synonyms per data property,SynonymsPerDataPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasNumberID
+Synonyms per property,SynonymsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasNumberID
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasNumberID
+Data properties with no description,DataPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasNumberID
+Descriptions per data property,DescriptionsPerDataPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasNumberID
+Data properties with no name,DataPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasNumberID
+Data properties with no synonym,DataPropertiesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasNumberID
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsInformationObject
+Synonyms per property,SynonymsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsInformationObject
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsInformationObject
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsInformationObject
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsInformationObject
+Synonyms per object property,SynonymsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsInformationObject
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsInformationObject
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsInformationObject
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsInformationObject
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#subject
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#subject
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#subject
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#subject
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#subject
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#subject
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#subject
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#subject
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#subject
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_PBE
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_PBE
+Names per class,NamesPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_PBE
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_PBE
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_PBE
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_PBE
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/LocationRds81346-2Mapping
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/LocationRds81346-2Mapping
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/LocationRds81346-2Mapping
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/LocationRds81346-2Mapping
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/LocationRds81346-2Mapping
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/LocationRds81346-2Mapping
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://purl.org/dc/terms/publisher
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://purl.org/dc/terms/publisher
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/publisher
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/publisher
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/publisher
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/publisher
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/publisher
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/publisher
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/publisher
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationIdentifier
+Synonyms per property,SynonymsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationIdentifier
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationIdentifier
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationIdentifier
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationIdentifier
+Synonyms per object property,SynonymsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationIdentifier
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationIdentifier
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationIdentifier
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationIdentifier
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Identifier
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Identifier
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Identifier
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Identifier
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Identifier
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Identifier
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/System
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/System
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/System
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/System
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/System
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/System
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Function
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Function
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Function
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Function
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Function
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Function
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Quality
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Quality
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Quality
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Quality
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Quality
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Quality
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectCode
+Synonyms per property,SynonymsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectCode
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectCode
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectCode
+Synonyms per object property,SynonymsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectCode
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectCode
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectCode
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectCode
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectCode
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#seeAlso
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/InfrastructureObjectRds81346-2Mapping
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/InfrastructureObjectRds81346-2Mapping
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/InfrastructureObjectRds81346-2Mapping
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/InfrastructureObjectRds81346-2Mapping
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/InfrastructureObjectRds81346-2Mapping
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/InfrastructureObjectRds81346-2Mapping
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Code
+Descriptions per class,DescriptionsPerClassMetric,3.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Code
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Code
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Code
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Code
+Lexically suggest logically define,LexicallySuggestLogicallyDefineMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Code
+Systematic naming,SystematicNamingMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Code
+Number of lexical regularity classes,NumberOfLexicalRegularityClassesMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Code
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Code
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_BF
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_BF
+Names per class,NamesPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_BF
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_BF
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_BF
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_BF
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Object
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Object
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Object
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Object
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Object
+Lexically suggest logically define,LexicallySuggestLogicallyDefineMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Object
+Systematic naming,SystematicNamingMetric,0.18604651162790697,,http://rds.posccaesar.org/ontology/lis14/rdl/Object
+Number of lexical regularity classes,NumberOfLexicalRegularityClassesMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Object
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Object
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/ObjectRds81346-2Mapping
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/ObjectRds81346-2Mapping
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/ObjectRds81346-2Mapping
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/ObjectRds81346-2Mapping
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/ObjectRds81346-2Mapping
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/ObjectRds81346-2Mapping
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_A
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_A
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_A
+Names per class,NamesPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_A
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_A
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_A
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObject
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObject
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObject
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObject
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObject
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObject
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://purl.org/dc/terms/date
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://purl.org/dc/terms/date
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/date
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/date
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/date
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/date
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/date
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/date
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/date
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Location
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Location
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Location
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Location
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Location
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/Location
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/functionOf
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsCode
+Synonyms per property,SynonymsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsCode
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsCode
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsCode
+Synonyms per object property,SynonymsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsCode
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsCode
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsCode
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsCode
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsCode
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2ObjectIdentifier
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2ObjectIdentifier
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2ObjectIdentifier
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2ObjectIdentifier
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2ObjectIdentifier
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2ObjectIdentifier
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://www.w3.org/2000/01/rdf-schema#comment
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/OneLetterCode
+Descriptions per class,DescriptionsPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/OneLetterCode
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/OneLetterCode
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/OneLetterCode
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/OneLetterCode
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/OneLetterCode
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2LocationIdentifier
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2LocationIdentifier
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2LocationIdentifier
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2LocationIdentifier
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2LocationIdentifier
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2LocationIdentifier
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_B
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_B
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_B
+Names per class,NamesPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_B
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_B
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_B
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsIdentifier
+Synonyms per property,SynonymsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsIdentifier
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsIdentifier
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsIdentifier
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsIdentifier
+Synonyms per object property,SynonymsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsIdentifier
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsIdentifier
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsIdentifier
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRdsIdentifier
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_BFA
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_BFA
+Names per class,NamesPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_BFA
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_BFA
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_BFA
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_BFA
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectIdentifier
+Synonyms per property,SynonymsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectIdentifier
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectIdentifier
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectIdentifier
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectIdentifier
+Synonyms per object property,SynonymsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectIdentifier
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectIdentifier
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectIdentifier
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectIdentifier
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://purl.org/dc/terms/license
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://purl.org/dc/terms/license
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/license
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/license
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/license
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/license
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/license
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/license
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/license
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://purl.org/biotop/btl2.owl#hasValue
+Synonyms per data property,SynonymsPerDataPropertyMetric,0.0,,http://purl.org/biotop/btl2.owl#hasValue
+Names per data property,NamesPerDataPropertyMetric,1.0,,http://purl.org/biotop/btl2.owl#hasValue
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/biotop/btl2.owl#hasValue
+Data properties with no description,DataPropertiesWithNoDescriptionMetric,0.0,,http://purl.org/biotop/btl2.owl#hasValue
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/biotop/btl2.owl#hasValue
+Descriptions per data property,DescriptionsPerDataPropertyMetric,1.0,,http://purl.org/biotop/btl2.owl#hasValue
+Data properties with no name,DataPropertiesWithNoNameMetric,0.0,,http://purl.org/biotop/btl2.owl#hasValue
+Data properties with no synonym,DataPropertiesWithNoSynonymMetric,1.0,,http://purl.org/biotop/btl2.owl#hasValue
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_ACA
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_ACA
+Names per class,NamesPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_ACA
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_ACA
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_ACA
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location_ACA
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/representedIn
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject
+Descriptions per class,DescriptionsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject
+Names per class,NamesPerClassMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject
+Classes with no description,ClassesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject
+Synonyms per class,SynonymsPerClassMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject
+Classes with no synonym,ClassesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://purl.org/dc/terms/created
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://purl.org/dc/terms/created
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/created
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/created
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/created
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/created
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/created
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/created
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/created
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://purl.org/dc/terms/contributor
+Annotation properties with no description,AnnotationPropertiesWithNoDescriptionMetric,0.0,,http://purl.org/dc/terms/contributor
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://purl.org/dc/terms/contributor
+Names per property,NamesPerPropertyMetric,1.0,,http://purl.org/dc/terms/contributor
+Descriptions per annotation property,DescriptionsPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/contributor
+Synonyms per annotation property,SynonymsPerAnnotationPropertyMetric,0.0,,http://purl.org/dc/terms/contributor
+Annotation properties with no synonym,AnnotationPropertiesWithNoSynonymMetric,1.0,,http://purl.org/dc/terms/contributor
+Names per annotation property,NamesPerAnnotationPropertyMetric,1.0,,http://purl.org/dc/terms/contributor
+Annotation properties with no name,AnnotationPropertiesWithNoNameMetric,0.0,,http://purl.org/dc/terms/contributor
+Descriptions per property,DescriptionsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Names per property,NamesPerPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,0.0,,http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Aspect
+Descriptions per class,DescriptionsPerClassMetric,2.0,,http://infohub.siemens-energy.com/rds-ontology/Aspect
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Aspect
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Aspect
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Aspect
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Aspect
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Code
+Names per property,NamesPerPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Code
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Code
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Code
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Code
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Code
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Code
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Code
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Code
+Descriptions per property,DescriptionsPerPropertyMetric,1.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate
+Names per property,NamesPerPropertyMetric,1.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate
+Synonyms per property,SynonymsPerPropertyMetric,0.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate
+Object properties with no synonym,ObjectPropertiesWithNoSynonymMetric,1.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate
+Synonyms per object property,SynonymsPerObjectPropertyMetric,0.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate
+Object properties with no description,ObjectPropertiesWithNoDescriptionMetric,0.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate
+Names per object property,NamesPerObjectPropertyMetric,1.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate
+Object properties with no name,ObjectPropertiesWithNoNameMetric,0.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate
+Descriptions per object property,DescriptionsPerObjectPropertyMetric,1.0,,http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate
+Classes with no name,ClassesWithNoNameMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Mapping
+Descriptions per class,DescriptionsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Mapping
+Classes with no description,ClassesWithNoDescriptionMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Mapping
+Names per class,NamesPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Mapping
+Synonyms per class,SynonymsPerClassMetric,1.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Mapping
+Classes with no synonym,ClassesWithNoSynonymMetric,0.0,,http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Mapping
