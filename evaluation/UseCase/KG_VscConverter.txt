@@ -1,0 +1,56 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ido: <http://rds.posccaesar.org/ontology/lis14/rdl/> .
+@prefix rds: <http://infohub.siemens-energy.com/rds-ontology/> .
+@prefix equipment: <http://infohub.siemens-energy.com/equipment#> .
+
+
+
+equipment:VscConverterSubmodule_UseCase rdf:type ido:Sytem, equipment:VscConverterSubmodule ;
+	rds:hasRdsTsPart2Identifier rds:RdsTsPart2Identifier_Product_TB01.GD01.UA01.GD03 .
+	
+
+rds:RdsTsPart2Identifier_Product_TB01.GD01.UA01.GD03 rdf:type rds:RdsTsPart2Identifier ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_GD03 ;
+	rds:hasRdsClassification rds:RdsTs ;
+	ido:partOf rds:RdsTsPart2Identifier_Product_TB01.GD01.UA01 .
+
+rds:ProductAspect rdf:type rds:RdsAspect .
+rds:RdsTs rdf:type rds:RdsClassification .
+
+rds:RdsTsPart2_Product_GD03 rdf:type rds:TwoLetterCode, rds:RdsTsPart2_GD ;
+	rds:hasNumberID "3"xsd^^integer ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	ido:isAbout ido:TechnicalSystem ;
+	rds:hasRdsClassification rds:RdsTs .
+	
+ido:isAbout ido:TechnicalSystem rdf:type ido:System ;
+	ido:representedIn rds:RdsTsPart2_Product_GD03 .
+
+rds:RdsTsPart2Identifier_Product_TB01.GD01.UA01 rdf:type rds:RdsTsPart2Identifier ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_UA01 ;
+	rds:hasRdsClassification rds:RdsTs ;
+	ido:partOf rds:RdsTsPart2Identifier_Product_TB01.GD01 ;
+	ido:hasPart rds:RdsTsPart2Identifier_Product_TB01.GD01.UA01.GD03 .
+
+rds:RdsTsPart2_Product_UA01 rdf:type rds:TwoLetterCode, rds:RdsTsPart2_UA ;
+	rds:hasNumberID "1"xsd^^integer ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	ido:isAbout ido:TechnicalSystem ;
+	rds:hasRdsClassification rds:RdsTs .
+
+rds:RdsTsPart2Identifier_Product_TB01.GD01 rdf:type rds:RdsTsPart2Identifier ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_GD01 ;
+	rds:hasRdsClassification rds:RdsTs ;
+	ido:partOf rds:RdsTsPart2Identifier_Product_TB01 ;
+	ido:hasPart rds:RdsTsPart2Identifier_Product_TB01.GD01.UA01 .
+
+rds:RdsTsPart2Identifier_Product_TB01 rds:RdsTsPart2Identifier ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_TB01 ;
+	rds:hasRdsClassification rds:RdsTs ;
+	ido:hasPart rds:RdsTsPart2Identifier_Product_TB01.GD01 .
+
