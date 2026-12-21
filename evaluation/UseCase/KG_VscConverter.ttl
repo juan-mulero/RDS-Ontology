@@ -1,0 +1,232 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix ido: <http://rds.posccaesar.org/ontology/lis14/rdl/> .
+@prefix rds: <http://infohub.siemens-energy.com/rds-ontology/> .
+@prefix otc: <http://infohub.siemens-energy.com/otc-ontology/> .
+@prefix equipment: <http://infohub.siemens-energy.com/equipment#> .
+@prefix cdm-id: <http://infohub.siemens-energy.com/identifiers#> .
+@prefix rec-core: <https://w3id.org/rec/core/> .
+@prefix rec-asset: <https://w3id.org/rec/asset/> .
+
+equipment:VscConverterSubmodule_UseCase rdf:type ido:System, equipment:VscConverterSubmodule ;
+	rds:hasRdsTsPart2Identifier rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03 ;
+	otc:hasOtcObjectTypeIdentifier otc:OtcObjectTypeIdentifier_GD111 ;
+	ido:partOf equipment:ConverterTower_UseCase .
+
+rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03 rdf:type rds:RdsTsPart2Identifier ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_GD03 ;
+	rds:hasRdsClassification rds:RdsTs ;
+	ido:partOf rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01 ;
+	rds:isAssociatedTo otc:OtcObjectTypeIdentifier_GD111 .
+
+rds:ProductAspect rdf:type rds:RdsAspect .
+rds:RdsTs rdf:type rds:RdsClassification .
+
+rds:RdsTsPart2_Product_GD03 rdf:type rds:TwoLetterCode, rds:RdsTsPart2_GD ;
+	rds:hasNumberID "3"^^xsd:integer ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	ido:isAbout rds:TechnicalSystem ;
+	rds:hasRdsClassification rds:RdsTs .
+	
+rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01 rdf:type rds:RdsTsPart2Identifier ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_UA01 ;
+	rds:hasRdsClassification rds:RdsTs ;
+	ido:partOf rds:RdsTsPart2Identifier_Product_TB01_GD01 ;
+	ido:hasPart rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03 ;
+	rds:isAssociatedTo otc:OtcObjectTypeIdentifier_GD111 .
+
+rds:RdsTsPart2_Product_UA01 rdf:type rds:TwoLetterCode, rds:RdsTsPart2_UA ;
+	rds:hasNumberID "1"^^xsd:integer ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	ido:isAbout rds:TechnicalSystem ;
+	rds:hasRdsClassification rds:RdsTs .
+
+rds:RdsTsPart2Identifier_Product_TB01_GD01 rdf:type rds:RdsTsPart2Identifier ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_GD01 ;
+	rds:hasRdsClassification rds:RdsTs ;
+	ido:partOf rds:RdsTsPart2Identifier_Product_TB01 ;
+	ido:hasPart rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01 ;
+	rds:isAssociatedTo otc:OtcObjectTypeIdentifier_GD111 .
+
+rds:RdsTsPart2_Product_GD01 rdf:type rds:TwoLetterCode, rds:RdsTsPart2_GD ;
+	rds:hasNumberID "1"^^xsd:integer ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	ido:isAbout rds:TechnicalSystem ;
+	rds:hasRdsClassification rds:RdsTs .
+
+rds:RdsTsPart2Identifier_Product_TB01 rdf:type rds:RdsTsPart2Identifier ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_TB01 ;
+	rds:hasRdsClassification rds:RdsTs ;
+	ido:hasPart rds:RdsTsPart2Identifier_Product_TB01_GD01 ;
+	rds:isAssociatedTo otc:OtcObjectTypeIdentifier_TB221 .
+
+rds:RdsTsPart2_Product_TB01 rdf:type rds:TwoLetterCode, rds:RdsTsPart2_TB ;
+	rds:hasNumberID "1"^^xsd:integer ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	ido:isAbout rds:TechnicalSystem ;
+	rds:hasRdsClassification rds:RdsTs .
+
+rds:TechnicalSystem rdf:type ido:System ;
+	ido:representedIn rds:RdsTsPart2_Product_GD03, rds:RdsTsPart2_Product_UA01, rds:RdsTsPart2_Product_GD01, rds:RdsTsPart2_Product_TB01 .
+
+otc:OtcObjectTypeIdentifier_GD111 rdf:type otc:OtcObjectTypeIdentifier ;
+	otc:hasOtcObjectTypeCode otc:OtcObjectTypeCode_GD111 ;
+	rds:isAssociatedTo rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03, rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01, rds:RdsTsPart2Identifier_Product_TB01_GD01 .
+
+otc:OtcObjectTypeIdentifier_TB221 rdf:type otc:OtcObjectTypeIdentifier ;
+	otc:hasOtcObjectTypeCode otc:OtcObjectTypeCode_TB221 ;
+	rds:isAssociatedTo rds:RdsTsPart2Identifier_Product_TB01 .
+	
+otc:OtcObjectTypeIdentifier rdf:type owl:Class ;
+	rdfs:subClassOf otc:OtcIdentifier ;
+	rdfs:label "OTC Object Types Identifier"@en ;
+	skos:definition "A complex identifier that refers to an OTC Object Type code used to represent the project scope down to the Work Package level, with Object Types as equivalent to Work Packages."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/otc-ontology/OtcObjectTypeOntology> .
+		
+otc:OtcIdentifier rdf:type owl:Class ;
+	rdfs:subClassOf cdm-id:ComplexIdentifier, otc:OtcInformationObject ;
+	rdfs:label "OTC Identifier"@en ;
+	skos:definition "A complex identifier that refers to an OTC code used to represent the project scope down to the Work Package level, with Object Types as equivalent to Work Packages."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/otc-ontology/OtcTopOntology> .
+
+otc:OtcObjectTypeCode_GD111 rdf:type otc:OtcObjectType_GD111 .
+otc:OtcObjectTypeCode_TB221 rdf:type otc:OtcObjectType_TB221 .
+
+otc:hasOtcObjectTypeCode rdf:type owl:ObjectProperty ;
+	rdfs:label "has OTC Object Type code"@en ;
+	skos:definition "Relates an object with its OTC Object Types code."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/otc-ontology/OtcObjectTypeOntology> ;
+	rdfs:subPropertyOf otc:hasOtcInformationObject ;
+	rdfs:domain ido:Object ;
+	rdfs:range otc:OtcObjectTypeCode .
+
+otc:hasOtcObjectTypeIdentifier rdf:type owl:ObjectProperty ;
+	rdfs:label "has OTC Object Type identifier"@en ;
+	skos:definition "Relates an object with its OTC Object Type identifier."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/otc-ontology/OtcObjectTypeOntology> ;
+	rdfs:subPropertyOf otc:hasOtcIdentifier ;
+	rdfs:domain ido:Object ;
+	rdfs:range otc:OtcObjectTypeIdentifier .
+
+otc:hasOtcIdentifier rdf:type owl:ObjectProperty ;
+	rdfs:label "has OTC identifier"@en ;
+	skos:definition "Relates an object with its OTC identifier."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/otc-ontology/OtcTopOntology> ;
+	rdfs:subPropertyOf cdm-id:hasComplexIdentifier , otc:hasOtcInformationObject ;
+	rdfs:domain ido:Object ;
+	rdfs:range otc:OtcIdentifier .
+	
+otc:hasOtcInformationObject rdf:type owl:ObjectProperty ;
+	rdfs:label "has OTC Information Object"@en ;
+	skos:definition "Relates an object with an OTC Information Object entity."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/otc-ontology/OtcTopOntology> ;
+	rdfs:subPropertyOf ido:representedIn ;
+	rdfs:domain ido:Object ;
+	rdfs:range otc:OtcInformationObject .
+
+otc:OtcObjectType_GD111 rdf:type owl:Class ;
+	rdfs:comment "HVDC VSC Converter"@en ;
+	rdfs:subClassOf otc:OtcObjectType_GD110 .
+
+otc:OtcObjectType_GD110 rdf:type owl:Class ;
+	rdfs:comment "VSC Converters"@en ;
+	rdfs:subClassOf otc:OtcObjectType_GD100 .
+
+otc:OtcObjectType_GD100 rdf:type owl:Class ;
+	rdfs:comment "VSC Converters, HV and MV"@en ;
+	rdfs:subClassOf otc:OtcObjectType_GD .
+
+otc:OtcObjectType_GD rdf:type owl:Class ;
+	rdfs:comment "Initiation of an electrical energy flow by electrical voltage"@en ;
+	rdfs:subClassOf otc:OtcObjectType_G .
+
+otc:OtcObjectType_G rdf:type owl:Class ;
+	rdfs:comment "Initiating of flow of energy or material"@en ;
+	rdfs:subClassOf otc:OtcObjectTypeCode .
+
+otc:OtcObjectType_TB221 rdf:type owl:Class ;
+	rdfs:comment "AC-DC Converter"@en ;
+	rdfs:subClassOf otc:OtcObjectType_TB220 .
+
+otc:OtcObjectType_TB220 rdf:type owl:Class ;
+	rdfs:comment "Converters and Inverters"@en ;
+	rdfs:subClassOf otc:OtcObjectType_TB200 .
+
+otc:OtcObjectType_TB200 rdf:type owl:Class ;
+	rdfs:comment "Converting electrical energy, Auxiliary power"@en ;
+	rdfs:subClassOf otc:OtcObjectType_TB .
+
+otc:OtcObjectType_TB rdf:type owl:Class ;
+	rdfs:comment "Converting electrical energy (retaining type, changing form)"@en ;
+	rdfs:subClassOf otc:OtcObjectType_T .
+
+otc:OtcObjectType_T rdf:type owl:Class ;
+	rdfs:comment "Conversion of energy, signals or material"@en ;
+	rdfs:subClassOf otc:OtcObjectTypeCode .
+
+otc:OtcObjectTypeCode rdf:type owl:Class ;
+	rdfs:subClassOf otc:OtcCode ;
+	rdfs:label "OTC Object Type Code"@en ;
+	skos:definition "Object Types Catalogue codes for object types"@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/otc-ontology/OtcObjectTypeOntology> .
+
+otc:OtcCode rdf:type owl:Class ;
+	rdfs:subClassOf otc:OtcInformationObject ;
+	rdfs:label "OTC Code"@en ;
+	rdfs:altLabel "OtcCode"@en ;
+	skos:definition "Identification of the OTC code classes"@en ;
+	rdfs:comment "The classification tables of the different parts of OTC series are represented as the “OtcCode” class in the OTC ontology."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/otc-ontology/OtcTopOntology> .
+
+otc:OtcInformationObject rdf:type owl:Class ;
+	rdfs:subClassOf ido:InformationObject ;
+	rdfs:label "OTC Information Object"@en ;
+	skos:definition "An OtcInformationObject is an information object that captures information related to Object Types Catalogue"@en ;
+	skos:altLabel "OtcInformationObject"@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/otc-ontology/OtcTopOntology> .
+	
+equipment:ConverterTower_UseCase rdf:type ido:System, equipment:ConverterTower ;
+	rds:hasRdsTsPart2Identifier rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01 ;
+	otc:hasOtcObjectTypeIdentifier otc:OtcObjectTypeIdentifier_GD111 ;
+	ido:partOf equipment:ConverterPositiveArm_UseCase ;
+	ido:hasPart equipment:VscConverterSubmodule_UseCase .
+
+equipment:ConverterPositiveArm_UseCase rdf:type ido:System, equipment:ConverterPositiveArm ;
+	rds:hasRdsTsPart2Identifier rds:RdsTsPart2Identifier_Product_TB01_GD01 ;
+	otc:hasOtcObjectTypeIdentifier otc:OtcObjectTypeIdentifier_GD111 ;
+	ido:partOf equipment:ConverterAc-Dc_UseCase ;
+	ido:hasPart equipment:ConverterTower_UseCase .
+
+equipment:ConverterAc-Dc_UseCase rdf:type ido:System, equipment:ConverterAc-Dc ;
+	rds:hasRdsTsPart2Identifier rds:RdsTsPart2Identifier_Product_TB01 ;
+	otc:hasOtcObjectTypeIdentifier otc:OtcObjectTypeIdentifier_TB221 ;
+	ido:hasPart equipment:ConverterPositiveArm_UseCase .
+
+rec-core:Asset rdf:type owl:Class ;
+	rdfs:subClassOf ido:PhysicalObject ;
+	rdfs:label "Asset"@en ;
+	rdfs:comment "Something which is placed inside of a building, but is not an integral part of that building's structure; e.g., furniture, equipment, systems, etc."@en .
+
+rec-asset:Equipment rdf:type owl:Class ;
+	rdfs:subClassOf rec-core:Asset ;
+	rdfs:label "Equipment"@en ;
+	rdfs:comment "Equipment that is permanently or semi-permanently mounted or installed in a building, e.g., HVAC systems, electrical systems, elevators, CC-TV-systems, etc."@en .
+
+equipment:VscConverterSubmodule rdf:type owl:Class ;
+	rdfs:subClassOf rec-asset:Equipment .
+
+equipment:ConverterTower rdf:type owl:Class ;
+	rdfs:subClassOf rec-asset:Equipment .
+
+equipment:ConverterPositiveArm rdf:type owl:Class ;
+	rdfs:subClassOf rec-asset:Equipment .
+
+equipment:ConverterAc-Dc rdf:type owl:Class ;
+	rdfs:subClassOf rec-asset:Equipment .

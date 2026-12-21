@@ -508,7 +508,7 @@ xsd:dateTime rdf:type rdfs:Datatype .
                                                                                           <http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier>
                                                                                         )
                                                                           ] ;
-                                                              rdfs:range <http://infohub.siemens-energy.com/rds-ontology/Aspect> ;
+                                                              rdfs:range <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> ;
                                                               rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
                                                               rdfs:label "has RDS aspect"@en ;
                                                               <http://www.w3.org/2004/02/skos/core#altLabel> "hasAspect"@en ;
@@ -2301,17 +2301,6 @@ owl:topObjectProperty rdfs:comment "The object property that relates every two i
                                                                   <http://www.w3.org/2004/02/skos/core#definition> "An identifier composed of multiple structured parts, each contributing to a globally unique identification."@en .
 
 
-###  http://infohub.siemens-energy.com/rds-ontology/Aspect
-<http://infohub.siemens-energy.com/rds-ontology/Aspect> rdf:type owl:Class ;
-                                                        rdfs:subClassOf <http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject> ;
-                                                        rdfs:comment "The different viewpoints according to ISO/IEC 81346-1, e.g. \"Functional\", \"Product\", \"Location\", \"Process\"  and \"Type\". More Aspects can be added, according to the needs of the project."@en ;
-                                                        rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
-                                                        rdfs:label "RDS Aspect"@en ;
-                                                        <http://www.w3.org/2004/02/skos/core#altLabel> "Aspect"@en ;
-                                                        <http://www.w3.org/2004/02/skos/core#definition> "Specified way of viewing an object [SOURCE: ISO 81346-1:2022, 3.3]"@en ;
-                                                        <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom> <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/Aspect> .
-
-
 ###  http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject
 <http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject> rdf:type owl:Class ;
                                                                       rdfs:subClassOf <http://rds.posccaesar.org/ontology/lis14/rdl/Object> ;
@@ -2758,6 +2747,17 @@ Partie 2: Classification des objets et codes pour les classes"""@fr ;
                                                                       <http://www.w3.org/2004/02/skos/core#prefLabel> "light fixture"@en .
 
 
+###  http://infohub.siemens-energy.com/rds-ontology/RdsAspect
+<http://infohub.siemens-energy.com/rds-ontology/RdsAspect> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject> ;
+                                                           rdfs:comment "The different viewpoints according to ISO/IEC 81346-1, e.g. \"Functional\", \"Product\", \"Location\", \"Process\"  and \"Type\". More Aspects can be added, according to the needs of the project."@en ;
+                                                           rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
+                                                           rdfs:label "RDS Aspect"@en ;
+                                                           <http://www.w3.org/2004/02/skos/core#altLabel> "Aspect"@en ;
+                                                           <http://www.w3.org/2004/02/skos/core#definition> "Specified way of viewing an object [SOURCE: ISO 81346-1:2022, 3.3]"@en ;
+                                                           <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom> <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/Aspect> .
+
+
 ###  http://infohub.siemens-energy.com/rds-ontology/RdsClassification
 <http://infohub.siemens-energy.com/rds-ontology/RdsClassification> rdf:type owl:Class ;
                                                                    rdfs:subClassOf <http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject> ;
@@ -2775,7 +2775,7 @@ These different classifications are 81346 -2, -10, -12, -14, -20, and also -8, -
                                                          rdfs:subClassOf <http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject> ,
                                                                          [ rdf:type owl:Restriction ;
                                                                            owl:onProperty <http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect> ;
-                                                                           owl:someValuesFrom <http://infohub.siemens-energy.com/rds-ontology/Aspect>
+                                                                           owl:someValuesFrom <http://infohub.siemens-energy.com/rds-ontology/RdsAspect>
                                                                          ] ,
                                                                          [ rdf:type owl:Restriction ;
                                                                            owl:onProperty <http://infohub.siemens-energy.com/rds-ontology/hasRdsClassification> ;
@@ -2799,7 +2799,7 @@ These different classifications are 81346 -2, -10, -12, -14, -20, and also -8, -
                                                                                <http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject> ,
                                                                                [ rdf:type owl:Restriction ;
                                                                                  owl:onProperty <http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect> ;
-                                                                                 owl:someValuesFrom <http://infohub.siemens-energy.com/rds-ontology/Aspect>
+                                                                                 owl:someValuesFrom <http://infohub.siemens-energy.com/rds-ontology/RdsAspect>
                                                                                ] ,
                                                                                [ rdf:type owl:Restriction ;
                                                                                  owl:onProperty <http://infohub.siemens-energy.com/rds-ontology/hasRdsClassification> ;
@@ -4518,7 +4518,7 @@ owl:Thing rdfs:comment "The class of OWL individuals." ;
 
 ###  http://infohub.siemens-energy.com/rds-ontology/FunctionalAspect
 <http://infohub.siemens-energy.com/rds-ontology/FunctionalAspect> rdf:type owl:NamedIndividual ,
-                                                                           <http://infohub.siemens-energy.com/rds-ontology/Aspect> ;
+                                                                           <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> ;
                                                                   rdfs:comment "This functional aspect is closely related to process diagrams which usually do not take the physical world into account."@en ,
                                                                                "Use the prefix ="@en ;
                                                                   rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
@@ -4529,7 +4529,7 @@ owl:Thing rdfs:comment "The class of OWL individuals." ;
 
 ###  http://infohub.siemens-energy.com/rds-ontology/LocationAspect
 <http://infohub.siemens-energy.com/rds-ontology/LocationAspect> rdf:type owl:NamedIndividual ,
-                                                                         <http://infohub.siemens-energy.com/rds-ontology/Aspect> ;
+                                                                         <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> ;
                                                                 rdfs:comment "Use the prefix +"@en ;
                                                                 rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
                                                                 rdfs:label "Location RDS Aspect"@en ;
@@ -4549,7 +4549,7 @@ owl:Thing rdfs:comment "The class of OWL individuals." ;
 
 ###  http://infohub.siemens-energy.com/rds-ontology/ProcessAspect
 <http://infohub.siemens-energy.com/rds-ontology/ProcessAspect> rdf:type owl:NamedIndividual ,
-                                                                        <http://infohub.siemens-energy.com/rds-ontology/Aspect> ;
+                                                                        <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> ;
                                                                rdfs:comment "Use the prefix $"@en ;
                                                                rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
                                                                rdfs:label "Process RDS Aspect"@en ;
@@ -4559,7 +4559,7 @@ owl:Thing rdfs:comment "The class of OWL individuals." ;
 
 ###  http://infohub.siemens-energy.com/rds-ontology/ProductAspect
 <http://infohub.siemens-energy.com/rds-ontology/ProductAspect> rdf:type owl:NamedIndividual ,
-                                                                        <http://infohub.siemens-energy.com/rds-ontology/Aspect> ;
+                                                                        <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> ;
                                                                <http://purl.org/dc/terms/description> "The designation of a system and how the system is constructed physically."@en ;
                                                                rdfs:comment "The product aspect often have similarities with a bill of material."@en ,
                                                                             "Use the prefix -"@en ;
@@ -4590,7 +4590,7 @@ owl:Thing rdfs:comment "The class of OWL individuals." ;
 
 ###  http://infohub.siemens-energy.com/rds-ontology/TypeAspect
 <http://infohub.siemens-energy.com/rds-ontology/TypeAspect> rdf:type owl:NamedIndividual ,
-                                                                     <http://infohub.siemens-energy.com/rds-ontology/Aspect> ;
+                                                                     <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> ;
                                                             rdfs:comment "Use the prefix %"@en ;
                                                             rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
                                                             rdfs:label "Type RDS Aspect"@en ;
@@ -4600,7 +4600,7 @@ owl:Thing rdfs:comment "The class of OWL individuals." ;
 
 ###  http://infohub.siemens-energy.com/rds-ontology/UserDefinedAspect
 <http://infohub.siemens-energy.com/rds-ontology/UserDefinedAspect> rdf:type owl:NamedIndividual ,
-                                                                            <http://infohub.siemens-energy.com/rds-ontology/Aspect> ;
+                                                                            <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> ;
                                                                    rdfs:comment "Use the prefix #"@en ;
                                                                    rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> ;
                                                                    rdfs:label "User defined RDS Aspect"@en ;
@@ -4845,19 +4845,19 @@ owl:versionInfo rdfs:comment "The annotation property that provides version info
 #################################################################
 
 [ rdf:type owl:AllDisjointClasses ;
-  owl:members ( <http://infohub.siemens-energy.com/rds-ontology/Aspect>
-                <http://infohub.siemens-energy.com/rds-ontology/RdsClassification>
-                <http://infohub.siemens-energy.com/rds-ontology/RdsCode>
-                <http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier>
-                <http://infohub.siemens-energy.com/rds-ontology/RdsMapping>
+  owl:members ( <http://infohub.siemens-energy.com/rds-ontology/OneLetterCode>
+                <http://infohub.siemens-energy.com/rds-ontology/ThreeLetterCode>
+                <http://infohub.siemens-energy.com/rds-ontology/TwoLetterCode>
               )
 ] .
 
 
 [ rdf:type owl:AllDisjointClasses ;
-  owl:members ( <http://infohub.siemens-energy.com/rds-ontology/OneLetterCode>
-                <http://infohub.siemens-energy.com/rds-ontology/ThreeLetterCode>
-                <http://infohub.siemens-energy.com/rds-ontology/TwoLetterCode>
+  owl:members ( <http://infohub.siemens-energy.com/rds-ontology/RdsAspect>
+                <http://infohub.siemens-energy.com/rds-ontology/RdsClassification>
+                <http://infohub.siemens-energy.com/rds-ontology/RdsCode>
+                <http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier>
+                <http://infohub.siemens-energy.com/rds-ontology/RdsMapping>
               )
 ] .
 
