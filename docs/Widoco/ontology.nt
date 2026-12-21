@@ -469,7 +469,7 @@ _:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 _:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/RdsCode> .
 _:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect> <http://www.w3.org/2000/01/rdf-schema#range> <http://infohub.siemens-energy.com/rds-ontology/Aspect> .
+<http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect> <http://www.w3.org/2000/01/rdf-schema#range> <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> .
 <http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> .
 <http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect> <http://www.w3.org/2000/01/rdf-schema#label> "has RDS aspect"@en .
 <http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect> <http://www.w3.org/2004/02/skos/core#altLabel> "hasAspect"@en .
@@ -2106,16 +2106,6 @@ _:genid95 <http://www.w3.org/2000/01/rdf-schema#comment> "hasSimpleResult is a d
 <http://infohub.siemens-energy.com/identifiers#ComplexIdentifier> <http://www.w3.org/2000/01/rdf-schema#label> "complex identifier"@en .
 <http://infohub.siemens-energy.com/identifiers#ComplexIdentifier> <http://www.w3.org/2004/02/skos/core#definition> "An identifier composed of multiple structured parts, each contributing to a globally unique identification."@en .
 # 
-# http://infohub.siemens-energy.com/rds-ontology/Aspect
-<http://infohub.siemens-energy.com/rds-ontology/Aspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://infohub.siemens-energy.com/rds-ontology/Aspect> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject> .
-<http://infohub.siemens-energy.com/rds-ontology/Aspect> <http://www.w3.org/2000/01/rdf-schema#comment> "The different viewpoints according to ISO/IEC 81346-1, e.g. \"Functional\", \"Product\", \"Location\", \"Process\"  and \"Type\". More Aspects can be added, according to the needs of the project."@en .
-<http://infohub.siemens-energy.com/rds-ontology/Aspect> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> .
-<http://infohub.siemens-energy.com/rds-ontology/Aspect> <http://www.w3.org/2000/01/rdf-schema#label> "RDS Aspect"@en .
-<http://infohub.siemens-energy.com/rds-ontology/Aspect> <http://www.w3.org/2004/02/skos/core#altLabel> "Aspect"@en .
-<http://infohub.siemens-energy.com/rds-ontology/Aspect> <http://www.w3.org/2004/02/skos/core#definition> "Specified way of viewing an object [SOURCE: ISO 81346-1:2022, 3.3]"@en .
-<http://infohub.siemens-energy.com/rds-ontology/Aspect> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom> <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/Aspect> .
-# 
 # http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject
 <http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/lis14/rdl/Object> .
@@ -2557,6 +2547,16 @@ _:genid150 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_UAC> <http://www.w3.org/2004/02/skos/core#example> "luminaire"@en .
 <http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object_UAC> <http://www.w3.org/2004/02/skos/core#prefLabel> "light fixture"@en .
 # 
+# http://infohub.siemens-energy.com/rds-ontology/RdsAspect
+<http://infohub.siemens-energy.com/rds-ontology/RdsAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://infohub.siemens-energy.com/rds-ontology/RdsAspect> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject> .
+<http://infohub.siemens-energy.com/rds-ontology/RdsAspect> <http://www.w3.org/2000/01/rdf-schema#comment> "The different viewpoints according to ISO/IEC 81346-1, e.g. \"Functional\", \"Product\", \"Location\", \"Process\"  and \"Type\". More Aspects can be added, according to the needs of the project."@en .
+<http://infohub.siemens-energy.com/rds-ontology/RdsAspect> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> .
+<http://infohub.siemens-energy.com/rds-ontology/RdsAspect> <http://www.w3.org/2000/01/rdf-schema#label> "RDS Aspect"@en .
+<http://infohub.siemens-energy.com/rds-ontology/RdsAspect> <http://www.w3.org/2004/02/skos/core#altLabel> "Aspect"@en .
+<http://infohub.siemens-energy.com/rds-ontology/RdsAspect> <http://www.w3.org/2004/02/skos/core#definition> "Specified way of viewing an object [SOURCE: ISO 81346-1:2022, 3.3]"@en .
+<http://infohub.siemens-energy.com/rds-ontology/RdsAspect> <https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom> <http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/Aspect> .
+# 
 # http://infohub.siemens-energy.com/rds-ontology/RdsClassification
 <http://infohub.siemens-energy.com/rds-ontology/RdsClassification> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://infohub.siemens-energy.com/rds-ontology/RdsClassification> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject> .
@@ -2571,7 +2571,7 @@ _:genid150 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <http://infohub.siemens-energy.com/rds-ontology/RdsCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://infohub.siemens-energy.com/rds-ontology/RdsCode> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject> .
 <http://infohub.siemens-energy.com/rds-ontology/RdsCode> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid152 .
-_:genid152 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://infohub.siemens-energy.com/rds-ontology/Aspect> .
+_:genid152 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> .
 _:genid152 <http://www.w3.org/2002/07/owl#onProperty> <http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect> .
 _:genid152 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <http://infohub.siemens-energy.com/rds-ontology/RdsCode> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid153 .
@@ -2594,7 +2594,7 @@ _:genid154 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://infohub.siemens-energy.com/identifiers#ComplexIdentifier> .
 <http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject> .
 <http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid155 .
-_:genid155 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://infohub.siemens-energy.com/rds-ontology/Aspect> .
+_:genid155 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> .
 _:genid155 <http://www.w3.org/2002/07/owl#onProperty> <http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect> .
 _:genid155 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid156 .
@@ -4117,7 +4117,7 @@ _:genid262 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # http://infohub.siemens-energy.com/rds-ontology/FunctionalAspect
 <http://infohub.siemens-energy.com/rds-ontology/FunctionalAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<http://infohub.siemens-energy.com/rds-ontology/FunctionalAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://infohub.siemens-energy.com/rds-ontology/Aspect> .
+<http://infohub.siemens-energy.com/rds-ontology/FunctionalAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> .
 <http://infohub.siemens-energy.com/rds-ontology/FunctionalAspect> <http://www.w3.org/2000/01/rdf-schema#comment> "This functional aspect is closely related to process diagrams which usually do not take the physical world into account."@en .
 <http://infohub.siemens-energy.com/rds-ontology/FunctionalAspect> <http://www.w3.org/2000/01/rdf-schema#comment> "Use the prefix ="@en .
 <http://infohub.siemens-energy.com/rds-ontology/FunctionalAspect> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> .
@@ -4127,7 +4127,7 @@ _:genid262 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # http://infohub.siemens-energy.com/rds-ontology/LocationAspect
 <http://infohub.siemens-energy.com/rds-ontology/LocationAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<http://infohub.siemens-energy.com/rds-ontology/LocationAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://infohub.siemens-energy.com/rds-ontology/Aspect> .
+<http://infohub.siemens-energy.com/rds-ontology/LocationAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> .
 <http://infohub.siemens-energy.com/rds-ontology/LocationAspect> <http://www.w3.org/2000/01/rdf-schema#comment> "Use the prefix +"@en .
 <http://infohub.siemens-energy.com/rds-ontology/LocationAspect> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> .
 <http://infohub.siemens-energy.com/rds-ontology/LocationAspect> <http://www.w3.org/2000/01/rdf-schema#label> "Location RDS Aspect"@en .
@@ -4145,7 +4145,7 @@ _:genid262 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # http://infohub.siemens-energy.com/rds-ontology/ProcessAspect
 <http://infohub.siemens-energy.com/rds-ontology/ProcessAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<http://infohub.siemens-energy.com/rds-ontology/ProcessAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://infohub.siemens-energy.com/rds-ontology/Aspect> .
+<http://infohub.siemens-energy.com/rds-ontology/ProcessAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> .
 <http://infohub.siemens-energy.com/rds-ontology/ProcessAspect> <http://www.w3.org/2000/01/rdf-schema#comment> "Use the prefix $"@en .
 <http://infohub.siemens-energy.com/rds-ontology/ProcessAspect> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> .
 <http://infohub.siemens-energy.com/rds-ontology/ProcessAspect> <http://www.w3.org/2000/01/rdf-schema#label> "Process RDS Aspect"@en .
@@ -4154,7 +4154,7 @@ _:genid262 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # http://infohub.siemens-energy.com/rds-ontology/ProductAspect
 <http://infohub.siemens-energy.com/rds-ontology/ProductAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<http://infohub.siemens-energy.com/rds-ontology/ProductAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://infohub.siemens-energy.com/rds-ontology/Aspect> .
+<http://infohub.siemens-energy.com/rds-ontology/ProductAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> .
 <http://infohub.siemens-energy.com/rds-ontology/ProductAspect> <http://purl.org/dc/terms/description> "The designation of a system and how the system is constructed physically."@en .
 <http://infohub.siemens-energy.com/rds-ontology/ProductAspect> <http://www.w3.org/2000/01/rdf-schema#comment> "The product aspect often have similarities with a bill of material."@en .
 <http://infohub.siemens-energy.com/rds-ontology/ProductAspect> <http://www.w3.org/2000/01/rdf-schema#comment> "Use the prefix -"@en .
@@ -4182,7 +4182,7 @@ _:genid262 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # http://infohub.siemens-energy.com/rds-ontology/TypeAspect
 <http://infohub.siemens-energy.com/rds-ontology/TypeAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<http://infohub.siemens-energy.com/rds-ontology/TypeAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://infohub.siemens-energy.com/rds-ontology/Aspect> .
+<http://infohub.siemens-energy.com/rds-ontology/TypeAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> .
 <http://infohub.siemens-energy.com/rds-ontology/TypeAspect> <http://www.w3.org/2000/01/rdf-schema#comment> "Use the prefix %"@en .
 <http://infohub.siemens-energy.com/rds-ontology/TypeAspect> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> .
 <http://infohub.siemens-energy.com/rds-ontology/TypeAspect> <http://www.w3.org/2000/01/rdf-schema#label> "Type RDS Aspect"@en .
@@ -4191,7 +4191,7 @@ _:genid262 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # http://infohub.siemens-energy.com/rds-ontology/UserDefinedAspect
 <http://infohub.siemens-energy.com/rds-ontology/UserDefinedAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<http://infohub.siemens-energy.com/rds-ontology/UserDefinedAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://infohub.siemens-energy.com/rds-ontology/Aspect> .
+<http://infohub.siemens-energy.com/rds-ontology/UserDefinedAspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> .
 <http://infohub.siemens-energy.com/rds-ontology/UserDefinedAspect> <http://www.w3.org/2000/01/rdf-schema#comment> "Use the prefix #"@en .
 <http://infohub.siemens-energy.com/rds-ontology/UserDefinedAspect> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology> .
 <http://infohub.siemens-energy.com/rds-ontology/UserDefinedAspect> <http://www.w3.org/2000/01/rdf-schema#label> "User defined RDS Aspect"@en .
@@ -4416,33 +4416,33 @@ _:genid262 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # 
 _:genid263 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
-_:genid263 <http://www.w3.org/2002/07/owl#members> _:genid268 .
-_:genid268 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid267 .
-_:genid267 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid266 .
+_:genid263 <http://www.w3.org/2002/07/owl#members> _:genid266 .
 _:genid266 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid265 .
 _:genid265 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid264 .
 _:genid264 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid264 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/RdsMapping> .
+_:genid264 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/TwoLetterCode> .
 _:genid264 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid265 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier> .
+_:genid265 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/ThreeLetterCode> .
 _:genid265 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid266 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/RdsCode> .
+_:genid266 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/OneLetterCode> .
 _:genid266 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid267 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/RdsClassification> .
-_:genid267 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid268 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/Aspect> .
-_:genid268 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 # 
-_:genid269 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
-_:genid269 <http://www.w3.org/2002/07/owl#members> _:genid272 .
+_:genid267 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid267 <http://www.w3.org/2002/07/owl#members> _:genid272 .
 _:genid272 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid271 .
 _:genid271 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid270 .
-_:genid270 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid270 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/TwoLetterCode> .
+_:genid270 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid269 .
+_:genid269 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid268 .
+_:genid268 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid268 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/RdsMapping> .
+_:genid268 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid269 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier> .
+_:genid269 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid270 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/RdsCode> .
 _:genid270 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid271 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/ThreeLetterCode> .
+_:genid271 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/RdsClassification> .
 _:genid271 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid272 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/OneLetterCode> .
+_:genid272 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://infohub.siemens-energy.com/rds-ontology/RdsAspect> .
 _:genid272 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 # 
 _:genid273 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .

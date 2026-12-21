@@ -777,7 +777,7 @@
                 </owl:unionOf>
             </owl:Class>
         </rdfs:domain>
-        <rdfs:range rdf:resource="http://infohub.siemens-energy.com/rds-ontology/Aspect"/>
+        <rdfs:range rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsAspect"/>
         <rdfs:isDefinedBy rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology"/>
         <rdfs:label xml:lang="en">has RDS aspect</rdfs:label>
         <skos:altLabel xml:lang="en">hasAspect</skos:altLabel>
@@ -3026,21 +3026,6 @@
     
 
 
-    <!-- http://infohub.siemens-energy.com/rds-ontology/Aspect -->
-
-
-    <owl:Class rdf:about="http://infohub.siemens-energy.com/rds-ontology/Aspect">
-        <rdfs:subClassOf rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject"/>
-        <rdfs:comment xml:lang="en">The different viewpoints according to ISO/IEC 81346-1, e.g. &quot;Functional&quot;, &quot;Product&quot;, &quot;Location&quot;, &quot;Process&quot;  and &quot;Type&quot;. More Aspects can be added, according to the needs of the project.</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology"/>
-        <rdfs:label xml:lang="en">RDS Aspect</rdfs:label>
-        <skos:altLabel xml:lang="en">Aspect</skos:altLabel>
-        <skos:definition xml:lang="en">Specified way of viewing an object [SOURCE: ISO 81346-1:2022, 3.3]</skos:definition>
-        <AnnotationVocabulary:adaptedFrom rdf:resource="http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/Aspect"/>
-    </owl:Class>
-    
-
-
     <!-- http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject -->
 
 
@@ -3670,6 +3655,21 @@ Partie 2: Classification des objets et codes pour les classes</rdfs:comment>
     
 
 
+    <!-- http://infohub.siemens-energy.com/rds-ontology/RdsAspect -->
+
+
+    <owl:Class rdf:about="http://infohub.siemens-energy.com/rds-ontology/RdsAspect">
+        <rdfs:subClassOf rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject"/>
+        <rdfs:comment xml:lang="en">The different viewpoints according to ISO/IEC 81346-1, e.g. &quot;Functional&quot;, &quot;Product&quot;, &quot;Location&quot;, &quot;Process&quot;  and &quot;Type&quot;. More Aspects can be added, according to the needs of the project.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology"/>
+        <rdfs:label xml:lang="en">RDS Aspect</rdfs:label>
+        <skos:altLabel xml:lang="en">Aspect</skos:altLabel>
+        <skos:definition xml:lang="en">Specified way of viewing an object [SOURCE: ISO 81346-1:2022, 3.3]</skos:definition>
+        <AnnotationVocabulary:adaptedFrom rdf:resource="http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/Aspect"/>
+    </owl:Class>
+    
+
+
     <!-- http://infohub.siemens-energy.com/rds-ontology/RdsClassification -->
 
 
@@ -3694,7 +3694,7 @@ These different classifications are 81346 -2, -10, -12, -14, -20, and also -8, -
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect"/>
-                <owl:someValuesFrom rdf:resource="http://infohub.siemens-energy.com/rds-ontology/Aspect"/>
+                <owl:someValuesFrom rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsAspect"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -3728,7 +3728,7 @@ These different classifications are 81346 -2, -10, -12, -14, -20, and also -8, -
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect"/>
-                <owl:someValuesFrom rdf:resource="http://infohub.siemens-energy.com/rds-ontology/Aspect"/>
+                <owl:someValuesFrom rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsAspect"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -5879,7 +5879,7 @@ These different classifications are 81346 -2, -10, -12, -14, -20, and also -8, -
 
 
     <owl:NamedIndividual rdf:about="http://infohub.siemens-energy.com/rds-ontology/FunctionalAspect">
-        <rdf:type rdf:resource="http://infohub.siemens-energy.com/rds-ontology/Aspect"/>
+        <rdf:type rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsAspect"/>
         <rdfs:comment xml:lang="en">This functional aspect is closely related to process diagrams which usually do not take the physical world into account.</rdfs:comment>
         <rdfs:comment xml:lang="en">Use the prefix =</rdfs:comment>
         <rdfs:isDefinedBy rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology"/>
@@ -5894,7 +5894,7 @@ These different classifications are 81346 -2, -10, -12, -14, -20, and also -8, -
 
 
     <owl:NamedIndividual rdf:about="http://infohub.siemens-energy.com/rds-ontology/LocationAspect">
-        <rdf:type rdf:resource="http://infohub.siemens-energy.com/rds-ontology/Aspect"/>
+        <rdf:type rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsAspect"/>
         <rdfs:comment xml:lang="en">Use the prefix +</rdfs:comment>
         <rdfs:isDefinedBy rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology"/>
         <rdfs:label xml:lang="en">Location RDS Aspect</rdfs:label>
@@ -5922,7 +5922,7 @@ These different classifications are 81346 -2, -10, -12, -14, -20, and also -8, -
 
 
     <owl:NamedIndividual rdf:about="http://infohub.siemens-energy.com/rds-ontology/ProcessAspect">
-        <rdf:type rdf:resource="http://infohub.siemens-energy.com/rds-ontology/Aspect"/>
+        <rdf:type rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsAspect"/>
         <rdfs:comment xml:lang="en">Use the prefix $</rdfs:comment>
         <rdfs:isDefinedBy rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology"/>
         <rdfs:label xml:lang="en">Process RDS Aspect</rdfs:label>
@@ -5936,7 +5936,7 @@ These different classifications are 81346 -2, -10, -12, -14, -20, and also -8, -
 
 
     <owl:NamedIndividual rdf:about="http://infohub.siemens-energy.com/rds-ontology/ProductAspect">
-        <rdf:type rdf:resource="http://infohub.siemens-energy.com/rds-ontology/Aspect"/>
+        <rdf:type rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsAspect"/>
         <terms:description xml:lang="en">The designation of a system and how the system is constructed physically.</terms:description>
         <rdfs:comment xml:lang="en">The product aspect often have similarities with a bill of material.</rdfs:comment>
         <rdfs:comment xml:lang="en">Use the prefix -</rdfs:comment>
@@ -5979,7 +5979,7 @@ These different classifications are 81346 -2, -10, -12, -14, -20, and also -8, -
 
 
     <owl:NamedIndividual rdf:about="http://infohub.siemens-energy.com/rds-ontology/TypeAspect">
-        <rdf:type rdf:resource="http://infohub.siemens-energy.com/rds-ontology/Aspect"/>
+        <rdf:type rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsAspect"/>
         <rdfs:comment xml:lang="en">Use the prefix %</rdfs:comment>
         <rdfs:isDefinedBy rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology"/>
         <rdfs:label xml:lang="en">Type RDS Aspect</rdfs:label>
@@ -5993,7 +5993,7 @@ These different classifications are 81346 -2, -10, -12, -14, -20, and also -8, -
 
 
     <owl:NamedIndividual rdf:about="http://infohub.siemens-energy.com/rds-ontology/UserDefinedAspect">
-        <rdf:type rdf:resource="http://infohub.siemens-energy.com/rds-ontology/Aspect"/>
+        <rdf:type rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsAspect"/>
         <rdfs:comment xml:lang="en">Use the prefix #</rdfs:comment>
         <rdfs:isDefinedBy rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology"/>
         <rdfs:label xml:lang="en">User defined RDS Aspect</rdfs:label>
@@ -6287,19 +6287,19 @@ It also explains how to structure these systems, meaning how to organize technic
     <rdf:Description>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
         <owl:members rdf:parseType="Collection">
-            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/Aspect"/>
-            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/RdsClassification"/>
-            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/RdsCode"/>
-            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier"/>
-            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/RdsMapping"/>
+            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/OneLetterCode"/>
+            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/ThreeLetterCode"/>
+            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/TwoLetterCode"/>
         </owl:members>
     </rdf:Description>
     <rdf:Description>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
         <owl:members rdf:parseType="Collection">
-            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/OneLetterCode"/>
-            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/ThreeLetterCode"/>
-            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/TwoLetterCode"/>
+            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/RdsAspect"/>
+            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/RdsClassification"/>
+            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/RdsCode"/>
+            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier"/>
+            <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/RdsMapping"/>
         </owl:members>
     </rdf:Description>
     <rdf:Description>

@@ -385,7 +385,7 @@
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Aspect"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsAspect"
   } ]
 }, {
   "@id" : "_:genid153",
@@ -412,7 +412,7 @@
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Aspect"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsAspect"
   } ]
 }, {
   "@id" : "_:genid156",
@@ -1689,7 +1689,19 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
-      "@id" : "http://infohub.siemens-energy.com/rds-ontology/Aspect"
+      "@id" : "http://infohub.siemens-energy.com/rds-ontology/OneLetterCode"
+    }, {
+      "@id" : "http://infohub.siemens-energy.com/rds-ontology/ThreeLetterCode"
+    }, {
+      "@id" : "http://infohub.siemens-energy.com/rds-ontology/TwoLetterCode"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid267",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsAspect"
     }, {
       "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsClassification"
     }, {
@@ -1698,18 +1710,6 @@
       "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier"
     }, {
       "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsMapping"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid269",
-  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
-  "http://www.w3.org/2002/07/owl#members" : [ {
-    "@list" : [ {
-      "@id" : "http://infohub.siemens-energy.com/rds-ontology/OneLetterCode"
-    }, {
-      "@id" : "http://infohub.siemens-energy.com/rds-ontology/ThreeLetterCode"
-    }, {
-      "@id" : "http://infohub.siemens-energy.com/rds-ontology/TwoLetterCode"
     } ]
   } ]
 }, {
@@ -2854,34 +2854,6 @@
     "@value" : "Scheme for identifying characteristics of objects and systems, ensuring clear identification of properties in technical documentation."
   } ]
 }, {
-  "@id" : "http://infohub.siemens-energy.com/rds-ontology/Aspect",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The different viewpoints according to ISO/IEC 81346-1, e.g. \"Functional\", \"Product\", \"Location\", \"Process\"  and \"Type\". More Aspects can be added, according to the needs of the project."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "RDS Aspect"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
-    "@language" : "en",
-    "@value" : "Aspect"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#definition" : [ {
-    "@language" : "en",
-    "@value" : "Specified way of viewing an object [SOURCE: ISO 81346-1:2022, 3.3]"
-  } ],
-  "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom" : [ {
-    "@id" : "http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/Aspect"
-  } ]
-}, {
   "@id" : "http://infohub.siemens-energy.com/rds-ontology/ComponentSystem",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
@@ -2909,7 +2881,7 @@
   "@id" : "http://infohub.siemens-energy.com/rds-ontology/FunctionalAspect",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Aspect"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsAspect"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -3008,7 +2980,7 @@
   "@id" : "http://infohub.siemens-energy.com/rds-ontology/LocationAspect",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Aspect"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsAspect"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -3179,7 +3151,7 @@
   "@id" : "http://infohub.siemens-energy.com/rds-ontology/ProcessAspect",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Aspect"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsAspect"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -3208,7 +3180,7 @@
     "@value" : "The designation of a system and how the system is constructed physically."
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Aspect"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsAspect"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -3797,6 +3769,34 @@
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
     "@value" : "light fixture"
+  } ]
+}, {
+  "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsAspect",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The different viewpoints according to ISO/IEC 81346-1, e.g. \"Functional\", \"Product\", \"Location\", \"Process\"  and \"Type\". More Aspects can be added, according to the needs of the project."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "RDS Aspect"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
+    "@language" : "en",
+    "@value" : "Aspect"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "Specified way of viewing an object [SOURCE: ISO 81346-1:2022, 3.3]"
+  } ],
+  "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/adaptedFrom" : [ {
+    "@id" : "http://www.semanticweb.org/SYSENG/ontologies/RDS_Ontology/Aspect"
   } ]
 }, {
   "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsClassification",
@@ -5126,7 +5126,7 @@
   "@id" : "http://infohub.siemens-energy.com/rds-ontology/TypeAspect",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Aspect"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsAspect"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -5151,7 +5151,7 @@
   "@id" : "http://infohub.siemens-energy.com/rds-ontology/UserDefinedAspect",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Aspect"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsAspect"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -5425,7 +5425,7 @@
     "@value" : "has RDS aspect"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Aspect"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsAspect"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsInformationObject"
