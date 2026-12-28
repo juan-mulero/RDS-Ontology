@@ -8,10 +8,10 @@ This repository contains a modular OWL ontology network that formalizes the Refe
 
 | Module | Description | File |
 | --- | --- | --- |
-| RDS Top Ontology | Basic rules shared by all RDS parts (IEC 81346-1): identifiers, codes, aspects, classifications and mappings. | [`ontology/RDS-Top-Ontology/`](ontology/RDS-Top-Ontology/) |
-| IEC 81346-2 Ontology | Classification of objects, spaces (locations) and infrastructure objects, one submodule per scheme. | [`ontology/81346-2/`](ontology/81346-2/) |
-| RDS-TS Ontology | Siemens Energy specification for power transmission systems: Part 1 (infrastructure), Part 2 (objects) and Part 3 (areas). | [`ontology/RDS-TS/`](ontology/RDS-TS/) |
-| RDS Ontology | Imports all modules and IDO into a single ontology. | [`ontology/RDS_Ontology.owl`](ontology/RDS_Ontology.owl) |
+| RDS Top Ontology | Basic rules shared by all RDS parts (IEC 81346-1): identifiers, codes, aspects, classifications and mappings. | [`RDS-Top-Ontology.owl`](ontology/RDS-Top-Ontology/RDS-Top-Ontology.owl) |
+| IEC 81346-2 Ontology | Classification of objects, spaces (locations) and infrastructure objects, one submodule per scheme. | [`RDS-81346-2Ontology.owl`](ontology/81346-2/RDS-81346-2Ontology.owl) |
+| RDS-TS Ontology | Siemens Energy specification for power transmission systems: Part 1 (infrastructure), Part 2 (objects) and Part 3 (areas). | [`RDS-TS-Ontology.owl`](ontology/RDS-TS/RDS-TS-Ontology.owl) |
+| RDS Ontology | Imports all modules and IDO into a single ontology. | [`RDS_Ontology.owl`](ontology/RDS_Ontology.owl) |
 
 ![Ontology network](./docs/Figures/ontology_network.jpg)
 
@@ -39,8 +39,8 @@ The use case in [`evaluation/UseCase/`](evaluation/UseCase/) shows how to instan
 
 ## Documentation
 
-- HTML documentation generated with Widoco: [`docs/Widoco/index-en.html`](docs/Widoco/index-en.html)
-- Entity-by-entity documentation generated with OWLDoc: [`docs/OWLDoc/index.html`](docs/OWLDoc/index.html)
+- HTML documentation generated with Widoco.
+- Entity-by-entity documentation generated with OWLDoc.
 
 ## How to cite
 
