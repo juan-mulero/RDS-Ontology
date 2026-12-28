@@ -194,7 +194,7 @@ rdf:subject rdf:type owl:ObjectProperty .
                                                                                                                               ]
                                                                                                                               [ rdf:type owl:Restriction ;
                                                                                                                                 owl:onProperty rdf:subject ;
-                                                                                                                                owl:allValuesFrom <http://rds.posccaesar.org/ontology/lis14/rdl/Object>
+                                                                                                                                owl:allValuesFrom <http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject>
                                                                                                                               ]
                                                                                                                             ) ;
                                                                                                          rdf:type owl:Class

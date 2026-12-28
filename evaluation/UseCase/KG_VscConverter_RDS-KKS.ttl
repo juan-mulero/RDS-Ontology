@@ -1,0 +1,320 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix ido: <http://rds.posccaesar.org/ontology/lis14/rdl/> .
+@prefix rds: <http://infohub.siemens-energy.com/rds-ontology/> .
+@prefix kks: <http://infohub.siemens-energy.com/kks-ontology/> .
+@prefix equipment: <http://infohub.siemens-energy.com/equipment#> .
+@prefix cdm-id: <http://infohub.siemens-energy.com/identifiers#> .
+@prefix rec-core: <https://w3id.org/rec/core/> .
+@prefix rec-asset: <https://w3id.org/rec/asset/> .
+
+equipment:VscConverterSubmodule_UseCase rdf:type ido:System, equipment:VscConverterSubmodule ;
+	rds:hasRdsTsPart2Identifier rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03 ;
+	kks:hasKksIdentifier kks:KksIdentifier_21BAE01GU001-U01 ;
+	ido:partOf equipment:ConverterTower_UseCase .
+
+rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03 rdf:type rds:RdsTsPart2Identifier ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_GD03 ;
+	rds:hasRdsClassification rds:RdsTs ;
+	ido:partOf rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01 ;
+	rds:isAssociatedTo kks:KksIdentifier_21BAE01GU001-U01 .
+
+rds:ProductAspect rdf:type rds:RdsAspect .
+rds:RdsTs rdf:type rds:RdsClassification .
+
+rds:RdsTsPart2_Product_GD03 rdf:type rds:TwoLetterCode, rds:RdsTsPart2_GD ;
+	rds:hasNumberID "3"^^xsd:integer ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	ido:isAbout rds:TechnicalSystem ;
+	rds:hasRdsClassification rds:RdsTs .
+	
+rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01 rdf:type rds:RdsTsPart2Identifier ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_UA01 ;
+	rds:hasRdsClassification rds:RdsTs ;
+	ido:partOf rds:RdsTsPart2Identifier_Product_TB01_GD01 ;
+	ido:hasPart rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03 ;
+	rds:isAssociatedTo kks:KksIdentifier_21BAE01GZ001 .
+
+rds:RdsTsPart2_Product_UA01 rdf:type rds:TwoLetterCode, rds:RdsTsPart2_UA ;
+	rds:hasNumberID "1"^^xsd:integer ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	ido:isAbout rds:TechnicalSystem ;
+	rds:hasRdsClassification rds:RdsTs .
+
+rds:RdsTsPart2Identifier_Product_TB01_GD01 rdf:type rds:RdsTsPart2Identifier ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_GD01 ;
+	rds:hasRdsClassification rds:RdsTs ;
+	ido:partOf rds:RdsTsPart2Identifier_Product_TB01 ;
+	ido:hasPart rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01 ;
+	rds:isAssociatedTo kks:KksIdentifier_21BAE01GU001 .
+
+rds:RdsTsPart2_Product_GD01 rdf:type rds:TwoLetterCode, rds:RdsTsPart2_GD ;
+	rds:hasNumberID "1"^^xsd:integer ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	ido:isAbout rds:TechnicalSystem ;
+	rds:hasRdsClassification rds:RdsTs .
+
+rds:RdsTsPart2Identifier_Product_TB01 rdf:type rds:RdsTsPart2Identifier ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_TB01 ;
+	rds:hasRdsClassification rds:RdsTs ;
+	ido:hasPart rds:RdsTsPart2Identifier_Product_TB01_GD01 ;
+	rds:isAssociatedTo kks:KksIdentifier_21BAE01 .
+
+rds:RdsTsPart2_Product_TB01 rdf:type rds:TwoLetterCode, rds:RdsTsPart2_TB ;
+	rds:hasNumberID "1"^^xsd:integer ;
+	rds:hasRdsAspect rds:ProductAspect ;
+	ido:isAbout rds:TechnicalSystem ;
+	rds:hasRdsClassification rds:RdsTs .
+
+rds:TechnicalSystem rdf:type ido:System ;
+	ido:representedIn rds:RdsTsPart2_Product_GD03, rds:RdsTsPart2_Product_UA01, rds:RdsTsPart2_Product_GD01, rds:RdsTsPart2_Product_TB01 .
+
+kks:KksIdentifier_21BAE01GU001-U01 rdf:type kks:KksIdentifier ;
+	kks:hasKksComponentCode kks:KksComponent_-U01 ;
+	ido:partOf kks:KksIdentifier_21BAE01GU001;
+	rds:isAssociatedTo rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03 .
+
+kks:KksIdentifier_21BAE01GZ001 rdf:type kks:KksIdentifier ;
+	kks:hasKksEquipmentCode kks:KksEquipment_GZ001 ;
+	ido:partOf kks:KksIdentifier_21BAE01;
+	rds:isAssociatedTo rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01 .
+
+kks:KksIdentifier_21BAE01GU001 rdf:type kks:KksIdentifier ;
+	kks:hasKksEquipmentCode kks:KksEquipment_GU001 ;
+	ido:partOf kks:KksIdentifier_21BAE01;
+	ido:hasPart kks:KksIdentifier_21BAE01GU001-U01 ;
+	rds:isAssociatedTo rds:RdsTsPart2Identifier_Product_TB01_GD01 .
+
+kks:KksIdentifier_21BAE01 rdf:type kks:KksIdentifier ;
+	kks:hasKksEquipmentCode kks:KksFunction_BAE01 ;
+	ido:hasPart kks:KksIdentifier_21BAE01GU001 ;
+	ido:hasPart kks:KksIdentifier_21BAE01GZ001 ;
+	rds:isAssociatedTo rds:RdsTsPart2Identifier_Product_TB01 .
+	
+kks:KksIdentifier rdf:type owl:Class ;
+	rdfs:subClassOf cdm-id:ComplexIdentifier, kks:KksInformationObject ;
+	rdfs:label "KKS Identifier"@en ;
+	skos:altLabel "Kraftwerk-Kennzeichensystem Identifier"@en ;
+	skos:definition "A complete KKS identifier composed of function, equipment, and component code parts used to uniquely identify power plant items."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> .
+
+kks:KksInformationObject rdf:type owl:Class ;
+	rdfs:subClassOf ido:InformationObject ;
+	rdfs:label "KKS Information Object"@en ;
+	skos:altLabel "Kraftwerk-Kennzeichensystem Information Object"@en ;
+	skos:definition "A KksInformationObject is an information object that captures information related to KKS System"@en ;
+	skos:altLabel "OtcInformationObject"@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/otc-ontology/OtcTopOntology> .
+		
+kks:KksComponent_-U01 rdf:type kks:KksComponent_-U ;
+	kks:hasNumberID "01" .
+
+kks:KksComponent_-U rdf:type owl:Class ;
+	rdfs:label "-U";
+	rdfs:comment "Modulators, convertors from electrical to other electrical variables"@en ;
+	rdfs:comment "Modulatoren, Umsetzer von el ektrischen in andere elektrische Größen"@de ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subClassOf kks:KksComponent_- .
+
+kks:KksComponent_- rdf:type owl:Class ;
+	rdfs:label "-";
+	rdfs:comment "Electrical components"@en ;
+	rdfs:comment "Elektrotechnische Betriebsmittel"@de ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subClassOf kks:KksComponentCode .
+
+kks:KksComponentCode rdf:type owl:Class ;
+	rdfs:label "KKS component code";
+	skos:definition "The component-level segment of a KKS code identifying a specific component within equipment."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subClassOf kks:KksCodePart .
+
+kks:KksCodePart rdf:type owl:Class ;
+	rdfs:label "KKS code part";
+	skos:definition "A component of a KKS (Kraftwerk-Kennzeichensystem) identifier representing one segment of the hierarchical plant classification code."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subClassOf kks:KksInformationObject .
+
+kks:KksEquipment_GZ001 rdf:type kks:KksEquipment_GZ ;
+	kks:hasNumberID "001" .
+
+kks:KksEquipment_GZ rdf:type owl:Class ;
+	rdfs:label "GZ";
+	rdfs:comment "Hangers, supports and racks for electrical and instrumentation and control equipment"@en ;
+	rdfs:comment "Halterungen, Trageeinrichtungen und Gerüste für elektro- und leittechnische Einrichtungen"@de ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subClassOf kks:KksEquipment_G .
+
+kks:KksEquipment_G rdf:type owl:Class ;
+	rdfs:label "G";
+	rdfs:comment "Electrical equipment"@en ;
+	rdfs:comment "Elektrotechnische Einrichtungen"@de ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subClassOf kks:KksEquipmentCode .
+
+kks:KksEquipmentCode rdf:type owl:Class ;
+	rdfs:label "KKS equipment code";
+	rdfs:comment "The equipment-level segment of a KKS code identifying specific equipment within a functional group."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subClassOf kks:KksCodePart .
+
+kks:KksEquipment_GU001 rdf:type kks:KksEquipment_GU ;
+	kks:hasNumberID "001" .
+
+kks:KksEquipment_GU rdf:type owl:Class ;
+	rdfs:label "GU";
+	rdfs:comment "Converter equipment"@en ;
+	rdfs:comment "Umformereinrichtungen"@de ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subClassOf kks:KksEquipment_G .
+
+kks:KksFunction_BAE01 rdf:type kks:KksFunction_BAE ;
+	kks:hasNumberID "001" .
+
+kks:KksFunction_BAE rdf:type owl:Class ;
+	rdfs:label "BAE";
+	rdfs:comment "Converter"@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subClassOf kks:KksFunction_BA .
+
+kks:KksFunction_BA rdf:type owl:Class ;
+	rdfs:label "BA";
+	rdfs:comment "Power transmission"@en ;
+	rdfs:comment "Energieableitung"@de ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subClassOf kks:KksFunction_B .
+
+kks:KksFunction_B rdf:type owl:Class ;
+	rdfs:label "B";
+	rdfs:comment "Power transmission and auxiliary power supply"@en ;
+	rdfs:comment "Energieableitung und Eigenbedarfsversorgung"@de ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subClassOf kks:KksFunctionCode .
+
+kks:KksFunctionCode rdf:type owl:Class ;
+	rdfs:label "KKS function code";
+	rdfs:comment "The function-level segment of a KKS code identifying the primary technical function of a plant item."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subClassOf kks:KksCodePart .
+
+kks:hasKksIdentifier rdf:type owl:ObjectProperty ;
+	rdfs:label "has KKS identifier"@en ;
+	skos:definition "A relation that links an object to its KKS identifier."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subPropertyOf cdm-id:hasComplexIdentifier, kks:hasKksInformationObject ;
+	rdfs:domain ido:Object ;
+	rdfs:range kks:KksIdentifier .
+
+kks:hasKksInformationObject rdf:type owl:ObjectProperty ;
+	rdfs:label "has KKS Information Object"@en ;
+	skos:definition "Relates an object with a KKS Information Object entity."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subPropertyOf ido:representedIn ;
+	rdfs:domain ido:Object ;
+	rdfs:range kks:KksInformationObject .
+
+kks:hasKksCodePart rdf:type owl:ObjectProperty ;
+	rdfs:label "has KKS code part"@en ;
+	skos:definition "A component of a KKS (Kraftwerk-Kennzeichensystem) identifier representing one segment of the hierarchical plant classification code."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subPropertyOf kks:hasKksInformationObject ;
+	rdfs:domain kks:KksIdentifier ;
+	rdfs:range kks:KksCodePart .
+
+kks:hasKksComponentCode rdf:type owl:ObjectProperty ;
+	rdfs:label "has KKS component code"@en ;
+	skos:definition "A relation that links a KKS identifier to its component-level code part."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subPropertyOf kks:hasKksCodePart ;
+	rdfs:domain kks:KksIdentifier ;
+	rdfs:range kks:KksComponentCode .
+
+kks:hasKksEquipmentCode rdf:type owl:ObjectProperty ;
+	rdfs:label "has KKS equipment code"@en ;
+	skos:definition "A relation that links a KKS identifier to its equipment-level code part."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subPropertyOf kks:hasKksCodePart ;
+	rdfs:domain kks:KksIdentifier ;
+	rdfs:range kks:KksEquipmentCode .
+
+kks:hasKksFunctionCode rdf:type owl:ObjectProperty ;
+	rdfs:label "has KKS function code"@en ;
+	skos:definition "A relation that links a KKS identifier to its function-level code part."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:subPropertyOf kks:hasKksCodePart ;
+	rdfs:domain kks:KksIdentifier ;
+	rdfs:range kks:KksFunctionCode .
+
+kks:hasNumberID rdf:type owl:DatatypeProperty ;
+	rdfs:label "has number ID"@en ;
+	skos:definition "Specifies the numerical identifier used in the KKS code to distinguish objects within the same system."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:domain kks:KksCodePart ;
+	rdfs:range rdfs:Literal .
+
+kks:hasPlantID rdf:type owl:DatatypeProperty ;
+	rdfs:label "has plant ID"@en ;
+	skos:definition "Specifies the identifier assigned to a plant or plant unit."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:domain kks:KksCodePart ;
+	rdfs:range rdfs:Literal .
+
+kks:hasSystemPrefix rdf:type owl:DatatypeProperty ;
+	rdfs:label "has system prefix"@en ;
+	skos:definition "Specifies the prefix that distinguishes repeated functional configurations within the same plant."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
+	rdfs:domain kks:KksCodePart ;
+	rdfs:range rdfs:Literal .
+
+equipment:ConverterTower_UseCase rdf:type ido:System, equipment:ConverterTower ;
+	rds:hasRdsTsPart2Identifier rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01 ;
+	kks:hasKksIdentifier kks:KksIdentifier_21BAE01GZ001 ;
+	ido:partOf equipment:ConverterPositiveArm_UseCase ;
+	ido:hasPart equipment:VscConverterSubmodule_UseCase .
+
+equipment:ConverterPositiveArm_UseCase rdf:type ido:System, equipment:ConverterPositiveArm ;
+	rds:hasRdsTsPart2Identifier rds:RdsTsPart2Identifier_Product_TB01_GD01 ;
+	kks:hasKksIdentifier kks:KksIdentifier_21BAE01GU001 ;
+	ido:partOf equipment:ConverterAc-Dc_UseCase ;
+	ido:hasPart equipment:ConverterTower_UseCase .
+
+equipment:ConverterAc-Dc_UseCase rdf:type ido:System, equipment:ConverterAc-Dc ;
+	rds:hasRdsTsPart2Identifier rds:RdsTsPart2Identifier_Product_TB01 ;
+	kks:hasKksIdentifier kks:KksIdentifier_21BAE01 ;
+	ido:hasPart equipment:ConverterPositiveArm_UseCase .
+
+rec-core:Asset rdf:type owl:Class ;
+	rdfs:subClassOf ido:PhysicalObject ;
+	rdfs:label "Asset"@en ;
+	rdfs:comment "Something which is placed inside of a building, but is not an integral part of that building's structure; e.g., furniture, equipment, systems, etc."@en .
+
+rec-asset:Equipment rdf:type owl:Class ;
+	rdfs:subClassOf rec-core:Asset ;
+	rdfs:label "Equipment"@en ;
+	rdfs:comment "Equipment that is permanently or semi-permanently mounted or installed in a building, e.g., HVAC systems, electrical systems, elevators, CC-TV-systems, etc."@en .
+
+equipment:VscConverterSubmodule rdf:type owl:Class ;
+	rdfs:subClassOf rec-asset:Equipment .
+
+equipment:ConverterTower rdf:type owl:Class ;
+	rdfs:subClassOf rec-asset:Equipment .
+
+equipment:ConverterPositiveArm rdf:type owl:Class ;
+	rdfs:subClassOf rec-asset:Equipment .
+
+equipment:ConverterAc-Dc rdf:type owl:Class ;
+	rdfs:subClassOf rec-asset:Equipment .
+
+rds:hasRdsAspect rdf:type owl:ObjectProperty .
+rds:isAssociatedTo rdf:type owl:ObjectProperty .
+rds:hasRdsClassification rdf:type owl:ObjectProperty .
+rds:hasRdsTsPart2Code rdf:type owl:ObjectProperty .
+rds:hasRdsTsPart2Identifier rdf:type owl:ObjectProperty .
+rds:hasNumberID rdf:type owl:DatatypeProperty .

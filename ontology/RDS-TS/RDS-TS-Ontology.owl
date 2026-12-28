@@ -37,7 +37,11 @@
 ###  http://infohub.siemens-energy.com/rds-ontology/hasRdsTsCode
 rds-ontology:hasRdsTsCode rdf:type owl:ObjectProperty ;
                           rdfs:subPropertyOf rds-ontology:hasRdsCode ;
-                          rdfs:domain ido:Object ;
+                          rdfs:domain [ rdf:type owl:Class ;
+                                        owl:unionOf ( rds-ontology:RdsTsIdentifier
+                                                      ido:Object
+                                                    )
+                                      ] ;
                           rdfs:range rds-ontology:RdsTsCode ;
                           rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsOntology> ;
                           rdfs:label "has RDS-TS code"@en ;

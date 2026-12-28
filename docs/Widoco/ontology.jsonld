@@ -19,26 +19,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid100",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObject"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#object"
-  } ]
-}, {
   "@id" : "_:genid101",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "_:genid105"
-    }, {
-      "@id" : "_:genid103"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid103",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject"
@@ -47,7 +28,35 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject"
   } ]
 }, {
-  "@id" : "_:genid105",
+  "@id" : "_:genid103",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObject"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#object"
+  } ]
+}, {
+  "@id" : "_:genid104",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "_:genid108"
+    }, {
+      "@id" : "_:genid106"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid106",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject"
+  } ]
+}, {
+  "@id" : "_:genid108",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1"
@@ -56,17 +65,17 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#object"
   } ]
 }, {
-  "@id" : "_:genid106",
+  "@id" : "_:genid109",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid110"
+      "@id" : "_:genid113"
     }, {
-      "@id" : "_:genid108"
+      "@id" : "_:genid111"
     } ]
   } ]
 }, {
-  "@id" : "_:genid108",
+  "@id" : "_:genid111",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Location"
@@ -75,7 +84,7 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject"
   } ]
 }, {
-  "@id" : "_:genid110",
+  "@id" : "_:genid113",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location"
@@ -84,17 +93,17 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#object"
   } ]
 }, {
-  "@id" : "_:genid111",
+  "@id" : "_:genid114",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid115"
+      "@id" : "_:genid118"
     }, {
-      "@id" : "_:genid113"
+      "@id" : "_:genid116"
     } ]
   } ]
 }, {
-  "@id" : "_:genid113",
+  "@id" : "_:genid116",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Location"
@@ -103,7 +112,7 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject"
   } ]
 }, {
-  "@id" : "_:genid115",
+  "@id" : "_:genid118",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart3"
@@ -112,17 +121,17 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#object"
   } ]
 }, {
-  "@id" : "_:genid116",
+  "@id" : "_:genid119",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid120"
+      "@id" : "_:genid123"
     }, {
-      "@id" : "_:genid118"
+      "@id" : "_:genid121"
     } ]
   } ]
 }, {
-  "@id" : "_:genid118",
+  "@id" : "_:genid121",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Object"
@@ -131,7 +140,7 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject"
   } ]
 }, {
-  "@id" : "_:genid120",
+  "@id" : "_:genid123",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object"
@@ -140,17 +149,17 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#object"
   } ]
 }, {
-  "@id" : "_:genid121",
+  "@id" : "_:genid124",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid125"
+      "@id" : "_:genid128"
     }, {
-      "@id" : "_:genid123"
+      "@id" : "_:genid126"
     } ]
   } ]
 }, {
-  "@id" : "_:genid123",
+  "@id" : "_:genid126",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Object"
@@ -159,7 +168,7 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject"
   } ]
 }, {
-  "@id" : "_:genid125",
+  "@id" : "_:genid128",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2"
@@ -168,40 +177,13 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#object"
   } ]
 }, {
-  "@id" : "_:genid126",
+  "@id" : "_:genid129",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/PrimeSystem"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/isAbout"
-  } ]
-}, {
-  "@id" : "_:genid127",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Code"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Code"
-  } ]
-}, {
-  "@id" : "_:genid128",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Identifier"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPart"
-  } ]
-}, {
-  "@id" : "_:genid129",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Identifier"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/partOf"
   } ]
 }, {
   "@id" : "_:genid13",
@@ -217,18 +199,45 @@
   "@id" : "_:genid130",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Object"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Code"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "_:genid131"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Code"
   } ]
 }, {
   "@id" : "_:genid131",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Identifier"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPart"
+  } ]
+}, {
+  "@id" : "_:genid132",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Identifier"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/partOf"
+  } ]
+}, {
+  "@id" : "_:genid133",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Object"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "_:genid134"
+  } ]
+}, {
+  "@id" : "_:genid134",
   "http://www.w3.org/2002/07/owl#inverseOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2Identifier"
   } ]
 }, {
-  "@id" : "_:genid132",
+  "@id" : "_:genid135",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObject"
@@ -237,7 +246,7 @@
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectCode"
   } ]
 }, {
-  "@id" : "_:genid133",
+  "@id" : "_:genid136",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObjectIdentifier"
@@ -246,7 +255,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPart"
   } ]
 }, {
-  "@id" : "_:genid134",
+  "@id" : "_:genid137",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2InfrastructureObjectIdentifier"
@@ -255,21 +264,21 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/partOf"
   } ]
 }, {
-  "@id" : "_:genid135",
+  "@id" : "_:genid138",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "_:genid136"
+    "@id" : "_:genid139"
   } ]
 }, {
-  "@id" : "_:genid136",
+  "@id" : "_:genid139",
   "http://www.w3.org/2002/07/owl#inverseOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2InfrastructureObjectIdentifier"
   } ]
 }, {
-  "@id" : "_:genid137",
+  "@id" : "_:genid140",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Location"
@@ -278,7 +287,7 @@
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationCode"
   } ]
 }, {
-  "@id" : "_:genid138",
+  "@id" : "_:genid141",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2LocationIdentifier"
@@ -287,7 +296,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPart"
   } ]
 }, {
-  "@id" : "_:genid139",
+  "@id" : "_:genid142",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2LocationIdentifier"
@@ -296,31 +305,31 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/partOf"
   } ]
 }, {
-  "@id" : "_:genid140",
+  "@id" : "_:genid143",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Location"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "_:genid141"
+    "@id" : "_:genid144"
   } ]
 }, {
-  "@id" : "_:genid141",
+  "@id" : "_:genid144",
   "http://www.w3.org/2002/07/owl#inverseOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2LocationIdentifier"
   } ]
 }, {
-  "@id" : "_:genid142",
+  "@id" : "_:genid145",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid146"
+      "@id" : "_:genid149"
     }, {
-      "@id" : "_:genid144"
+      "@id" : "_:genid147"
     } ]
   } ]
 }, {
-  "@id" : "_:genid144",
+  "@id" : "_:genid147",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Object"
@@ -329,7 +338,7 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject"
   } ]
 }, {
-  "@id" : "_:genid146",
+  "@id" : "_:genid149",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Code"
@@ -338,7 +347,7 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#object"
   } ]
 }, {
-  "@id" : "_:genid147",
+  "@id" : "_:genid150",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Object"
@@ -347,7 +356,7 @@
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectCode"
   } ]
 }, {
-  "@id" : "_:genid148",
+  "@id" : "_:genid151",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2ObjectIdentifier"
@@ -356,7 +365,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPart"
   } ]
 }, {
-  "@id" : "_:genid149",
+  "@id" : "_:genid152",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2ObjectIdentifier"
@@ -365,45 +374,18 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/partOf"
   } ]
 }, {
-  "@id" : "_:genid150",
+  "@id" : "_:genid153",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Object"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "_:genid151"
-  } ]
-}, {
-  "@id" : "_:genid151",
-  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectIdentifier"
-  } ]
-}, {
-  "@id" : "_:genid152",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsAspect"
-  } ]
-}, {
-  "@id" : "_:genid153",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsClassification"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsClassification"
+    "@id" : "_:genid154"
   } ]
 }, {
   "@id" : "_:genid154",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasNumberID"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#integer"
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRds81346-2ObjectIdentifier"
   } ]
 }, {
   "@id" : "_:genid155",
@@ -427,28 +409,28 @@
   "@id" : "_:genid157",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsCode"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasNumberID"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsCode"
+    "@id" : "http://www.w3.org/2001/XMLSchema#integer"
   } ]
 }, {
   "@id" : "_:genid158",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/isAssociatedTo"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsAspect"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsAspect"
   } ]
 }, {
   "@id" : "_:genid159",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPart"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsClassification"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier"
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsClassification"
   } ]
 }, {
   "@id" : "_:genid16",
@@ -464,37 +446,64 @@
   "@id" : "_:genid160",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsCode"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsCode"
+  } ]
+}, {
+  "@id" : "_:genid161",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/isAssociatedTo"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier"
+  } ]
+}, {
+  "@id" : "_:genid162",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPart"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier"
+  } ]
+}, {
+  "@id" : "_:genid163",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/partOf"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier"
   } ]
 }, {
-  "@id" : "_:genid161",
+  "@id" : "_:genid164",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "_:genid162"
+    "@id" : "_:genid165"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
   } ]
 }, {
-  "@id" : "_:genid162",
+  "@id" : "_:genid165",
   "http://www.w3.org/2002/07/owl#inverseOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsIdentifier"
   } ]
 }, {
-  "@id" : "_:genid163",
+  "@id" : "_:genid166",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid167"
+      "@id" : "_:genid170"
     }, {
-      "@id" : "_:genid165"
+      "@id" : "_:genid168"
     } ]
   } ]
 }, {
-  "@id" : "_:genid165",
+  "@id" : "_:genid168",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
@@ -503,7 +512,7 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject"
   } ]
 }, {
-  "@id" : "_:genid167",
+  "@id" : "_:genid170",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsCode"
@@ -512,7 +521,7 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#object"
   } ]
 }, {
-  "@id" : "_:genid168",
+  "@id" : "_:genid171",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsCode"
@@ -521,7 +530,7 @@
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsCode"
   } ]
 }, {
-  "@id" : "_:genid169",
+  "@id" : "_:genid172",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsIdentifier"
@@ -530,7 +539,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPart"
   } ]
 }, {
-  "@id" : "_:genid170",
+  "@id" : "_:genid173",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsIdentifier"
@@ -539,31 +548,31 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/partOf"
   } ]
 }, {
-  "@id" : "_:genid171",
+  "@id" : "_:genid174",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Object"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "_:genid172"
+    "@id" : "_:genid175"
   } ]
 }, {
-  "@id" : "_:genid172",
+  "@id" : "_:genid175",
   "http://www.w3.org/2002/07/owl#inverseOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsTsIdentifier"
   } ]
 }, {
-  "@id" : "_:genid173",
+  "@id" : "_:genid176",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid177"
+      "@id" : "_:genid180"
     }, {
-      "@id" : "_:genid175"
+      "@id" : "_:genid178"
     } ]
   } ]
 }, {
-  "@id" : "_:genid175",
+  "@id" : "_:genid178",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Object"
@@ -572,7 +581,7 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject"
   } ]
 }, {
-  "@id" : "_:genid177",
+  "@id" : "_:genid180",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsCode"
@@ -581,7 +590,7 @@
     "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#object"
   } ]
 }, {
-  "@id" : "_:genid178",
+  "@id" : "_:genid181",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1"
@@ -590,7 +599,7 @@
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsCode"
   } ]
 }, {
-  "@id" : "_:genid179",
+  "@id" : "_:genid182",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Identifier"
@@ -599,7 +608,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPart"
   } ]
 }, {
-  "@id" : "_:genid180",
+  "@id" : "_:genid183",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Identifier"
@@ -608,21 +617,21 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/partOf"
   } ]
 }, {
-  "@id" : "_:genid181",
+  "@id" : "_:genid184",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "_:genid182"
+    "@id" : "_:genid185"
   } ]
 }, {
-  "@id" : "_:genid182",
+  "@id" : "_:genid185",
   "http://www.w3.org/2002/07/owl#inverseOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsTsPart1Identifier"
   } ]
 }, {
-  "@id" : "_:genid183",
+  "@id" : "_:genid186",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2"
@@ -631,7 +640,7 @@
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsCode"
   } ]
 }, {
-  "@id" : "_:genid184",
+  "@id" : "_:genid187",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2Identifier"
@@ -640,7 +649,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPart"
   } ]
 }, {
-  "@id" : "_:genid185",
+  "@id" : "_:genid188",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2Identifier"
@@ -649,21 +658,31 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/partOf"
   } ]
 }, {
-  "@id" : "_:genid186",
+  "@id" : "_:genid189",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Object"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "_:genid187"
+    "@id" : "_:genid190"
   } ]
 }, {
-  "@id" : "_:genid187",
+  "@id" : "_:genid19",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsIdentifier"
+    }, {
+      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Object"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid190",
   "http://www.w3.org/2002/07/owl#inverseOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsTsPart2Identifier"
   } ]
 }, {
-  "@id" : "_:genid188",
+  "@id" : "_:genid191",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart3"
@@ -672,7 +691,7 @@
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsCode"
   } ]
 }, {
-  "@id" : "_:genid189",
+  "@id" : "_:genid192",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart3Identifier"
@@ -681,17 +700,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPart"
   } ]
 }, {
-  "@id" : "_:genid19",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#unionOf" : [ {
-    "@list" : [ {
-      "@id" : "http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject"
-    }, {
-      "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Identifier"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid190",
+  "@id" : "_:genid193",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart3Identifier"
@@ -700,21 +709,21 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/partOf"
   } ]
 }, {
-  "@id" : "_:genid191",
+  "@id" : "_:genid194",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Location"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "_:genid192"
+    "@id" : "_:genid195"
   } ]
 }, {
-  "@id" : "_:genid192",
+  "@id" : "_:genid195",
   "http://www.w3.org/2002/07/owl#inverseOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsTsPart3Identifier"
   } ]
 }, {
-  "@id" : "_:genid193",
+  "@id" : "_:genid196",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/ComponentSystem"
@@ -723,7 +732,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/isAbout"
   } ]
 }, {
-  "@id" : "_:genid194",
+  "@id" : "_:genid197",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/TechnicalSystem"
@@ -732,7 +741,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/isAbout"
   } ]
 }, {
-  "@id" : "_:genid195",
+  "@id" : "_:genid198",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipant"
@@ -741,7 +750,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject"
   } ]
 }, {
-  "@id" : "_:genid196",
+  "@id" : "_:genid199",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "ISO 15926-2:2003, 4.7.17 states, \"... activities are considered to be space-time extensions in which other individuals and events participate.\""
@@ -756,7 +765,7 @@
     "@value" : "ISO 15926-2:2003 'activity'"
   } ]
 }, {
-  "@id" : "_:genid197",
+  "@id" : "_:genid200",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/profileOfQuality"
@@ -765,7 +774,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Quality"
   } ]
 }, {
-  "@id" : "_:genid198",
+  "@id" : "_:genid201",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000144 is 'process profile'."
@@ -780,7 +789,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000144"
   } ]
 }, {
-  "@id" : "_:genid199",
+  "@id" : "_:genid202",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "MF_0000043 is 'capability'."
@@ -795,7 +804,7 @@
     "@id" : "http://purl.obolibrary.org/obo/MF_0000043"
   } ]
 }, {
-  "@id" : "_:genid200",
+  "@id" : "_:genid203",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "NCIT_C74979 is 'capability'."
@@ -810,7 +819,7 @@
     "@id" : "http://purl.obolibrary.org/obo/NCIT_C74979"
   } ]
 }, {
-  "@id" : "_:genid201",
+  "@id" : "_:genid204",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "SIO_000112 is 'capability'."
@@ -825,7 +834,7 @@
     "@id" : "http://purl.obolibrary.org/obo/SIO_000112"
   } ]
 }, {
-  "@id" : "_:genid202",
+  "@id" : "_:genid205",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality"
@@ -834,7 +843,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/MaterialCompositionQuality"
   } ]
 }, {
-  "@id" : "_:genid203",
+  "@id" : "_:genid206",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000020 is 'specifically dependent continuant'."
@@ -849,7 +858,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000020"
   } ]
 }, {
-  "@id" : "_:genid204",
+  "@id" : "_:genid207",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000016 is 'disposition'."
@@ -864,7 +873,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000016"
   } ]
 }, {
-  "@id" : "_:genid205",
+  "@id" : "_:genid208",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/InstantRegion"
@@ -873,7 +882,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalExtent"
   } ]
 }, {
-  "@id" : "_:genid206",
+  "@id" : "_:genid209",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000035 is 'process boundary'."
@@ -888,7 +897,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000035"
   } ]
 }, {
-  "@id" : "_:genid207",
+  "@id" : "_:genid210",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
     "@id" : "http://www.w3.org/2000/01/rdf-schema#seeAlso"
@@ -903,7 +912,7 @@
     "@value" : "BFO_0000024 is 'fiat object part'. This is at least very close in meaning to 'feature' as defined in in ISO 15926."
   } ]
 }, {
-  "@id" : "_:genid208",
+  "@id" : "_:genid211",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000034 is 'function'."
@@ -918,7 +927,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000034"
   } ]
 }, {
-  "@id" : "_:genid209",
+  "@id" : "_:genid212",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction"
@@ -927,7 +936,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Function"
   } ]
 }, {
-  "@id" : "_:genid210",
+  "@id" : "_:genid213",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "ISO 15926-2:2003, p. 110, states, \"A functional_physical_object is a physical_object that has functional, rather than material, continuity as its basis for identity. Adjacent temporal parts of a functional_physical_object need not have common matter or energy, provided the matter or energy of each temporal part fulfils the same function.\""
@@ -942,7 +951,7 @@
     "@value" : "ISO 15926-2:2003 'functional_physical_object'"
   } ]
 }, {
-  "@id" : "_:genid211",
+  "@id" : "_:genid214",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "ISO 15926-2:2003, p. 122: \"A class_of_inanimate_physical_object is a class_of_arranged\\-_individual whose members are not living.\""
@@ -957,7 +966,7 @@
     "@value" : "ISO 15926-2:2003 'class_of_inanimate_physical_object'"
   } ]
 }, {
-  "@id" : "_:genid212",
+  "@id" : "_:genid215",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000031 is 'generically dependent continuant'."
@@ -972,7 +981,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000031"
   } ]
 }, {
-  "@id" : "_:genid213",
+  "@id" : "_:genid216",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "IAO_0000030 is 'information content entity', a subclass of BFO_0000031 'generically dependent continuant' defined in the Information Artifact Ontology."
@@ -987,7 +996,7 @@
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000030"
   } ]
 }, {
-  "@id" : "_:genid214",
+  "@id" : "_:genid217",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "'instant' is defined in OWL Time as \"A temporal entity with zero extent or duration\"."
@@ -1002,7 +1011,7 @@
     "@id" : "http://www.w3.org/2006/time#Instant"
   } ]
 }, {
-  "@id" : "_:genid215",
+  "@id" : "_:genid218",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "obo:BFO_0000148 is 'zero-dimensional temporal region'"
@@ -1017,7 +1026,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000148"
   } ]
 }, {
-  "@id" : "_:genid216",
+  "@id" : "_:genid219",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000202 is 'temporal interval'."
@@ -1032,7 +1041,17 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000202"
   } ]
 }, {
-  "@id" : "_:genid217",
+  "@id" : "_:genid22",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject"
+    }, {
+      "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Identifier"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid220",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "'interval' is defined in OWL Time as \"A temporal entity with an extent or duration\"."
@@ -1047,7 +1066,7 @@
     "@id" : "http://www.w3.org/2006/time#Interval"
   } ]
 }, {
-  "@id" : "_:genid218",
+  "@id" : "_:genid221",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000038 is 'one-dimensional temporal region' in BFO-ISO."
@@ -1062,7 +1081,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000038"
   } ]
 }, {
-  "@id" : "_:genid219",
+  "@id" : "_:genid222",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000004 is 'independent continuant'."
@@ -1080,17 +1099,7 @@
     "@value" : "In IDO, ’information object’ is represented as a subclass of ’object’. According to the BFO literature, and applied in the Information Artifact Ontology and other BFO compliant ontologies, information artifacts are (multiply) dependent objects. a /sibling/ class to ’independent continuant’ rather than a subclass, as used in IDO."
   } ]
 }, {
-  "@id" : "_:genid22",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#unionOf" : [ {
-    "@list" : [ {
-      "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2Identifier"
-    }, {
-      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Object"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid220",
+  "@id" : "_:genid223",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "From the DOLCE description of 'endurant': \"The main characteristic of endurants is that all of them are independent essential wholes. ...\""
@@ -1105,7 +1114,7 @@
     "@id" : "http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#endurant"
   } ]
 }, {
-  "@id" : "_:genid221",
+  "@id" : "_:genid224",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Organization is a class in the IOF Core ontology."
@@ -1120,7 +1129,7 @@
     "@id" : "https://spec.industrialontologies.org/ontology/core/Core/Organization"
   } ]
 }, {
-  "@id" : "_:genid222",
+  "@id" : "_:genid225",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality"
@@ -1129,7 +1138,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/PhaseQuality"
   } ]
 }, {
-  "@id" : "_:genid223",
+  "@id" : "_:genid226",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
     "@id" : "http://www.w3.org/2000/01/rdf-schema#seeAlso"
@@ -1144,7 +1153,7 @@
     "@value" : "BFO_0000040 is 'material entity'."
   } ]
 }, {
-  "@id" : "_:genid224",
+  "@id" : "_:genid227",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "IDO asserts that 'physical object' and 'activity' are disjunct classes. In contrast to this, and according to a 4D approach, ISO 15926-2:2003, p. 26, states that \"physical_object and activity are not mutually exclusive. A possible_individual can be both\"."
@@ -1159,7 +1168,7 @@
     "@value" : "ISO 15926-2:2003 'physical_object'"
   } ]
 }, {
-  "@id" : "_:genid225",
+  "@id" : "_:genid228",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "PATO_0001018 is 'physical quality', defined in the Information Artifact Ontology as \"A quality of a physical entity that exists through action of continuants at the physical level of organisation in relation to other entities.\" Note that this is distinct from 'physical object quality'; see annotation to lis:Quality."
@@ -1174,7 +1183,7 @@
     "@id" : "http://purl.obolibrary.org/obo/PATO_0001018"
   } ]
 }, {
-  "@id" : "_:genid226",
+  "@id" : "_:genid229",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "QUDT explains 'quantity kind' as, \"any observable property that can be measured and quantified numerically. Familiar examples include physical properties such as length, mass, time, force, energy, power, electric charge, etc. Less familiar examples include currency, interest rate, price to earning ratio, and information capacity.\""
@@ -1189,7 +1198,7 @@
     "@id" : "http://qudt.org/schema/qudt/QuantityKind"
   } ]
 }, {
-  "@id" : "_:genid227",
+  "@id" : "_:genid230",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "DOLCE defines 'physical-quality' as, \"A quality inherent in a physical endurant.\""
@@ -1204,7 +1213,7 @@
     "@id" : "http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#physical-quality"
   } ]
 }, {
-  "@id" : "_:genid228",
+  "@id" : "_:genid231",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "OM2 explains 'quantity' as, \"A quantity is a representation of a quantifiable (standardised) aspect (such as length, mass, and time) of a phenomenon (e.g., a star, a molecule, or a food product). Quantities are classified according to similarity in their (implicit) metrological aspect, e.g. the length of my table and the length of my chair are both classified as length.\""
@@ -1219,7 +1228,7 @@
     "@id" : "http://www.ontology-of-units-of-measure.org/resource/om-2/Quantity"
   } ]
 }, {
-  "@id" : "_:genid229",
+  "@id" : "_:genid232",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "SSN offers the following examples for ObservableProperty, a subclass of Property: \"The height of a tree, the depth of a water body, or the temperature of a surface are examples of observable properties, while the value of a classic car is not (directly) observable but asserted.\""
@@ -1234,7 +1243,7 @@
     "@id" : "http://www.w3.org/ns/ssn/ObservableProperty"
   } ]
 }, {
-  "@id" : "_:genid230",
+  "@id" : "_:genid233",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000017 is 'realizable entity'."
@@ -1249,7 +1258,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000017"
   } ]
 }, {
-  "@id" : "_:genid231",
+  "@id" : "_:genid234",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000019 is 'quality'."
@@ -1264,7 +1273,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000019"
   } ]
 }, {
-  "@id" : "_:genid232",
+  "@id" : "_:genid235",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "PATO_0000001 is 'quality'."
@@ -1279,7 +1288,7 @@
     "@id" : "http://purl.obolibrary.org/obo/PATO_0000001"
   } ]
 }, {
-  "@id" : "_:genid233",
+  "@id" : "_:genid236",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "PATO_0001241 is 'physical object quality', defined in the Information Artifact Ontology as \"A quality which inheres in a continuant\"."
@@ -1294,7 +1303,7 @@
     "@id" : "http://purl.obolibrary.org/obo/PATO_0001241"
   } ]
 }, {
-  "@id" : "_:genid234",
+  "@id" : "_:genid237",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "DOLCE describes qualities as follows: \"Qualities can be seen as the basic entities we can perceive or measure: shapes, colors, sizes, sounds, smells, as well as weights, lengths, electrical charges... 'Quality' is often used as a synonymous of 'property', but this is not the case in this upper ontology: qualities are particulars, properties are universals.  Qualities inhere to entities: every entity (including qualities themselves) comes with certain qualities, which exist as long as the entity exists.\""
@@ -1309,7 +1318,7 @@
     "@id" : "http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#quality"
   } ]
 }, {
-  "@id" : "_:genid235",
+  "@id" : "_:genid238",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "SSN offers the following as an example for ActuatableProperty, a subclass of Property: \"A window actuator acts by changing the state between a frame and a window. The ability of the window to be opened and closed is its ActuatableProperty.\""
@@ -1324,7 +1333,7 @@
     "@id" : "http://www.w3.org/ns/ssn/ActuatableProperty"
   } ]
 }, {
-  "@id" : "_:genid236",
+  "@id" : "_:genid239",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "SSN defines 'Property' as follows (2017): \"A quality of an entity. An aspect of an entity that is intrinsic to and cannot exist without the entity.\""
@@ -1339,7 +1348,7 @@
     "@id" : "http://www.w3.org/ns/ssn/Property"
   } ]
 }, {
-  "@id" : "_:genid237",
+  "@id" : "_:genid240",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
     "@id" : "http://www.w3.org/2000/01/rdf-schema#seeAlso"
@@ -1354,7 +1363,7 @@
     "@value" : "In ISO 15926-2:2003, the term \"quality or characteristic\" is used to explain what the entity type 'property' represents (clause 5.2.26.5, notes 1 and 2). Note 2 reads, \"The types of characteristic or quality, such as temperature or density, are instances of class_of_property.\""
   } ]
 }, {
-  "@id" : "_:genid238",
+  "@id" : "_:genid241",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality"
@@ -1363,7 +1372,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Quality"
   } ]
 }, {
-  "@id" : "_:genid239",
+  "@id" : "_:genid242",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "IAO_0000109 is 'measurement datum', a class in the Information Artifact Ontology."
@@ -1378,7 +1387,7 @@
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000109"
   } ]
 }, {
-  "@id" : "_:genid240",
+  "@id" : "_:genid243",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000023 is 'role'."
@@ -1393,7 +1402,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000023"
   } ]
 }, {
-  "@id" : "_:genid241",
+  "@id" : "_:genid244",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/datumUOM"
@@ -1402,7 +1411,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/UnitOfMeasure"
   } ]
 }, {
-  "@id" : "_:genid242",
+  "@id" : "_:genid245",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality"
@@ -1411,7 +1420,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalQuantity"
   } ]
 }, {
-  "@id" : "_:genid243",
+  "@id" : "_:genid246",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/datumValue"
@@ -1420,7 +1429,7 @@
     "@id" : "http://www.w3.org/2000/01/rdf-schema#Literal"
   } ]
 }, {
-  "@id" : "_:genid244",
+  "@id" : "_:genid247",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "IAO_0000032 is 'scalar measurement datum', a class in the Information Artifact Ontology."
@@ -1435,7 +1444,7 @@
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000032"
   } ]
 }, {
-  "@id" : "_:genid245",
+  "@id" : "_:genid248",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "QUDT describes 'quantity value' as follows. \"A Quantity Value expresses the magnitude and kind of a quantity and is given by the product of a numerical value n and a unit of measure U. The number multiplying the unit is referred to as the numerical value of the quantity expressed in that unit.\""
@@ -1450,7 +1459,7 @@
     "@id" : "http://qudt.org/schema/qudt/QuantityValue"
   } ]
 }, {
-  "@id" : "_:genid246",
+  "@id" : "_:genid249",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "OM 2 describes 'measure' as follows. \"A measure combines a number to a unit of measure. For example, '3 m' is a measure.\""
@@ -1465,7 +1474,17 @@
     "@id" : "http://www.ontology-of-units-of-measure.org/resource/om-2/Measure"
   } ]
 }, {
-  "@id" : "_:genid247",
+  "@id" : "_:genid25",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2Identifier"
+    }, {
+      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Object"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid250",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "QUDT provides the following subclasses of 'scale': 'Enumeration scale', 'Interval scale', 'Nominal scale', 'Ordinal scale', 'Ratio scale'. Note that the notion of nominal scales diverges in being a coding scheme, with numbers not implying relative magnitude."
@@ -1480,7 +1499,7 @@
     "@id" : "http://qudt.org/schema/qudt/Scale"
   } ]
 }, {
-  "@id" : "_:genid248",
+  "@id" : "_:genid251",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000029 is 'site'"
@@ -1495,7 +1514,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000029"
   } ]
 }, {
-  "@id" : "_:genid249",
+  "@id" : "_:genid252",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000006 is 'spatial region'."
@@ -1510,17 +1529,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000006"
   } ]
 }, {
-  "@id" : "_:genid25",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#unionOf" : [ {
-    "@list" : [ {
-      "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart3Identifier"
-    }, {
-      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Location"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid250",
+  "@id" : "_:genid253",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000011 is 'spatiotemporal region'."
@@ -1535,7 +1544,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000011"
   } ]
 }, {
-  "@id" : "_:genid251",
+  "@id" : "_:genid254",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "ISO 15926-2:2003, p. 112, states, \"A stream is a physical_object that is material or energy moving along a path, where the path is the basis of identity and may be constrained. The stream consists of the temporal parts of those things that are in the stream whilst they are in it.\""
@@ -1550,7 +1559,7 @@
     "@value" : "ISO 15926-2:2003 'stream'"
   } ]
 }, {
-  "@id" : "_:genid252",
+  "@id" : "_:genid255",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart"
@@ -1559,7 +1568,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject"
   } ]
 }, {
-  "@id" : "_:genid253",
+  "@id" : "_:genid256",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPart"
@@ -1568,7 +1577,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/System"
   } ]
 }, {
-  "@id" : "_:genid254",
+  "@id" : "_:genid257",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/partOf"
@@ -1577,7 +1586,7 @@
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/System"
   } ]
 }, {
-  "@id" : "_:genid255",
+  "@id" : "_:genid258",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "The SSN definition of 'System' (2017): \"System is a unit of abstraction for pieces of infrastructure that implement Procedures. A System may have components, its subsystems, which are other Systems.\""
@@ -1592,7 +1601,7 @@
     "@id" : "http://www.w3.org/ns/ssn/System"
   } ]
 }, {
-  "@id" : "_:genid256",
+  "@id" : "_:genid259",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000003 is 'occurrent'."
@@ -1607,7 +1616,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000003"
   } ]
 }, {
-  "@id" : "_:genid257",
+  "@id" : "_:genid260",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "From the DOLCE description of 'perdurant': \"Perdurants (AKA occurrences) comprise what are variously called events, processes, phenomena, activities and states.\""
@@ -1622,7 +1631,7 @@
     "@id" : "http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#perdurant"
   } ]
 }, {
-  "@id" : "_:genid258",
+  "@id" : "_:genid261",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000008 is 'temporal region'"
@@ -1637,7 +1646,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000008"
   } ]
 }, {
-  "@id" : "_:genid259",
+  "@id" : "_:genid262",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "UO_0000000 is 'unit', a class in the OBO Units of measure ontology."
@@ -1652,7 +1661,7 @@
     "@id" : "http://purl.obolibrary.org/obo/UO_0000000"
   } ]
 }, {
-  "@id" : "_:genid260",
+  "@id" : "_:genid263",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "'unit' is a class in the Ontology of units of Measure (OM 2)."
@@ -1667,7 +1676,7 @@
     "@id" : "http://www.ontology-of-units-of-measure.org/resource/om-2/Unit"
   } ]
 }, {
-  "@id" : "_:genid261",
+  "@id" : "_:genid264",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://www.ontology-of-units-of-measure.org/resource/om-2/hasUnit"
@@ -1676,7 +1685,7 @@
     "@id" : "http://www.ontology-of-units-of-measure.org/resource/om-2/Unit"
   } ]
 }, {
-  "@id" : "_:genid262",
+  "@id" : "_:genid265",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.org/biotop/btl2.owl#hasValue"
@@ -1685,7 +1694,7 @@
     "@id" : "http://www.w3.org/2000/01/rdf-schema#Literal"
   } ]
 }, {
-  "@id" : "_:genid263",
+  "@id" : "_:genid266",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -1697,7 +1706,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid267",
+  "@id" : "_:genid270",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -1713,7 +1722,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid273",
+  "@id" : "_:genid276",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -1725,7 +1734,17 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid277",
+  "@id" : "_:genid28",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart3Identifier"
+    }, {
+      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Location"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid280",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -1737,7 +1756,33 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid28",
+  "@id" : "_:genid284",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject"
+    }, {
+      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Location"
+    }, {
+      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Organization"
+    }, {
+      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid289",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject"
+    }, {
+      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Location"
+    }, {
+      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid31",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000062 is 'preceded by' in BFO-ISO."
@@ -1752,33 +1797,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000062"
   } ]
 }, {
-  "@id" : "_:genid281",
-  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
-  "http://www.w3.org/2002/07/owl#members" : [ {
-    "@list" : [ {
-      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject"
-    }, {
-      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Location"
-    }, {
-      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Organization"
-    }, {
-      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid286",
-  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
-  "http://www.w3.org/2002/07/owl#members" : [ {
-    "@list" : [ {
-      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject"
-    }, {
-      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Location"
-    }, {
-      "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid29",
+  "@id" : "_:genid32",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000063 is 'precedes' in BFO-ISO."
@@ -1793,7 +1812,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000063"
   } ]
 }, {
-  "@id" : "_:genid30",
+  "@id" : "_:genid33",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -1803,7 +1822,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid33",
+  "@id" : "_:genid36",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000059 is 'concretizes at some time', from BFO-ISO"
@@ -1818,7 +1837,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000059"
   } ]
 }, {
-  "@id" : "_:genid34",
+  "@id" : "_:genid37",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000164 is 'concretizes at all times', from BFO-ISO"
@@ -1833,7 +1852,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000164"
   } ]
 }, {
-  "@id" : "_:genid35",
+  "@id" : "_:genid38",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "RO_0000059 is 'concretizes', from the Relations Ontology; also used in the Information Artifact Ontology."
@@ -1848,7 +1867,7 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0000059"
   } ]
 }, {
-  "@id" : "_:genid36",
+  "@id" : "_:genid39",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "RO_0002170 is 'connected to', in the Relations Ontology."
@@ -1861,51 +1880,6 @@
   } ],
   "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
     "@id" : "http://purl.obolibrary.org/obo/RO_0002170"
-  } ]
-}, {
-  "@id" : "_:genid37",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "BFO_0000124 is 'location of at some time' in BFO-ISO."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#seeAlso"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/contains"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/BFO_0000124"
-  } ]
-}, {
-  "@id" : "_:genid38",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "RO_0001015 is 'location of' in the Relations Ontology."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#seeAlso"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/contains"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/RO_0001015"
-  } ]
-}, {
-  "@id" : "_:genid39",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "ISO 15926-2:2003, 5.2.10.2 provides an example as, \"A car manufacturing activity causes the beginning of a car\"."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#seeAlso"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/creates"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@value" : "ISO 15926-2:2003 'class_of_cause_of_beginning_of_class_of_individual'"
   } ]
 }, {
   "@id" : "_:genid4",
@@ -1921,6 +1895,51 @@
   "@id" : "_:genid40",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "BFO_0000124 is 'location of at some time' in BFO-ISO."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#seeAlso"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/contains"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/BFO_0000124"
+  } ]
+}, {
+  "@id" : "_:genid41",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "RO_0001015 is 'location of' in the Relations Ontology."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#seeAlso"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/contains"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/RO_0001015"
+  } ]
+}, {
+  "@id" : "_:genid42",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "ISO 15926-2:2003, 5.2.10.2 provides an example as, \"A car manufacturing activity causes the beginning of a car\"."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#seeAlso"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/creates"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@value" : "ISO 15926-2:2003 'class_of_cause_of_beginning_of_class_of_individual'"
+  } ]
+}, {
+  "@id" : "_:genid43",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "IAO_0000039 is 'has measurement unit label' in the Information Artifact Ontology."
   } ],
   "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
@@ -1933,7 +1952,7 @@
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000039"
   } ]
 }, {
-  "@id" : "_:genid41",
+  "@id" : "_:genid44",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "RO_0002536 is 'measurement property has unit', an annotation property in the Relations Ontology."
@@ -1948,7 +1967,7 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0002536"
   } ]
 }, {
-  "@id" : "_:genid42",
+  "@id" : "_:genid45",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "unitCode is a property in the Schema.org vocabulary."
@@ -1963,7 +1982,7 @@
     "@value" : "https://schema.org/unitCode"
   } ]
 }, {
-  "@id" : "_:genid43",
+  "@id" : "_:genid46",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000117 is 'has occurrent part' in BFO-ISO. This relation has 'occurrent' as domain and range, where the IDO 'has activity part' is restricted to just 'activity'."
@@ -1978,7 +1997,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000117"
   } ]
 }, {
-  "@id" : "_:genid44",
+  "@id" : "_:genid47",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000024 is 'fiat object part' in BFO-ISO."
@@ -1993,7 +2012,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000024"
   } ]
 }, {
-  "@id" : "_:genid45",
+  "@id" : "_:genid48",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000222 is 'has first instant' in BFO-ISO, defined for 'temporal region' (differently from 'has beginning' in IDO, defined for 'activity')."
@@ -2008,7 +2027,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000222"
   } ]
 }, {
-  "@id" : "_:genid46",
+  "@id" : "_:genid49",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000197 is 'inheres in'"
@@ -2023,7 +2042,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000197"
   } ]
 }, {
-  "@id" : "_:genid47",
+  "@id" : "_:genid50",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "RO_0000091 is 'has disposition'"
@@ -2038,7 +2057,7 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0000091"
   } ]
 }, {
-  "@id" : "_:genid48",
+  "@id" : "_:genid51",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000224 is 'has last instant' in BFO-ISO, defined for 'temporal region' (differently from 'has ending' in IDO, defined for 'activity')."
@@ -2053,7 +2072,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000224"
   } ]
 }, {
-  "@id" : "_:genid49",
+  "@id" : "_:genid52",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "The definition is lifted directly from 'feature whole part' of ISO 15926-2:2003."
@@ -2068,7 +2087,7 @@
     "@value" : "ISO 15926-2:2003 'feature_whole_part'"
   } ]
 }, {
-  "@id" : "_:genid50",
+  "@id" : "_:genid53",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "RO_0000085 is 'has function'"
@@ -2083,7 +2102,7 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0000085"
   } ]
 }, {
-  "@id" : "_:genid51",
+  "@id" : "_:genid54",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -2093,7 +2112,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid54",
+  "@id" : "_:genid57",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "IAO_0000033 is 'directive information entity' in the Information Artifact Ontology. See, e.g., subtypes 'action specification', 'objective specification', 'plan specification'; and specifically, 'software' as a subtype of 'plan specification'."
@@ -2108,7 +2127,7 @@
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000033"
   } ]
 }, {
-  "@id" : "_:genid55",
+  "@id" : "_:genid58",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Derived from the relation 'lifecycle_stage' of ISO 15926-2:2003, which has the attribute pair 'interest'/'interested'; 'class_of_lifecycle_stage' provides examples of specialisations as, \"EXAMPLE Planned, required, expected, and proposed can be represented by instances of [class_of_lifecycle_stage].\" Following this, 'interest of' is a superproperty suitable for various intentional relationships, such as planning, approving, or ordering. With IDO, we restrict interest to 'potential' entities, while in ISO 15926-2:2003 the domain and range are both unrestricted."
@@ -2123,7 +2142,7 @@
     "@value" : "ISO 15926-2:2003 'lifecycle_stage'"
   } ]
 }, {
-  "@id" : "_:genid56",
+  "@id" : "_:genid59",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000051 is 'has part', in the Information Artifact Ontology and in the Relations Ontology (in the latter, BFO_0000051 appears as a subrelation of 'overlaps')."
@@ -2138,7 +2157,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000051"
   } ]
 }, {
-  "@id" : "_:genid57",
+  "@id" : "_:genid60",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000117 is 'has occurrent part' in BFO-ISO."
@@ -2153,7 +2172,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000117"
   } ]
 }, {
-  "@id" : "_:genid58",
+  "@id" : "_:genid61",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000178 is 'has continuant part of at some time' in BFO-ISO."
@@ -2168,7 +2187,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000178"
   } ]
 }, {
-  "@id" : "_:genid65",
+  "@id" : "_:genid68",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000057 is 'has participant at some time'."
@@ -2183,7 +2202,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000057"
   } ]
 }, {
-  "@id" : "_:genid66",
+  "@id" : "_:genid69",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "RO_0000057 is 'has participant'."
@@ -2196,51 +2215,6 @@
   } ],
   "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
     "@id" : "http://purl.obolibrary.org/obo/RO_0000057"
-  } ]
-}, {
-  "@id" : "_:genid67",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "BFO_0000196 is 'bearer of', a more generic relation than 'has potential' in that its range is any 'specifically dependent continuant', which in IDO corresponds to 'dependent'."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#seeAlso"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPotential"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/BFO_0000196"
-  } ]
-}, {
-  "@id" : "_:genid68",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "RO_0000053 is 'has characteristic', which in the Relation Ontology also has 'quality of' as a subrelation."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#seeAlso"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPotential"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/RO_0000053"
-  } ]
-}, {
-  "@id" : "_:genid69",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "BFO_0000196 is 'bearer of', a more generic relation than 'has quality' in that its range is any 'specifically dependent continuant', which in IDO corresponds to 'dependent'."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#seeAlso"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/BFO_0000196"
   } ]
 }, {
   "@id" : "_:genid7",
@@ -2256,6 +2230,51 @@
   "@id" : "_:genid70",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "BFO_0000196 is 'bearer of', a more generic relation than 'has potential' in that its range is any 'specifically dependent continuant', which in IDO corresponds to 'dependent'."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#seeAlso"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPotential"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/BFO_0000196"
+  } ]
+}, {
+  "@id" : "_:genid71",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "RO_0000053 is 'has characteristic', which in the Relation Ontology also has 'quality of' as a subrelation."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#seeAlso"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasPotential"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/RO_0000053"
+  } ]
+}, {
+  "@id" : "_:genid72",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "BFO_0000196 is 'bearer of', a more generic relation than 'has quality' in that its range is any 'specifically dependent continuant', which in IDO corresponds to 'dependent'."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#seeAlso"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/BFO_0000196"
+  } ]
+}, {
+  "@id" : "_:genid73",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "RO_0000086 is 'has quality' in the Relations Ontology."
   } ],
   "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
@@ -2268,7 +2287,7 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0000086"
   } ]
 }, {
-  "@id" : "_:genid73",
+  "@id" : "_:genid76",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -2278,7 +2297,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid76",
+  "@id" : "_:genid79",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000210 is 'occupies spatial region at some time' (from BFO-ISO)"
@@ -2293,7 +2312,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000210"
   } ]
 }, {
-  "@id" : "_:genid77",
+  "@id" : "_:genid80",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000200 is 'occupies spatiotemporal region'."
@@ -2308,7 +2327,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000200"
   } ]
 }, {
-  "@id" : "_:genid78",
+  "@id" : "_:genid81",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000199 is 'occupies temporal region'."
@@ -2323,7 +2342,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000199"
   } ]
 }, {
-  "@id" : "_:genid79",
+  "@id" : "_:genid82",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "IAO_0000136 is 'is about', in the Information Artifact Ontology."
@@ -2338,7 +2357,7 @@
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000136"
   } ]
 }, {
-  "@id" : "_:genid80",
+  "@id" : "_:genid83",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000171 is 'located in at some time' in BFO-ISO. This relation has domain and range restricted to 'independent continuant' and not 'spatial region', meaning it's a relation between entities that are material objects or determined by material objects, only."
@@ -2353,7 +2372,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000171"
   } ]
 }, {
-  "@id" : "_:genid81",
+  "@id" : "_:genid84",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000210 is 'occupies spatial region at some time' in BFO-ISO. This relation has domain restricted to 'independent continuant' and not 'spatial region', and range to 'spatial region', meaning it's a relation from entities that are material objects or determined by material objects, to spatial regions determined independently of material objects."
@@ -2368,7 +2387,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000210"
   } ]
 }, {
-  "@id" : "_:genid82",
+  "@id" : "_:genid85",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000066 is 'occurs in'"
@@ -2383,7 +2402,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000066"
   } ]
 }, {
-  "@id" : "_:genid85",
+  "@id" : "_:genid88",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "IAO_0000417 is 'is quality measured as' of the Information Artifact Ontology. In IDO, the term \"quantified\" replaces \"measured\" to support cases where measurement is not involved, as in, e.g., estimates."
@@ -2398,7 +2417,7 @@
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000417"
   } ]
 }, {
-  "@id" : "_:genid86",
+  "@id" : "_:genid89",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000054 is 'has realization' in BFO-ISO, and 'realized in' in the Relations Ontology."
@@ -2413,7 +2432,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000054"
   } ]
 }, {
-  "@id" : "_:genid87",
+  "@id" : "_:genid90",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000055 is 'realizes' in BFO-ISO."
@@ -2428,7 +2447,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000055"
   } ]
 }, {
-  "@id" : "_:genid88",
+  "@id" : "_:genid91",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "RO_0000081 is 'role of' in the Relations Ontology."
@@ -2443,7 +2462,7 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0000081"
   } ]
 }, {
-  "@id" : "_:genid89",
+  "@id" : "_:genid92",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000067 is 'contains process', from RO, where an annotation says the 'editor preferred term' is \"site of\". There are subtle differences in the range and domain restrictions between BFO's 'environs' and RO's 'contains process': where RO has domain as the broad 'independent continuant' only, BFO has ('site' or 'material entity'); where RO has range as 'occurrent', BFO has ('process' or 'process boundary')."
@@ -2458,7 +2477,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000067"
   } ]
 }, {
-  "@id" : "_:genid90",
+  "@id" : "_:genid93",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000183 is 'environs' from BFO"
@@ -2473,7 +2492,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000183"
   } ]
 }, {
-  "@id" : "_:genid91",
+  "@id" : "_:genid94",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO_0000217 is 'spatially projects onto at all times'."
@@ -2488,7 +2507,7 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000217"
   } ]
 }, {
-  "@id" : "_:genid92",
+  "@id" : "_:genid95",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "BFO-ISO declares no data properties."
@@ -2505,7 +2524,7 @@
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000004"
   } ]
 }, {
-  "@id" : "_:genid93",
+  "@id" : "_:genid96",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "numericValue is a data property in QUDT."
@@ -2520,7 +2539,7 @@
     "@id" : "http://qudt.org/schema/qudt/numericValue"
   } ]
 }, {
-  "@id" : "_:genid94",
+  "@id" : "_:genid97",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "hasNumericalValue is a data property in the Ontology of Units of Measure."
@@ -2535,7 +2554,7 @@
     "@id" : "http://www.ontology-of-units-of-measure.org/resource/om-2/hasNumericalValue"
   } ]
 }, {
-  "@id" : "_:genid95",
+  "@id" : "_:genid98",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "hasSimpleResult is a data property in the Semantic Sensor Networks ontology."
@@ -2550,23 +2569,14 @@
     "@id" : "http://www.w3.org/ns/ssn/hasSimpleResult"
   } ]
 }, {
-  "@id" : "_:genid96",
+  "@id" : "_:genid99",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid100"
+      "@id" : "_:genid103"
     }, {
-      "@id" : "_:genid98"
+      "@id" : "_:genid101"
     } ]
-  } ]
-}, {
-  "@id" : "_:genid98",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
-    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Object"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject"
   } ]
 }, {
   "@id" : "http://infohub.siemens-energy.com/identifiers#ComplexIdentifier",
@@ -2943,7 +2953,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Mapping"
   }, {
-    "@id" : "_:genid96"
+    "@id" : "_:genid99"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -2966,7 +2976,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsMapping"
   }, {
-    "@id" : "_:genid101"
+    "@id" : "_:genid104"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -3014,7 +3024,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Mapping"
   }, {
-    "@id" : "_:genid106"
+    "@id" : "_:genid109"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -3037,7 +3047,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsMapping"
   }, {
-    "@id" : "_:genid111"
+    "@id" : "_:genid114"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -3060,7 +3070,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Mapping"
   }, {
-    "@id" : "_:genid116"
+    "@id" : "_:genid119"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -3083,7 +3093,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsMapping"
   }, {
-    "@id" : "_:genid121"
+    "@id" : "_:genid124"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -3110,7 +3120,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsCode"
   }, {
-    "@id" : "_:genid126"
+    "@id" : "_:genid129"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -3258,13 +3268,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier"
   }, {
-    "@id" : "_:genid127"
-  }, {
-    "@id" : "_:genid128"
-  }, {
-    "@id" : "_:genid129"
-  }, {
     "@id" : "_:genid130"
+  }, {
+    "@id" : "_:genid131"
+  }, {
+    "@id" : "_:genid132"
+  }, {
+    "@id" : "_:genid133"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -3325,13 +3335,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Identifier"
   }, {
-    "@id" : "_:genid132"
-  }, {
-    "@id" : "_:genid133"
-  }, {
-    "@id" : "_:genid134"
-  }, {
     "@id" : "_:genid135"
+  }, {
+    "@id" : "_:genid136"
+  }, {
+    "@id" : "_:genid137"
+  }, {
+    "@id" : "_:genid138"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -3392,13 +3402,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Identifier"
   }, {
-    "@id" : "_:genid137"
-  }, {
-    "@id" : "_:genid138"
-  }, {
-    "@id" : "_:genid139"
-  }, {
     "@id" : "_:genid140"
+  }, {
+    "@id" : "_:genid141"
+  }, {
+    "@id" : "_:genid142"
+  }, {
+    "@id" : "_:genid143"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -3549,7 +3559,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsMapping"
   }, {
-    "@id" : "_:genid142"
+    "@id" : "_:genid145"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -3610,13 +3620,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Identifier"
   }, {
-    "@id" : "_:genid147"
-  }, {
-    "@id" : "_:genid148"
-  }, {
-    "@id" : "_:genid149"
-  }, {
     "@id" : "_:genid150"
+  }, {
+    "@id" : "_:genid151"
+  }, {
+    "@id" : "_:genid152"
+  }, {
+    "@id" : "_:genid153"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -3843,11 +3853,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject"
   }, {
-    "@id" : "_:genid152"
+    "@id" : "_:genid155"
   }, {
-    "@id" : "_:genid153"
+    "@id" : "_:genid156"
   }, {
-    "@id" : "_:genid154"
+    "@id" : "_:genid157"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -3875,12 +3885,6 @@
   }, {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject"
   }, {
-    "@id" : "_:genid155"
-  }, {
-    "@id" : "_:genid156"
-  }, {
-    "@id" : "_:genid157"
-  }, {
     "@id" : "_:genid158"
   }, {
     "@id" : "_:genid159"
@@ -3888,6 +3892,12 @@
     "@id" : "_:genid160"
   }, {
     "@id" : "_:genid161"
+  }, {
+    "@id" : "_:genid162"
+  }, {
+    "@id" : "_:genid163"
+  }, {
+    "@id" : "_:genid164"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -3931,7 +3941,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsInformationObject"
   }, {
-    "@id" : "_:genid163"
+    "@id" : "_:genid166"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -4064,13 +4074,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsIdentifier"
   }, {
-    "@id" : "_:genid168"
-  }, {
-    "@id" : "_:genid169"
-  }, {
-    "@id" : "_:genid170"
-  }, {
     "@id" : "_:genid171"
+  }, {
+    "@id" : "_:genid172"
+  }, {
+    "@id" : "_:genid173"
+  }, {
+    "@id" : "_:genid174"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -4093,7 +4103,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsMapping"
   }, {
-    "@id" : "_:genid173"
+    "@id" : "_:genid176"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -4151,13 +4161,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsIdentifier"
   }, {
-    "@id" : "_:genid178"
-  }, {
-    "@id" : "_:genid179"
-  }, {
-    "@id" : "_:genid180"
-  }, {
     "@id" : "_:genid181"
+  }, {
+    "@id" : "_:genid182"
+  }, {
+    "@id" : "_:genid183"
+  }, {
+    "@id" : "_:genid184"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -4423,13 +4433,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsIdentifier"
   }, {
-    "@id" : "_:genid183"
-  }, {
-    "@id" : "_:genid184"
-  }, {
-    "@id" : "_:genid185"
-  }, {
     "@id" : "_:genid186"
+  }, {
+    "@id" : "_:genid187"
+  }, {
+    "@id" : "_:genid188"
+  }, {
+    "@id" : "_:genid189"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -4854,13 +4864,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsIdentifier"
   }, {
-    "@id" : "_:genid188"
-  }, {
-    "@id" : "_:genid189"
-  }, {
-    "@id" : "_:genid190"
-  }, {
     "@id" : "_:genid191"
+  }, {
+    "@id" : "_:genid192"
+  }, {
+    "@id" : "_:genid193"
+  }, {
+    "@id" : "_:genid194"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -5079,7 +5089,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsCode"
   }, {
-    "@id" : "_:genid193"
+    "@id" : "_:genid196"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -5109,7 +5119,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsCode"
   }, {
-    "@id" : "_:genid194"
+    "@id" : "_:genid197"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -5564,7 +5574,7 @@
   "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsTsCode",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Object"
+    "@id" : "_:genid19"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsOntology"
@@ -5614,7 +5624,7 @@
   "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsTsPart1Code",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid19"
+    "@id" : "_:genid22"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart1Ontology"
@@ -5668,7 +5678,7 @@
   "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsTsPart2Code",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid22"
+    "@id" : "_:genid25"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2Ontology"
@@ -5722,7 +5732,7 @@
   "@id" : "http://infohub.siemens-energy.com/rds-ontology/hasRdsTsPart3Code",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid25"
+    "@id" : "_:genid28"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
     "@id" : "http://infohub.siemens-energy.com/rds-ontology/RdsTsPart3Ontology"
@@ -6218,7 +6228,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Temporal"
   }, {
-    "@id" : "_:genid195"
+    "@id" : "_:genid198"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@value" : "A pumping, an inspection, a report writing, a fastening (the activity of a bolt in holding two pieces together)."
@@ -6250,7 +6260,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Activity"
   }, {
-    "@id" : "_:genid197"
+    "@id" : "_:genid200"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@value" : "An 'activity profile' of an 'activity' involving rotating equipment, instantiating a class \"100 revolutions per minute\"."
@@ -6338,7 +6348,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject"
   }, {
-    "@id" : "_:genid202"
+    "@id" : "_:genid205"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@value" : "Compound"
@@ -6457,7 +6467,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Activity"
   }, {
-    "@id" : "_:genid205"
+    "@id" : "_:genid208"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@value" : "The beginning of a lifting operation, the end of a measurement activity, the midpoint between beginning and end of an activity."
@@ -6549,7 +6559,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/Object"
   }, {
-    "@id" : "_:genid209"
+    "@id" : "_:genid212"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@value" : "A pump, a hammer, a password."
@@ -6969,7 +6979,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject"
   }, {
-    "@id" : "_:genid222"
+    "@id" : "_:genid225"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@value" : "Solid object, liquid object, gaseous object."
@@ -7252,7 +7262,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject"
   }, {
-    "@id" : "_:genid238"
+    "@id" : "_:genid241"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@value" : "10 volts, high (of pressure), low (of temperature), category 3 (as used to rate the strength 'quality' of a storm), 3 MB (a file size), qualifications, grades."
@@ -7329,11 +7339,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum"
   }, {
-    "@id" : "_:genid241"
+    "@id" : "_:genid244"
   }, {
-    "@id" : "_:genid242"
+    "@id" : "_:genid245"
   }, {
-    "@id" : "_:genid243"
+    "@id" : "_:genid246"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@value" : "10 kilograms, 220 volt."
@@ -7591,11 +7601,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject"
   }, {
-    "@id" : "_:genid252"
+    "@id" : "_:genid255"
   }, {
-    "@id" : "_:genid253"
+    "@id" : "_:genid256"
   }, {
-    "@id" : "_:genid254"
+    "@id" : "_:genid257"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@value" : "An electrical network, an HVAC system, a pumping system, a compressor."
@@ -7976,7 +7986,7 @@
   "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/concretizes",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid30"
+    "@id" : "_:genid33"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "concretizes"
@@ -8853,7 +8863,7 @@
     "@value" : "Note, the use of \"potential\" in the definition does not imply \"not actual\", only \"not necessarily actual\"."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid51"
+    "@id" : "_:genid54"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "hasInterest"
@@ -9352,7 +9362,7 @@
   "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatialExtent",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "_:genid73"
+    "@id" : "_:genid76"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "hasSpatialExtent"
@@ -10495,9 +10505,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum"
   }, {
-    "@id" : "_:genid261"
+    "@id" : "_:genid264"
   }, {
-    "@id" : "_:genid262"
+    "@id" : "_:genid265"
   } ]
 }, {
   "@id" : "http://www.ontology-of-units-of-measure.org/resource/om-2/Unit",

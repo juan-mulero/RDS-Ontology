@@ -571,7 +571,11 @@ xsd:dateTime rdf:type rdfs:Datatype .
 ###  http://infohub.siemens-energy.com/rds-ontology/hasRdsTsCode
 <http://infohub.siemens-energy.com/rds-ontology/hasRdsTsCode> rdf:type owl:ObjectProperty ;
                                                               rdfs:subPropertyOf <http://infohub.siemens-energy.com/rds-ontology/hasRdsCode> ;
-                                                              rdfs:domain <http://rds.posccaesar.org/ontology/lis14/rdl/Object> ;
+                                                              rdfs:domain [ rdf:type owl:Class ;
+                                                                            owl:unionOf ( <http://infohub.siemens-energy.com/rds-ontology/RdsTsIdentifier>
+                                                                                          <http://rds.posccaesar.org/ontology/lis14/rdl/Object>
+                                                                                        )
+                                                                          ] ;
                                                               rdfs:range <http://infohub.siemens-energy.com/rds-ontology/RdsTsCode> ;
                                                               rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/RdsTsOntology> ;
                                                               rdfs:label "has RDS-TS code"@en ;
@@ -2320,7 +2324,7 @@ owl:topObjectProperty rdfs:comment "The object property that relates every two i
                                                                                                                               ]
                                                                                                                               [ rdf:type owl:Restriction ;
                                                                                                                                 owl:onProperty rdf:subject ;
-                                                                                                                                owl:allValuesFrom <http://rds.posccaesar.org/ontology/lis14/rdl/Object>
+                                                                                                                                owl:allValuesFrom <http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject>
                                                                                                                               ]
                                                                                                                             ) ;
                                                                                                          rdf:type owl:Class

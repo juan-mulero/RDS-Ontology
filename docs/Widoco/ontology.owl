@@ -863,7 +863,14 @@
 
     <owl:ObjectProperty rdf:about="http://infohub.siemens-energy.com/rds-ontology/hasRdsTsCode">
         <rdfs:subPropertyOf rdf:resource="http://infohub.siemens-energy.com/rds-ontology/hasRdsCode"/>
-        <rdfs:domain rdf:resource="http://rds.posccaesar.org/ontology/lis14/rdl/Object"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://infohub.siemens-energy.com/rds-ontology/RdsTsIdentifier"/>
+                    <rdf:Description rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Object"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
         <rdfs:range rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsTsCode"/>
         <rdfs:isDefinedBy rdf:resource="http://infohub.siemens-energy.com/rds-ontology/RdsTsOntology"/>
         <rdfs:label xml:lang="en">has RDS-TS code</rdfs:label>
@@ -3054,7 +3061,7 @@
                     </owl:Restriction>
                     <owl:Restriction>
                         <owl:onProperty rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#subject"/>
-                        <owl:allValuesFrom rdf:resource="http://rds.posccaesar.org/ontology/lis14/rdl/Object"/>
+                        <owl:allValuesFrom rdf:resource="http://infohub.siemens-energy.com/rds-ontology/InfrastructureObject"/>
                     </owl:Restriction>
                 </owl:intersectionOf>
             </owl:Class>
