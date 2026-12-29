@@ -30,10 +30,10 @@ ontology/
 
 | Ontology | IRI (version 1.1) | Imports |
 | --- | --- | --- |
-| RDS Top Ontology | `http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology/1.1` | — |
-| RDS 81346-2 Ontology | `http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Ontology/1.1` | RDS Top Ontology, Object, Location and Infrastructure Object submodules |
-| RDS-TS Ontology | `http://infohub.siemens-energy.com/rds-ontology/RdsTsOntology/1.1` | RDS Top Ontology, RDS-TS Parts 1, 2 and 3 |
-| RDS Ontology | `http://infohub.siemens-energy.com/rds-ontology/RdsOntology/1.1` | RDS Top Ontology, RDS 81346-2, RDS-TS, IDO (LIS-14 4.0) |
+| [RDS Top Ontology](./RDS-Top-Ontology/RDS-Top-Ontology.owl) | `http://infohub.siemens-energy.com/rds-ontology/RdsTopOntology/1.1` | — |
+| [RDS 81346-2 Ontology](./81346-2/RDS-81346-2Ontology.owl) | `http://infohub.siemens-energy.com/rds-ontology/Rds81346-2Ontology/1.1` | [RDS Top Ontology](./RDS-Top-Ontology/RDS-Top-Ontology.owl), [Object](./81346-2/RDS-81346-2ObjectOntology.ttl), [Location](./81346-2/RDS-81346-2LocationOntology.ttl) and [Infrastructure Object](./81346-2/RDS-81346-2InfrastructureObjectOntology.ttl) submodules |
+| [RDS-TS Ontology](./RDS-TS/RDS-TS-Ontology.owl) | `http://infohub.siemens-energy.com/rds-ontology/RdsTsOntology/1.1` | [RDS Top Ontology](./RDS-Top-Ontology/RDS-Top-Ontology.owl), RDS-TS Parts [1](./RDS-TS/RDS_TS_Part1.ttl), [2](./RDS-TS/RDS_TS_Part2.ttl) and [3](./RDS-TS/RDS_TS_Part3.ttl) |
+| [RDS Ontology](./RDS_Ontology.owl) | `http://infohub.siemens-energy.com/rds-ontology/RdsOntology/1.1` | [RDS Top Ontology](./RDS-Top-Ontology/RDS-Top-Ontology.owl), [RDS 81346-2](./81346-2/RDS-81346-2Ontology.owl), [RDS-TS](./RDS-TS/RDS-TS-Ontology.owl), [IDO](https://rds.posccaesar.org/ontology/lis14/ont/core/4.0/LIS-14.ttl) (LIS-14 4.0) |
 
 ### RDS Top Ontology
 
