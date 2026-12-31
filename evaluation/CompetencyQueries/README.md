@@ -1,0 +1,106 @@
+# Competency questions
+
+The functional adequacy of the network was assessed with five competency questions (CQs), formulated as SPARQL queries over the use case. Each query was run in GraphDB on a repository containing the integrated RDS Ontology and `../UseCase/KG_VscConverter.ttl`. The queries are in [`CompetencyQueries.txt`](CompetencyQueries.txt), and their results in [`CompetencyQuestions_Results.xlsx`](CompetencyQuestions_Results.xlsx) and [`Output_CSV_files/`](./Output_CSV_files/).
+
+| CQ | Question | What the query exercises | Result |
+| --- | --- | --- | --- |
+| CQ1 | Which asset does the RDS identifier `-TB01-GD01-UA01-GD03` designate, and what is the RDS aspect and classification used in the identification? | Identifier class hierarchy (`rdfs:subClassOf*`), property hierarchy (`rdfs:subPropertyOf*`), aspect and classification of the identifier | `VscConverterSubmodule_UseCase` (`ido:System`, `VscConverterSubmodule`), product aspect, RDS-TS |
+| CQ2 | Which other identifiers are associated with this identifier, and what types are they? | Correspondences between identification schemes (`rds:isAssociatedTo`) | `OtcObjectTypeIdentifier_GD111` (OTC) and `KksIdentifier_21BAE01GU001-U01` (KKS) |
+| CQ3 | Which systems is the asset (transitively) part of, and what are their corresponding RDS identifiers? | Transitive partonomy (`ido:partOf+`), traversed in two ways: through the identifiers and through the systems | Both queries return the same result: converter tower (`…_TB01_GD01_UA01`), positive converter arm (`…_TB01_GD01`) and AC/DC converter (`…_TB01`) |
+| CQ4 | Which assets are classified in code class G (RDS-TS Part 2) or any of its subclasses, and what do these codes mean? | Letter-code taxonomy (`rdfs:subClassOf*`) and code definitions | Submodule and positive converter arm, both classified as `GD` (Initiation of an electrical energy flow by electrical voltage; VSC converter; VSC converter module) |
+| CQ5 | To which catalog or standard do the identifiers associated with the CQ1 asset belong, and what ontologies model them? | Common identifier property (`cdm-id:hasComplexIdentifier`) and provenance of the identifier classes (`rdfs:isDefinedBy`) | RDS-TS (RDS-TS Part 2 ontology), OTC (OTC Object Type ontology) and KKS (KKS ontology) |
+
+The queries use property paths (`rdfs:subClassOf*`, `rdfs:subPropertyOf*`, `ido:partOf+`), so they return the same results with or without reasoning enabled in the triple store.
+
+<details>
+<summary>SPARQL queries</summary>
+
+```sparql
+PREFIX rdf:       <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:      <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ido:       <http://rds.posccaesar.org/ontology/lis14/rdl/>
+PREFIX rds:       <http://infohub.siemens-energy.com/rds-ontology/>
+PREFIX cdm-id:    <http://infohub.siemens-energy.com/identifiers#>
+PREFIX equipment: <http://infohub.siemens-energy.com/equipment#>
+```
+
+**CQ1.** Which asset does the RDS identifier `-TB01-GD01-UA01-GD03` designate, and what is the RDS aspect and classification used in the identification?
+
+```sparql
+SELECT DISTINCT ?RdsIdentifier ?asset ?assetType ?aspect ?classification
+WHERE {
+  ?RdsIdentifiers rdfs:subClassOf* rds:RdsIdentifier .
+  ?RdsIdentifier rdf:type ?RdsIdentifiers .
+  FILTER (STRENDS(STR(?RdsIdentifier), "TB01_GD01_UA01_GD03"))
+
+  ?asset ?hasID ?RdsIdentifier .
+  ?hasID rdfs:subPropertyOf* rds:hasRdsIdentifier .
+
+  OPTIONAL { ?asset rdf:type ?assetType }
+  OPTIONAL { ?RdsIdentifier rds:hasRdsAspect ?aspect }
+  OPTIONAL { ?RdsIdentifier rds:hasRdsClassification ?classification }
+}
+```
+
+**CQ2.** Which other identifiers are associated with this identifier, and what types are they?
+
+```sparql
+SELECT DISTINCT ?OtherID ?TypeID
+WHERE {
+  rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03 rds:isAssociatedTo ?OtherID .
+  ?OtherID rdf:type ?TypeID .
+}
+```
+
+**CQ3.** Which systems is the asset (transitively) part of, and what are their corresponding RDS identifiers?
+
+By partonomy of identifiers:
+```sparql
+SELECT DISTINCT ?system ?RdsIdentifier
+WHERE {
+  ?hasRdsID rdfs:subPropertyOf* rds:hasRdsIdentifier .
+  rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03 ido:partOf+ ?RdsIdentifier .
+  ?system ?hasRdsID ?RdsIdentifier .
+}
+```
+
+By partonomy of systems:
+```sparql
+SELECT DISTINCT ?system ?RdsIdentifier
+WHERE {
+  ?hasRdsID rdfs:subPropertyOf* rds:hasRdsIdentifier .
+  ?asset ?hasRdsID rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03 ;
+    ido:partOf+ ?system .
+  ?system ?hasRdsID ?RdsIdentifier .
+}
+```
+
+**CQ4.** Which assets are classified in code class G (RDS-TS Part 2) or any of its subclasses, and what do these codes mean?
+
+```sparql
+SELECT ?asset ?RdsCode (GROUP_CONCAT(DISTINCT ?meaning; separator="\n") AS ?meanings)
+WHERE {
+  ?RdsCode rdfs:subClassOf* rds:RdsTsPart2_G ;
+    rdfs:comment ?meaning .
+  FILTER (lang(?meaning) = "en")
+
+  ?asset rds:hasRdsTsPart2Code ?inst_RdsCode ;
+    rdf:type ido:System .
+  ?inst_RdsCode rdf:type ?RdsCode .
+}
+GROUP BY ?asset ?RdsCode
+```
+
+**CQ5.** To which catalog or standard do the identifiers associated with the CQ1 asset belong, and what ontologies model them?
+
+```sparql
+SELECT DISTINCT ?ComplexIdentifier ?ComplexIdentifierType ?Ontology
+WHERE {
+  ?hasComplexIdentifier rdfs:subPropertyOf* cdm-id:hasComplexIdentifier .
+  equipment:VscConverterSubmodule_UseCase ?hasComplexIdentifier ?ComplexIdentifier .
+  ?ComplexIdentifier rdf:type ?ComplexIdentifierType .
+  ?ComplexIdentifierType rdfs:isDefinedBy ?Ontology .
+}
+```
+
+</details>

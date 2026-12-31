@@ -1,0 +1,4 @@
+system,RdsIdentifier
+http://infohub.siemens-energy.com/equipment#ConverterTower_UseCase,http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2Identifier_Product_TB01_GD01_UA01
+http://infohub.siemens-energy.com/equipment#ConverterPositiveArm_UseCase,http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2Identifier_Product_TB01_GD01
+http://infohub.siemens-energy.com/equipment#ConverterAcDc_UseCase,http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2Identifier_Product_TB01

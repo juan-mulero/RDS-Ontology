@@ -13,6 +13,7 @@
 
 equipment:VscConverterSubmodule_UseCase rdf:type ido:System, equipment:VscConverterSubmodule ;
 	rds:hasRdsTsPart2Identifier rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03 ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_GD03 ;
 	kks:hasKksIdentifier kks:KksIdentifier_21BAE01GU001-U01 ;
 	ido:partOf equipment:ConverterTower_UseCase .
 
@@ -93,10 +94,11 @@ kks:KksIdentifier_21BAE01GU001 rdf:type kks:KksIdentifier ;
 	rds:isAssociatedTo rds:RdsTsPart2Identifier_Product_TB01_GD01 .
 
 kks:KksIdentifier_21BAE01 rdf:type kks:KksIdentifier ;
-	kks:hasKksEquipmentCode kks:KksFunction_BAE01 ;
-	ido:hasPart kks:KksIdentifier_21BAE01GU001 ;
-	ido:hasPart kks:KksIdentifier_21BAE01GZ001 ;
-	rds:isAssociatedTo rds:RdsTsPart2Identifier_Product_TB01 .
+	kks:hasKksFunctionCode kks:KksFunction_BAE01 ;
+	ido:hasPart kks:KksIdentifier_21BAE01GU001, kks:KksIdentifier_21BAE01GZ001 ;
+	rds:isAssociatedTo rds:RdsTsPart2Identifier_Product_TB01 ;
+	kks:hasPlantID "2" ;
+	kks:hasSystemPrefix "1" .
 	
 kks:KksIdentifier rdf:type owl:Class ;
 	rdfs:subClassOf cdm-id:ComplexIdentifier, kks:KksInformationObject ;
@@ -110,8 +112,8 @@ kks:KksInformationObject rdf:type owl:Class ;
 	rdfs:label "KKS Information Object"@en ;
 	skos:altLabel "Kraftwerk-Kennzeichensystem Information Object"@en ;
 	skos:definition "A KksInformationObject is an information object that captures information related to KKS System"@en ;
-	skos:altLabel "OtcInformationObject"@en ;
-	rdfs:isDefinedBy <http://infohub.siemens-energy.com/otc-ontology/OtcTopOntology> .
+	skos:altLabel "KksInformationObject"@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> .
 		
 kks:KksComponent_-U01 rdf:type kks:KksComponent_-U ;
 	kks:hasNumberID "01" .
@@ -119,7 +121,7 @@ kks:KksComponent_-U01 rdf:type kks:KksComponent_-U ;
 kks:KksComponent_-U rdf:type owl:Class ;
 	rdfs:label "-U";
 	rdfs:comment "Modulators, convertors from electrical to other electrical variables"@en ;
-	rdfs:comment "Modulatoren, Umsetzer von el ektrischen in andere elektrische Größen"@de ;
+	rdfs:comment "Modulatoren, Umsetzer von elektrischen in andere elektrische Größen"@de ;
 	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
 	rdfs:subClassOf kks:KksComponent_- .
 
@@ -176,7 +178,7 @@ kks:KksEquipment_GU rdf:type owl:Class ;
 	rdfs:subClassOf kks:KksEquipment_G .
 
 kks:KksFunction_BAE01 rdf:type kks:KksFunction_BAE ;
-	kks:hasNumberID "001" .
+	kks:hasNumberID "01" .
 
 kks:KksFunction_BAE rdf:type owl:Class ;
 	rdfs:label "BAE";
@@ -263,30 +265,33 @@ kks:hasPlantID rdf:type owl:DatatypeProperty ;
 	rdfs:label "has plant ID"@en ;
 	skos:definition "Specifies the identifier assigned to a plant or plant unit."@en ;
 	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
-	rdfs:domain kks:KksCodePart ;
+	rdfs:domain kks:KksIdentifier ;
 	rdfs:range rdfs:Literal .
 
 kks:hasSystemPrefix rdf:type owl:DatatypeProperty ;
 	rdfs:label "has system prefix"@en ;
 	skos:definition "Specifies the prefix that distinguishes repeated functional configurations within the same plant."@en ;
 	rdfs:isDefinedBy <http://infohub.siemens-energy.com/kks-ontology> ;
-	rdfs:domain kks:KksCodePart ;
+	rdfs:domain kks:KksIdentifier ;
 	rdfs:range rdfs:Literal .
 
 equipment:ConverterTower_UseCase rdf:type ido:System, equipment:ConverterTower ;
 	rds:hasRdsTsPart2Identifier rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01 ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_UA01 ;
 	kks:hasKksIdentifier kks:KksIdentifier_21BAE01GZ001 ;
 	ido:partOf equipment:ConverterPositiveArm_UseCase ;
 	ido:hasPart equipment:VscConverterSubmodule_UseCase .
 
 equipment:ConverterPositiveArm_UseCase rdf:type ido:System, equipment:ConverterPositiveArm ;
 	rds:hasRdsTsPart2Identifier rds:RdsTsPart2Identifier_Product_TB01_GD01 ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_GD01 ;
 	kks:hasKksIdentifier kks:KksIdentifier_21BAE01GU001 ;
-	ido:partOf equipment:ConverterAc-Dc_UseCase ;
+	ido:partOf equipment:ConverterAcDc_UseCase ;
 	ido:hasPart equipment:ConverterTower_UseCase .
 
-equipment:ConverterAc-Dc_UseCase rdf:type ido:System, equipment:ConverterAc-Dc ;
+equipment:ConverterAcDc_UseCase rdf:type ido:System, equipment:ConverterAcDc ;
 	rds:hasRdsTsPart2Identifier rds:RdsTsPart2Identifier_Product_TB01 ;
+	rds:hasRdsTsPart2Code rds:RdsTsPart2_Product_TB01 ;
 	kks:hasKksIdentifier kks:KksIdentifier_21BAE01 ;
 	ido:hasPart equipment:ConverterPositiveArm_UseCase .
 
@@ -301,16 +306,76 @@ rec-asset:Equipment rdf:type owl:Class ;
 	rdfs:comment "Equipment that is permanently or semi-permanently mounted or installed in a building, e.g., HVAC systems, electrical systems, elevators, CC-TV-systems, etc."@en .
 
 equipment:VscConverterSubmodule rdf:type owl:Class ;
-	rdfs:subClassOf rec-asset:Equipment .
+	rdfs:subClassOf rec-asset:Equipment ;
+	rdfs:subClassOf [ rdf:type owl:Restriction ;
+                          owl:onProperty rds:hasRdsTsPart2Code ;
+                          owl:someValuesFrom rds:RdsTsPart2_GD
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty rds:hasRdsTsPart2Identifier ;
+                          owl:allValuesFrom [ owl:intersectionOf ( rds:RdsTsPart2Identifier
+                                                                   [ rdf:type owl:Restriction ;
+                                                                     owl:onProperty rds:hasRdsTsPart2Code ;
+                                                                                           owl:someValuesFrom rds:RdsTsPart2_GD
+                                                                   ]
+                                                                 ) ;
+                                              rdf:type owl:Class
+                        	            ]
+                        ] .
 
 equipment:ConverterTower rdf:type owl:Class ;
-	rdfs:subClassOf rec-asset:Equipment .
+	rdfs:subClassOf rec-asset:Equipment ;
+	rdfs:subClassOf [ rdf:type owl:Restriction ;
+                          owl:onProperty rds:hasRdsTsPart2Code ;
+                          owl:someValuesFrom rds:RdsTsPart2_UA
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty rds:hasRdsTsPart2Identifier ;
+                          owl:allValuesFrom [ owl:intersectionOf ( rds:RdsTsPart2Identifier
+                                                                   [ rdf:type owl:Restriction ;
+                                                                     owl:onProperty rds:hasRdsTsPart2Code ;
+                                                                                           owl:someValuesFrom rds:RdsTsPart2_UA
+                                                                   ]
+                                                                 ) ;
+                                              rdf:type owl:Class
+                        	            ]
+                        ] .
 
 equipment:ConverterPositiveArm rdf:type owl:Class ;
-	rdfs:subClassOf rec-asset:Equipment .
+	rdfs:subClassOf rec-asset:Equipment ;
+	rdfs:subClassOf [ rdf:type owl:Restriction ;
+                          owl:onProperty rds:hasRdsTsPart2Code ;
+                          owl:someValuesFrom rds:RdsTsPart2_GD
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty rds:hasRdsTsPart2Identifier ;
+                          owl:allValuesFrom [ owl:intersectionOf ( rds:RdsTsPart2Identifier
+                                                                   [ rdf:type owl:Restriction ;
+                                                                     owl:onProperty rds:hasRdsTsPart2Code ;
+                                                                                           owl:someValuesFrom rds:RdsTsPart2_GD
+                                                                   ]
+                                                                 ) ;
+                                              rdf:type owl:Class
+                        	            ]
+                        ] .
 
-equipment:ConverterAc-Dc rdf:type owl:Class ;
-	rdfs:subClassOf rec-asset:Equipment .
+equipment:ConverterAcDc rdf:type owl:Class ;
+	rdfs:subClassOf rec-asset:Equipment ;
+	rdfs:subClassOf [ rdf:type owl:Restriction ;
+                          owl:onProperty rds:hasRdsTsPart2Code ;
+                          owl:someValuesFrom rds:RdsTsPart2_TB
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty rds:hasRdsTsPart2Identifier ;
+                          owl:allValuesFrom [ owl:intersectionOf ( rds:RdsTsPart2Identifier
+                                                                   [ rdf:type owl:Restriction ;
+                                                                     owl:onProperty rds:hasRdsTsPart2Code ;
+                                                                                           owl:someValuesFrom rds:RdsTsPart2_TB
+                                                                   ]
+                                                                 ) ;
+                                              rdf:type owl:Class
+                        	            ]
+                        ] .
 
 rds:hasRdsAspect rdf:type owl:ObjectProperty .
 rds:isAssociatedTo rdf:type owl:ObjectProperty .
@@ -318,3 +383,97 @@ rds:hasRdsClassification rdf:type owl:ObjectProperty .
 rds:hasRdsTsPart2Code rdf:type owl:ObjectProperty .
 rds:hasRdsTsPart2Identifier rdf:type owl:ObjectProperty .
 rds:hasNumberID rdf:type owl:DatatypeProperty .
+
+rds:VscConverterSubmodule_UseCase-RdsTsPart2_GD03 rdf:type rds:VscConverterSubmodule-RdsTsPart2_GD ;
+	rdf:subject equipment:VscConverterSubmodule_UseCase ;
+	rdf:object rds:RdsTsPart2_Product_GD03 .
+
+rds:VscConverterSubmodule-RdsTsPart2_GD rdf:type owl:Class ;
+	rdfs:subClassOf rds:ObjectRdsTsPart2Mapping ;
+        owl:equivalentClass [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+          					     owl:onProperty rdf:object ;
+				                     owl:someValuesFrom rds:RdsTsPart2_GD
+          				           ]
+         				           [ rdf:type owl:Restriction ;
+         					     owl:onProperty rdf:subject ;
+                                                     owl:someValuesFrom equipment:VscConverterSubmodule
+                                                   ]
+                                                 ) ;
+                               rdf:type owl:Class
+                             ] ;
+	rdfs:label "VSC Converter Submodule - GD RDS-TS Part2"@en ;
+	skos:definition "Mapping node that links the asset VSC Converter Submodule with GD code of the RDS-TS Part2 encoding."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/Equipment-RdsTsPart2-Alignment> .
+
+rds:ConverterTower_UseCase-RdsTsPart2_UA01 rdf:type rds:ConverterTower-RdsTsPart2_UA ;
+	rdf:subject equipment:ConverterTower_UseCase ;
+	rdf:object rds:RdsTsPart2_Product_UA01 .
+
+rds:ConverterTower-RdsTsPart2_UA rdf:type owl:Class ;
+	rdfs:subClassOf rds:ObjectRdsTsPart2Mapping ;
+        owl:equivalentClass [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+          					     owl:onProperty rdf:object ;
+				                     owl:someValuesFrom rds:RdsTsPart2_UA
+          				           ]
+         				           [ rdf:type owl:Restriction ;
+         					     owl:onProperty rdf:subject ;
+                                                     owl:someValuesFrom equipment:ConverterTower
+                                                   ]
+                                                 ) ;
+                               rdf:type owl:Class
+                             ] ;
+	rdfs:label "Converter Tower - UA RDS-TS Part2"@en ;
+	skos:definition "Mapping node that links the asset Converter Tower with UA code of the RDS-TS Part2 encoding."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/Equipment-RdsTsPart2-Alignment> .
+
+rds:ConverterPositiveArm_UseCase-RdsTsPart2_GD01 rdf:type rds:ConverterPositiveArm-RdsTsPart2_GD ;
+	rdf:subject equipment:ConverterPositiveArm_UseCase ;
+	rdf:object rds:RdsTsPart2_Product_GD01 .
+
+rds:ConverterPositiveArm-RdsTsPart2_GD rdf:type owl:Class ;
+	rdfs:subClassOf rds:ObjectRdsTsPart2Mapping ;
+        owl:equivalentClass [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+          					     owl:onProperty rdf:object ;
+				                     owl:someValuesFrom rds:RdsTsPart2_GD
+          				           ]
+         				           [ rdf:type owl:Restriction ;
+         					     owl:onProperty rdf:subject ;
+                                                     owl:someValuesFrom equipment:ConverterPositiveArm
+                                                   ]
+                                                 ) ;
+                               rdf:type owl:Class
+                             ] ;
+	rdfs:label "Converter Positive Arm - GD RDS-TS Part2"@en ;
+	skos:definition "Mapping node that links the asset Converter Positive Arm with GD code of the RDS-TS Part2 encoding."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/Equipment-RdsTsPart2-Alignment> .
+
+rds:ConverterAcDc_UseCase-RdsTsPart2_TB01 rdf:type rds:ConverterAcDc-RdsTsPart2_TB ;
+	rdf:subject equipment:ConverterAcDc_UseCase ;
+	rdf:object rds:RdsTsPart2_Product_TB01 .
+
+rds:ConverterAcDc-RdsTsPart2_TB rdf:type owl:Class ;
+	rdfs:subClassOf rds:ObjectRdsTsPart2Mapping ;
+        owl:equivalentClass [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+          					     owl:onProperty rdf:object ;
+				                     owl:someValuesFrom rds:RdsTsPart2_TB
+          				           ]
+         				           [ rdf:type owl:Restriction ;
+         					     owl:onProperty rdf:subject ;
+                                                     owl:someValuesFrom equipment:ConverterAcDc
+                                                   ]
+                                                 ) ;
+                               rdf:type owl:Class
+                             ] ;
+	rdfs:label "Converter AC-DC - TB RDS-TS Part2"@en ;
+	skos:definition "Mapping node that links the asset Converter AC-DC with TB code of the RDS-TS Part2 encoding."@en ;
+	rdfs:isDefinedBy <http://infohub.siemens-energy.com/rds-ontology/Equipment-RdsTsPart2-Alignment> .
+
+rdf:subject rdf:type owl:ObjectProperty ;
+	rdfs:isDefinedBy <http://www.w3.org/1999/02/22-rdf-syntax-ns#> ;
+	rdfs:label "subject" ;
+	rdfs:comment "The subject of the subject RDF statement." .
+
+rdf:object rdf:type owl:ObjectProperty ;
+	rdfs:isDefinedBy <http://www.w3.org/1999/02/22-rdf-syntax-ns#> ;
+	rdfs:label "object" ;
+	rdfs:comment "The object of the subject RDF statement." .

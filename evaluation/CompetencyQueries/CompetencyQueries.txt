@@ -1,0 +1,70 @@
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ido:    <http://rds.posccaesar.org/ontology/lis14/rdl/>
+PREFIX rds:    <http://infohub.siemens-energy.com/rds-ontology/>
+PREFIX cdm-id: <http://infohub.siemens-energy.com/identifiers#>
+PREFIX equipment: <http://infohub.siemens-energy.com/equipment#>
+
+#CQ1. Which asset does the RDS identifier -TB01-GD01-UA01-GD03 designate, and what is the RDS aspect and classification used in the identification?
+SELECT DISTINCT ?RdsIdentifier ?asset ?assetType ?aspect ?classification 
+WHERE {
+  ?RdsIdentifiers rdfs:subClassOf* rds:RdsIdentifier .
+  ?RdsIdentifier rdf:type ?RdsIdentifiers .
+  FILTER (STRENDS(STR(?RdsIdentifier), "TB01_GD01_UA01_GD03"))
+
+  ?asset ?hasID ?RdsIdentifier .
+  ?hasID rdfs:subPropertyOf* rds:hasRdsIdentifier .
+
+  OPTIONAL { ?asset rdf:type ?assetType }
+  OPTIONAL { ?RdsIdentifier rds:hasRdsAspect ?aspect }
+  OPTIONAL { ?RdsIdentifier rds:hasRdsClassification ?classification }
+}
+
+#CQ2. Which other identifiers are associated with this identifier, and what types are they?
+SELECT DISTINCT ?OtherID ?TypeID 
+WHERE {
+  rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03 rds:isAssociatedTo ?OtherID .
+  ?OtherID rdf:type ?TypeID .
+}
+
+#CQ3. Which systems is the asset (transitively) part of, and what are their corresponding RDS identifiers?
+#By partonomy of identifiers:
+SELECT DISTINCT ?system ?RdsIdentifier
+WHERE {
+  ?hasRdsID rdfs:subPropertyOf* rds:hasRdsIdentifier .
+  rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03 ido:partOf+ ?RdsIdentifier .
+  ?system ?hasRdsID ?RdsIdentifier .
+}
+
+#By partonomy of systems:
+SELECT DISTINCT ?system ?RdsIdentifier
+WHERE {
+  ?hasRdsID rdfs:subPropertyOf* rds:hasRdsIdentifier .
+  ?asset ?hasRdsID rds:RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03 ;
+    ido:partOf+ ?system .
+  ?system ?hasRdsID ?RdsIdentifier .
+}
+
+
+#CQ4. Which assets are classified in code class G (RDS-TS Part 2) or any of its subclasses, and what do these codes mean?
+SELECT DISTINCT ?asset ?RdsCode (GROUP_CONCAT(DISTINCT ?meaning; separator="\n") AS ?meaning)
+WHERE {
+  ?RdsCode rdfs:subClassOf* rds:RdsTsPart2_G ;
+    rdfs:comment ?meaning .
+  FILTER (lang(?meaning) = "en")
+
+  ?asset rds:hasRdsTsPart2Code ?inst_RdsCode ;
+    rdf:type ido:System .
+  ?inst_RdsCode rdf:type ?RdsCode .
+}
+GROUP BY ?asset ?RdsCode
+
+
+#CQ5. To which catalog or standard do the identifiers associated with the CQ1 asset belong, and what ontologies model them?
+SELECT DISTINCT ?ComplexIdentifier ?ComplexIdentifierType ?Ontology
+WHERE {
+  ?hasComplexIdentifier rdfs:subPropertyOf* cdm-id:hasComplexIdentifier .
+  equipment:VscConverterSubmodule_UseCase ?hasComplexIdentifier ?ComplexIdentifier .
+  ?ComplexIdentifier rdf:type ?ComplexIdentifierType .
+  ?ComplexIdentifierType rdfs:isDefinedBy ?Ontology .
+}

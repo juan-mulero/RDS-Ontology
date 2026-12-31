@@ -1649,7 +1649,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="qUpOiDMwoT_pJo4QK5Mk" name="UseCase_RDS-OTC">
-    <mxGraphModel dx="414" dy="635" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="203" dy="527" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2167,10 +2167,10 @@
             <mxPoint x="7" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="SusZC0rY56ODZBwfqvvj-134" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;span&gt;equipment:&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Converter&lt;/span&gt;&lt;div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Ac-Dc_UseCase&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="SusZC0rY56ODZBwfqvvj-134" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;span&gt;equipment:&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Converter&lt;/span&gt;&lt;div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;AcDc_UseCase&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="50" width="140" x="2058" y="1813.7099999999996" as="geometry" />
         </mxCell>
-        <mxCell id="SusZC0rY56ODZBwfqvvj-139" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" value="equipment:Converter&lt;div&gt;Ac-Dc&lt;/div&gt;" vertex="1">
+        <mxCell id="SusZC0rY56ODZBwfqvvj-139" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" value="equipment:Converter&lt;div&gt;AcDc&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="1960" y="1909.4199999999996" as="geometry" />
         </mxCell>
         <mxCell id="SusZC0rY56ODZBwfqvvj-145" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" value="equipment:Converter&lt;div&gt;PositiveArm&lt;/div&gt;" vertex="1">
@@ -3087,7 +3087,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="UseCase_RDS-KKS" id="ZzENcTsWoVtqWx9P1WCE">
-    <mxGraphModel dx="1748" dy="1318" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="414" dy="635" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="2lEm3cs5Z5dnU-9rgu3n-0" />
         <mxCell id="2lEm3cs5Z5dnU-9rgu3n-1" parent="2lEm3cs5Z5dnU-9rgu3n-0" />
@@ -3522,7 +3522,7 @@
             <mxPoint x="7" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="2lEm3cs5Z5dnU-9rgu3n-129" parent="2lEm3cs5Z5dnU-9rgu3n-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;span&gt;equipment:&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Converter&lt;/span&gt;&lt;div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Ac-Dc_UseCase&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="2lEm3cs5Z5dnU-9rgu3n-129" parent="2lEm3cs5Z5dnU-9rgu3n-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;span&gt;equipment:&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Converter&lt;/span&gt;&lt;div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;AcDc_UseCase&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="50" width="140" x="1978" y="1829.7099999999996" as="geometry" />
         </mxCell>
         <mxCell id="7luiZh8cK2mDGxR-8lqc-44" edge="1" parent="2lEm3cs5Z5dnU-9rgu3n-1" source="2lEm3cs5Z5dnU-9rgu3n-134" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=13;" target="7luiZh8cK2mDGxR-8lqc-43">
@@ -4313,7 +4313,7 @@
             <mxPoint x="-169" y="-11" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="7luiZh8cK2mDGxR-8lqc-31" parent="2lEm3cs5Z5dnU-9rgu3n-1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" value="equipment:Converter&lt;div&gt;Tower&lt;/div&gt;" vertex="1">
+        <mxCell id="7luiZh8cK2mDGxR-8lqc-31" parent="2lEm3cs5Z5dnU-9rgu3n-1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" value="equipment:Converter&lt;div&gt;AcDc&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="1870" y="1716" as="geometry" />
         </mxCell>
         <mxCell id="7luiZh8cK2mDGxR-8lqc-32" parent="2lEm3cs5Z5dnU-9rgu3n-1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="ido:&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;System&lt;/span&gt;" vertex="1">

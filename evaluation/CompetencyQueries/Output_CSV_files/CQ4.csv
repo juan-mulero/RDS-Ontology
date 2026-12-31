@@ -1,0 +1,7 @@
+asset,RdsCode,meaning
+http://infohub.siemens-energy.com/equipment#VscConverterSubmodule_UseCase,http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2_GD,"Initiation of an electrical energy flow by electrical voltage
+VSC converter
+VSC converter module"
+http://infohub.siemens-energy.com/equipment#ConverterPositiveArm_UseCase,http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2_GD,"Initiation of an electrical energy flow by electrical voltage
+VSC converter
+VSC converter module"

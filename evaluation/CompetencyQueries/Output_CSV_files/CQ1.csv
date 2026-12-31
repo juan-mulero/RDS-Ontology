@@ -1,0 +1,3 @@
+RdsIdentifier,asset,assetType,aspect,classification
+http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03,http://infohub.siemens-energy.com/equipment#VscConverterSubmodule_UseCase,http://rds.posccaesar.org/ontology/lis14/rdl/System,http://infohub.siemens-energy.com/rds-ontology/ProductAspect,http://infohub.siemens-energy.com/rds-ontology/RdsTs
+http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03,http://infohub.siemens-energy.com/equipment#VscConverterSubmodule_UseCase,http://infohub.siemens-energy.com/equipment#VscConverterSubmodule,http://infohub.siemens-energy.com/rds-ontology/ProductAspect,http://infohub.siemens-energy.com/rds-ontology/RdsTs

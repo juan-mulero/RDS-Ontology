@@ -21,3 +21,7 @@ Each folder contains three CSV files exported from QASAR:
 | `issues.csv` | `HostAsset`, `HostAssetLabel`, `Title`, `Severity`, `Metric` | Issues detected for each entity, with their severity (INFO, MINOR, MAJOR, CRITICAL) and the metric that triggered them |
 
 In OQuaRE, scores range from 1 (not acceptable) to 5 (exceeds requirements); 3 is the minimum acceptable value. A summary of these results is in [`../../docs/Tables.xlsx`](../../docs/Tables.xlsx).
+
+The evaluations are also available in the corresponding QASAR projects:
+- [RDS Ontology](https://semantics.inf.um.es/qasar/public/projects/6b226d06a2f93d46469bb856)
+- [RDS Ontology sample](https://semantics.inf.um.es/qasar/public/projects/6b211fe3a2f93d46469bafab)

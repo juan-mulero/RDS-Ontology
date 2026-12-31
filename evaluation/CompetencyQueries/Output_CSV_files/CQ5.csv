@@ -1,0 +1,4 @@
+ComplexIdentifier,ComplexIdentifierType,Ontology
+http://infohub.siemens-energy.com/kks-ontology/KksIdentifier_21BAE01GU001-U01,http://infohub.siemens-energy.com/kks-ontology/KksIdentifier,http://infohub.siemens-energy.com/kks-ontology
+http://infohub.siemens-energy.com/otc-ontology/OtcObjectTypeIdentifier_GD111,http://infohub.siemens-energy.com/otc-ontology/OtcObjectTypeIdentifier,http://infohub.siemens-energy.com/otc-ontology/OtcObjectTypeOntology
+http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2Identifier_Product_TB01_GD01_UA01_GD03,http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2Identifier,http://infohub.siemens-energy.com/rds-ontology/RdsTsPart2Ontology
